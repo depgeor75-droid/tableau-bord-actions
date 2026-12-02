@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-01T08:56:49+01:00",
+ "genere_le": "2026-12-02T12:25:51+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -22,28 +22,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 4.618,
-     "date_valeur": "2026-11-27"
+     "valeur": 4.62,
+     "date_valeur": "2026-12-02"
     },
     "periodes": {
      "1m": {
-      "valeur": 3.15,
-      "date_valeur": "2026-10-27",
-      "variation": 46.6,
+      "valeur": 3.152,
+      "date_valeur": "2026-11-02",
+      "variation": 46.57,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 3.67,
-      "date_valeur": "2025-11-27",
-      "variation": 25.83,
+      "valeur": 3.832,
+      "date_valeur": "2025-12-02",
+      "variation": 20.56,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 26.42,
-      "date_valeur": "2021-11-26",
-      "variation": -82.52,
+      "valeur": 26.34,
+      "date_valeur": "2021-12-02",
+      "variation": -82.46,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -55,6 +55,16 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "e555cfd8680d",
+     "date": "2026-12-02",
+     "titre": "Clariane: Der tschechische Milliardär bringt sich in Stellung",
+     "source": "MarketScreener Schweiz",
+     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUlISUJYT0VWNlNjSXNybVZoTXhkYmxWV0FLOWF4YjdIYS15VkNVWXlVMmk4V3A5VWstMUxONzNuc2tvajdyNDVYdkxUOU5kbzNhM0RLcnFkQmtIWG9adGVpdUZfWHVuVnRKOUxuVlJRaFdQREJmdHBhVS1FV0lneHdfeExiRmVRSUpObUM1d2p4dGh0S3ZZcE1iUUUxcHJFRUxmWDZud2NLbzNqQU5zWm52SDJQbklESElqVktidmlQVVoxbFE?oc=5",
+     "langue": "de",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "afa7ce8c4dc0",
      "date": "2026-12-01",
@@ -71,6 +81,26 @@
      "titre": "Analystenstimmen aus Frankreich: Bewegung bei ST, Soitec, Clariane und Air France",
      "source": "MarketScreener Schweiz",
      "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORER5YmhQdzU1S0ZpcWZ0QjlGajNNVl9ITXBrNU41VDRZMXBSSWdsQmtoVWp1UTFYQ3hhNjhiRU0xLWRzVDJPZ01HUnJiWDB2a2Izb3FjV3JRVG80dm9aVVdkSWFkaG1LVFYtak1KQUdGQzhVcXZhVmRFSjNianJaSFMwejdBRXZ0cDhfZzUwQVlZYUNzQXEtaVlHZE5yM3NzUlZub2xsMThGQjIxLWM0UmdVRWcyRTlfcENFRnNrYk9UbENwY1VoWEJiUEJhR2RhaE9NWldKUGRhWWl5?oc=5",
+     "langue": "de",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "f738ad75b776",
+     "date": "2026-12-01",
+     "titre": "Adviezen van Franse analisten: beweging bij ST, Soitec, Clariane en Air France",
+     "source": "MarketScreener Nederland",
+     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbUlXYkx3dnkyeTlFdDdFY1ZjNUZMaXZfRy04aUdROFhWRHlwb2gtR2JCb0xKUHNFaTJkVlZ3OF82TFVHanlIcnotVFdBWHh6bTRudmJoMTRkYjNhd1ZkcE02OWMxTzJzTS1oZnl2SUszUG5pVjNJVXR6NHdPWnE1d0FmLU5vTjcyWHVkc2gwQldOMjZVYk8xcjNJS1hVUktvT2xnVWwzcURzLTRmMzZ0clV3SkNVNmtjWDVPa2pxTzBMNVFZbkFGQlBxd083T0k?oc=5",
+     "langue": "nl",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "73030a8bd259",
+     "date": "2026-11-28",
+     "titre": "A5UBXU | Clariane SE-Anleihe: bis 27.01.2027",
+     "source": "Finanzen.net",
+     "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nTW5nTkFnaE54amJST0NVVXl4c1V5MzdXVG8xM2liQWw4THY3VHJ1ZnBELWZXMUh1eEx2STRYRFNjX1RZODRYTlUwUGg2b3hjMnV6X1dKQVNadE55aklxTkdIZENWbFBtQ1lSeA?oc=5",
      "langue": "de",
      "risque": false,
      "mots_risque": []
@@ -102,36 +132,6 @@
      "source": "Pulse 2.0",
      "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXhKU1BNTndGNV9lR0hVeHZxUFoxZjZqZE1Od0tweVpZckF6bkRBOTdNX3BMX1lHMUdTbkw5dURfREM1eVppbF9Ta0ZWeWc1SWJSb1ZFYnlEV3I3bGtnRmw3eUtkRXFOVUdtcHJwMXJTOEU1bkdpMi1sdDJmbmVSVGJBYzZqMWhjQUpvN3gwc3FOMVhBdzhJRQ?oc=5",
      "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "9a468d2e79d4",
-     "date": "2026-11-27",
-     "titre": "Clifford Chance advises lenders on financing for HLD’s proposed tender offer for Clariane",
-     "source": "Legal Desire",
-     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUNxLV9TQmN1eDU1VEtqRE5XbVlGZ0hFczJTcF9GbkNIRzVzaWFXRmVsWEw5SGcwRmNLWXpaR1hZNmM1Nkc5NzNVUWdOTkpIQWxneVNOM2E3ejgtSjFBVVBGNmFkMHkyZ29fQXhFWl9sbklGZlhwZjVPenY4THJ0elFmZ09Dd0JVemZoNFpmRy0tSW1vQzltMEdsN2YtdjdldGw3ZjlNaWJiMFhHQXp1STJtRQ?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "44cfd299a891",
-     "date": "2026-11-27",
-     "titre": "Clariane shares fall 2%, exactly at the €4.60 offer price",
-     "source": "Idéal Investisseur",
-     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObDN6ak4xMGF3YVR2eFhFNHNxV3JPVHQ3V2RPd0V6andpWEJHNnZWZjRadWNWT1BNTHJNVnNYbFU3eERHSTMxVl9KbXA5LUVYNzV1cmgwT2RrTWthRE9wTk4wMWhoeGV6VUhnbi0tX2NDNGFZYkpiM2tsUkZTRmdaai1nQjFLdVBsUVR6ZnVoUGZiMlJiU1dCNVB6NWVwQVp5YkNLb290cXJZLWctRzNzdXNfOVpyWUE?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "e597195d1d05",
-     "date": "2026-11-27",
-     "titre": "Y a-t-il un colt sur la table de l’OPA concernant Clariane ? /",
-     "source": "WanSquare",
-     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3RnblN1UEgyVGhiNzBsVjA1VDN4ajNxZjF5YktBSTUzR0lKZGFPLVJXTUVUVnpUWlVQUjE0STFkX1lUc1V4cTV2Y21selQ2a0xCVVB5Rnp4bXU4WjB3WEZ2akNGTjVqSFpVSUIyNWJxSEJaWFBFY2hsQmFfQzA5ODN1dGszQ1FWaHk3WXRLWV9SeWFhcC1vM0xKMEExUQ?oc=5",
-     "langue": "fr",
      "risque": false,
      "mots_risque": []
     }
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 72.06,
-     "date_valeur": "2026-11-27"
+     "valeur": 72.46,
+     "date_valeur": "2026-12-02"
     },
     "periodes": {
      "1m": {
-      "valeur": 73.22,
-      "date_valeur": "2026-10-27",
-      "variation": -1.58,
+      "valeur": 74.0,
+      "date_valeur": "2026-11-02",
+      "variation": -2.08,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
-      "valeur": 53.72,
-      "date_valeur": "2025-11-27",
-      "variation": 34.14,
+      "valeur": 53.06,
+      "date_valeur": "2025-12-02",
+      "variation": 36.56,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 51.19,
-      "date_valeur": "2021-11-26",
-      "variation": 40.77,
+      "valeur": 49.91,
+      "date_valeur": "2021-12-02",
+      "variation": 45.18,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -236,28 +236,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 11.43,
-     "date_valeur": "2026-11-27"
+     "valeur": 11.42,
+     "date_valeur": "2026-12-02"
     },
     "periodes": {
      "1m": {
-      "valeur": 9.855,
-      "date_valeur": "2026-10-27",
-      "variation": 15.98,
+      "valeur": 9.765,
+      "date_valeur": "2026-11-02",
+      "variation": 16.95,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 13.43,
-      "date_valeur": "2025-11-27",
-      "variation": -14.89,
+      "valeur": 13.4,
+      "date_valeur": "2025-12-02",
+      "variation": -14.78,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "5a": {
-      "valeur": 5367.1353,
-      "date_valeur": "2021-11-26",
-      "variation": -99.79,
+      "valeur": 5258.5664,
+      "date_valeur": "2021-12-02",
+      "variation": -99.78,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -269,6 +269,16 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "0d4d1c512a20",
+     "date": "2026-12-01",
+     "titre": "Christoph Schneider verlässt opseo, Nachfolger kommt von emeis",
+     "source": "www.haeusliche-pflege.net",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcnNnV1pTekRvMGIwU0doa0VFYnJIaUVnUV9qTDN1VngzR25tR1dJazRnNnQ1ai05N0s2TzI5YjJnWDNKbWdXNmxuQWJYT2QxWUZWMWNkQmFTV0hma3E2V1VoY3kxdElBQzVJelBJRzIzX0w4aVhiNGJvWkplUEFFczRiU2JtZzhqenNsQjN3?oc=5",
+     "langue": "de",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "52b6b00d8db9",
      "date": "2026-11-27",
@@ -335,16 +345,6 @@
      "titre": "Scandale Orpea : la Haute autorité de l’audit se penche sur les manquements du cabinet Deloitte",
      "source": "Le Monde.fr",
      "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOWndsdUhxMVdkS1FaWWwxendodWlJRjRCQVBsS1czMUJfVVdMTU1wUjhNUVRtR3ZGT19WeGZQRzB0M1dDaTFfMWZibTVKSm9SdXJWZUV2dFdzRkxMVE1ibExCNy15QXRBcXV0TUhJRmxhSDU0NzdUZjhBM3c3YXNEMTFrNkNBZHh6Tkcydy0yclEwdFJEa1JxZy1aY2QzaVlGeVJUOE9zZlhwa1J4NUppdVZidnRRZkM1b1dBRDNaRGZlYkQ5WFdrRHhEM1E4Yk1IVnhDVnFtRVFGMDRoeFpsdkRweDNBT2RLcUtCSE51cDhzTVExQkZ6a05sZFcyU2lpbll1UzZQQUVhQmdOU0x5T01URVFrODFmMEZlaU5GMFg1dmVuQXRGd0laZXlZekIwRlE?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "c45722dde3b0",
-     "date": "2026-11-24",
-     "titre": "« Jugement défaillant, défaut d'esprit critique » : les commissaires aux comptes d'Orpea sur le banc des accusés",
-     "source": "Les Echos",
-     "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObXI5eFdNamxRVDlRYndKMWFjV2NWTnBTLVRsQ3RrUGtlSFJwYzlEcHZsU3RpWUNzZzdKaHB0OV82YXhTOWlpWWFJUFlCdzlBaXBtUFp4T0lzMFVKXzUzZkxtMWJOMHNKcy0teXR6VGxJbnR0MVhKNVJHVXQ5bG1TcUdxMlRfLS1aeUpHNkpZUE9mVVBfck9VX1l1NnBZVHBWcnZsVVY2Vm5OWmM5NkVCNXFhaENrR2N2WUdScFRFS05mWkFnOUp5elpSWkR3NTNkN3lOckhvLUs2SXppY3dLdmtsQWNtcHIzTG0tejlyUExWbXhjMUc4UEJiZU92dVE?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
@@ -565,28 +565,28 @@
     "devise": "SEK",
     "bourse": "Nasdaq Stockholm",
     "actuel": {
-     "valeur": 134.6,
-     "date_valeur": "2026-11-27"
+     "valeur": 137.3,
+     "date_valeur": "2026-12-02"
     },
     "periodes": {
      "1m": {
-      "valeur": 117.9,
-      "date_valeur": "2026-10-27",
-      "variation": 14.16,
+      "valeur": 112.2,
+      "date_valeur": "2026-11-02",
+      "variation": 22.37,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 82.8,
-      "date_valeur": "2025-11-27",
-      "variation": 62.56,
+      "valeur": 81.8,
+      "date_valeur": "2025-12-02",
+      "variation": 67.85,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 33.1,
-      "date_valeur": "2021-11-26",
-      "variation": 306.65,
+      "valeur": 33.54,
+      "date_valeur": "2021-12-02",
+      "variation": 309.36,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -599,11 +599,51 @@
    "veille_actualites": true,
    "actualites": [
     {
+     "id": "ea9f1d3f754f",
+     "date": "2026-12-02",
+     "titre": "Attendo's major shareholder Jofam sells shares for SEK102m",
+     "source": "www.marketscreener.com",
+     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNGhsblRuV3dvbUg5M2ZTaEVjWnZRSlowOW1LbFBDa18zMWVicGFaalpPRkZxY3NfVkotQzRTT1QyMGdJckhGTFR3WjFoX0NycXROQ3V5VGhTZGRHRVBFbzJJOFJvMHZ2SGt6SU9kRmdfcnRvdDY5bDVfY3Fub1ItSmEwWFhOZFEtOXNfeG5oZVh0cHY2RDhqT2FoTmVXYjdsLTlvN3lGcHhRVDhRMmxucA?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "84ada94659d1",
      "date": "2026-12-01",
      "titre": "Petpooja’s Attendo Platform: Digital Access for Over 14 Lakh Employees in India",
      "source": "The Tribune",
      "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTXhVNVVSN09FbTZJa0lYR0pmelR6ZFFaLUtxMEc1OTZhR01CdnpKb0FEMDZDN3U3RDl6VTFBNDJwRnlKc0N0cGZ5RDFJWGJBSWhBeHg1X0p3eTd6Y3ZOMnlKZnYxS2NSY3hwSXQ3ZWZfbkFrNGl3SFQxVXBBT3diRDg1N1pzTi1sb1FCaGRMV3JZNVVaVWhOUlBBelhabHZ0QWNXa2Q2b2RYZ294azhybW5RWUhZaUtibU1seUdidTR3Vmp1?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "e9e485935c91",
+     "date": "2026-12-01",
+     "titre": "Attendo Rolls Out Background Verification Built for Indian SMEs",
+     "source": "ACCESS Newswire",
+     "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUTFhd1ViRkhoaDl3TE1TMkRDZEpkVDUxVExER0Z6NHU4TTBpNDBiNGxjNS0yLWhNRFlIdWttUUNJcVhFUlN4cmlwX3VrZFlRQjRhTUxRTVluLVA2OGphd1o4U0VSUUx5TkkyZlpTaEVHZmo4R2lFZjdTdDBmY0Jzd1lOT1RBcVhXSFNfTHJJVkxVbk0zWS1la0ZWc1gzalZiTkVtRVhVZHZKS0JJeXA5c3BsRmc1VktmV21MeEN4N3dnSnFjRUpMY1RhTzVfcHduaFR4a1dWQXFGWEE3dFpja19sOA?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "6973d2f94359",
+     "date": "2026-12-01",
+     "titre": "Swedbank Robur reduces its holding in Attendo below 5 percent",
+     "source": "www.marketscreener.com",
+     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWWplcVlHa1JqN0tpWmJXd0FVUnBZNUR0MGxvY3l4RjA4bWotc0xxemNvR2lJbHVUcHZWNGsyQ1J2NFNsbEhpb2o5NjdtV3NyajR5b0dNX2dBTEhkUTk0SnFTUXBkVmZPcWp5S20xM3R6X2F2MFhSWWpST2dBbmltQW1CSi1ockw1QXBVZ1hCWEhSeXJvbjhvSURzOW5wRlNTUVNKbVp0SHZ3TmdNcEgwelhsa3c?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "c6b791a5ea5b",
+     "date": "2026-12-01",
+     "titre": "40,000 Businesses and 14 Lakh Employees: Attendo Brings Digital HR to the Blue-Collar Workforce",
+     "source": "Oneindia",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQk5hbURVNEN1ejlwRFpIM0oteUg2OWdyZ3Fjc3ZuY3ZGR19mNHJGeUxjNU1NMGgxQVRsSjZtY1RZSWYtanBtQl90VVdYVUx3ckpyVll0eTE0bHlnUWg5Mk9Tbm04eGhPWnJwNkhrM1d3cG9kRWZSX2pFRElMNndzcXd6bjFMRDVfNi04S1pwSDY1enB3X0NSU1V3aXA0N1BSU1NQZG0wX3FVY0NMMW5ncGtQUQ?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []
@@ -634,46 +674,6 @@
      "titre": "Petpooja's Attendo Reaches 40,000+ Businesses, Connecting Over 14 Lakh Employees Through Digital HR",
      "source": "Mid-Day",
      "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZE1yNVJLcHYtM0tzYmZIUzFUWm1SSE8xM0g1QmpQVGk0YkRoeFoxOE5UejU1M1BMUXdwaE1vZWdYNi14a252Z1V4c0s2ZUJpVDFnSWRKc05XdC1YZjV2MVdUR1BHYmVKTXpwYXU5UG9uYWRWZldwUkxmNmJyZVNTbjdhRGlkVng1ejkwanl0T0k2bE10Mnh4OGw4MG1hbmwwT2VDSGxzRnJBQlB6dUVWNGFZaUxTa3ZZdG5ha3Z3anZNdXdNZDdUMmluZzhuSjJ6bWUxUUtWcjNJRy1B?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "dbe9c6850ad6",
-     "date": "2026-11-28",
-     "titre": "Attendo Builds an HR App Simple Enough for Every Frontline Worker",
-     "source": "The Sunday Guardian",
-     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaW5VNzNrMUk2US0zMHZuQkVXd3hrUWdJdFc4V3NDSEdMOG5aNDlYRGQ5NVYzeE5ZeFNoamZrNGhiVnhzd2ZwTk5xblZZOEdabXo0X2ZhWTN2NWJEM05LLURtVEhWbk9LeVgxZ3ZUbWhCOU9meU4yUnRxd0FSLUJrS0liNzlmM1IzU09UWjFQa2Y5N1hoUlFYXzJPUzJSNU5zR1lhSjBEdGJvVExiTUJ3R0FkYjNCMHdJODdR0gG7AUFVX3lxTE1pblU3M2sxSTZRLTMwdm5CRVd3eGtRZ0l0VzhXc0NIR0w4blo0OVhEZDk1VjN4Tll4U2hqZms0aGJWeHN3ZnBOTnFuVlk4R1ptejRfZmFZM3Y1YkQzTkstRG1USFZuT0t5WDFndlRtaEI5T2Z5TjJSdHF3QVItQmtLSWI3OWYzUjNTT1RaMVBrZjk3WGhSUVhfMk9TMlI1TnNHWWFKMER0Ym9UTGJNQndHQWRiM0Iwd0k4N1E?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "0c060572b864",
-     "date": "2026-11-28",
-     "titre": "Attendo Steps In As The HR Department For India's Small Businesses",
-     "source": "ABP Live English",
-     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMzROU2o5WEQtVnQ5OXZ5UldaTFZNZVJKR1oyV0RZR2wtS0FTZm5FU3FxTkJmQjJ4SnNQOWJ4ek1Sazg1b1l5MHZEZTh4cEVhdTUwdFhENXpJeE1FVjlCcm9UT01XclBZRW5jR1BMb2FpTXF2T05MYmpoMnFaY0g1MnQ3WEdZYVg5SHBxdEMzVzV6cDJ4WnkxUkRERE1iRHhGRzYtLWVEd2NmcEpGMkNv?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "56b333c4b940",
-     "date": "2026-11-25",
-     "titre": "Small Businesses Without an HR Team Can Now Lean on Attendo",
-     "source": "ThePrint",
-     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1NnSnRIRU5xb2NyZzhfUi01N2hmd01QSmQ5ZXFHdFYybzI2dFZ1aU1DS0ZnWGdCdHhoMHE2eWZWMkNQdndFb0IyM0ZZSGVzNnVzYUViRm1PeHhlWUt6RXFENTQzenFIOHhwZ2d5eEhxVDI5SGlnc2xIc3ZvSmV4c21zVFNzRWJCa1FsaWVBa254UEZ6T3pWcktHbHHSAaIBQVVfeXFMTWFsWVVYZWJTbWpOWlo4WE1Hb2Q0TjQ3Rm1oNGE3S3p5TVREYVFiNzBFaHdGbEswUDVaT2lTNTZUSVN0bi1VckNvd2NDUGxPVDY0TFZrYm92WWd3U0FzZjFiMUstSS05R3ZPNmdLOFd0YnBlVEljTXc1Y3ZIMGVKSVZJTjF3aFFVbWluS3BKUE9IbllLbHZ5NkZxYWNZSnJyX3RB?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "9a2c6ea1ea35",
-     "date": "2026-11-24",
-     "titre": "Attendo: Decision affects approximately 30 permanent employees and 160 care recipients",
-     "source": "www.marketscreener.com",
-     "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNREFTMVpOMk9nT01JbjFWYXhNeHJMeFppU3RUdXhaWjI2NzBWc0g1M1MyM0xNWkRlRnYyV3N2Y2NMZGE2Ni1zR3pCRWhlZVVmWkFQZWxfYkhpVGdKUnRzdUsyeWZQNWo1OW80NXNibDdtU05aWUZKcEV3YTh6TUl5UG1DVEsyektUdkhSZEh4dWlnNU51QjBzWnJBMVNzcDJqQ3h3VGZsdXR4dE81SFZ4WHdnNnB5RG5SbGx1dllPbDVTMzN0d1RtT0o1S0ZJMHdXX1pwWQ?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []

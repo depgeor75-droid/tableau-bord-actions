@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-01T08:56:37+01:00",
+ "genere_le": "2026-12-02T12:25:36+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -12,9 +12,9 @@
   "autres": "Autres"
  },
  "synthese": {
-  "debut": "2026-06-01",
-  "fin": "2026-12-01",
-  "total": 122,
+  "debut": "2026-06-02",
+  "fin": "2026-12-02",
+  "total": 123,
   "officiels": 15,
   "compteurs": {
    "resultats": 16,
@@ -24,7 +24,7 @@
    "financement": 12,
    "locataires": 0,
    "cofinimmo": 16,
-   "autres": 42
+   "autres": 43
   },
   "par_mois": [
    {
@@ -103,9 +103,11 @@
    {
     "mois": "2026-12",
     "libelle": "déc. 26",
-    "total": 0,
+    "total": 1,
     "officiels": 0,
-    "par_categorie": {}
+    "par_categorie": {
+     "autres": 1
+    }
    }
   ],
   "derniers_officiels": [
@@ -118,6 +120,18 @@
  },
  "synthese_ia": null,
  "articles": [
+  {
+   "id": "fc6feb91c75b",
+   "date": "2026-12-01",
+   "titre": "Aedifica : CEO debate at Finance Avenue 2026",
+   "source": "www.marketscreener.com",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdGkxX1BaVFdRaGlSWGRXRm5IbF9xZDFZbzByNzhvTUxfUXVPNTA1MTh4S3RmaEVPRUtEdnBSV09wcjQ3NWFLVnFsTzVVYmgzclR6WlVxSXlZd1dnZ0ZJamgtZWE1blVUNExBOWtTZ3JpYldiRkFab3pnLWJNc3FlWC1nWjk0ZUpXTHRENG50dC1td2JfNzZVaWNFdw?oc=5",
+   "langue": "en",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-02"
+  },
   {
    "id": "952c22ca154a",
    "date": "2026-11-28",
@@ -180,10 +194,10 @@
   },
   {
    "id": "cf5535bf3306",
-   "date": "2026-11-26",
+   "date": "2026-11-25",
    "titre": "Clifford Chance advises global coordinators and bookrunners on Aedifica's €500 million sustainability bond issuance",
-   "source": "Legal Desire",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZzhiVUNVRE9ESU1hTXNZWkJMWmdxdzZZcHh5RGw0OXhuSFc5T3hPRXlod0UzTVYtUms2dkxYUmJUQ05GTTd3T282Y1V5cjBqYTdhWmIwRFhoVUVsbTIybFlzNEV1VGxfRHB5S0ptcUZRajFZM1FzNkdZeHdPUFd0R20wX3F6NktETlQtYjEybGxpUERSanN0OV9jTWhMT2FEQktVc08wT3JRWVkyYS1tRkNpY0hqcDlUVEVVbTBHbVNKMklyai1xeDdEa3p0U195Q3U1UW9R?oc=5",
+   "source": "Clifford Chance",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZHd6N201ZDdaVENvbWc0ZWtEM1pPOTUtenl4c2ZzNmMxSVh4dktzV0FZTWRJcnhLNmlhaDZhZzRsQ2JqeWFmT1NFQndQemd2b09CWkFSSTlUZDBCenQtWTF6OE9wU2J2NHVqWWRkZVNiT1dYYjdaNlVSWmdaZFdmVV8yb2dfRW9LYXdaYWNFNkYzN2ZtcXYycUZjWmI4XzdfVW8yaklPTUczWW9HUHFzdnVBd2NrYVkzWVczYjU5bHp6LUFmNmttVjJ2dE1aeVlhOWVsNjZINmszVmlUU2RhZ09FTXFWemZJbDliS2ZNaFVPelRhdGpnd2ZIbw?oc=5",
    "langue": "en",
    "extrait": "",
    "officiel": false,
@@ -314,8 +328,8 @@
    "id": "0c2d84f55b05",
    "date": "2026-11-19",
    "titre": "KBC Securities verlaagt koersdoel Aedifica",
-   "source": "MarketScreener Nederland",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjFFN19HZmd2b0JWMTRhZGMtbXJjaUsyRlNyYzJEejdnMlZ6cUNOZS0zTUM0UXZMM0k0UHYyYURueEQ5YjJRSHFDdUt3X21uN3lESlJrUUFZNU5OVGJBdEtqQkdmNENzSEVQU1R5SFJLNTF3OEVieGo2V2lhRHhFOU1uNmU5ODVFdXdIcVpzNXgzcDZTOG1qN3pPUXJTYTJnX21R?oc=5",
+   "source": "Beursduivel.be",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS012VkNvNTFQQU1YOXAyZkxIc2tNbnh0bmZLVjIzekdGTU9rMzh5WUZNY2thWVB1UFFvczY3bWpwLXJERUZZTlhWWFN6QS1abEx6b1NEV0VGQzVxcXhlaW1xcTdMbmRiSjF0UjdycFhyU2VVb1BKZHV6T3A5M0RYYlRDSFNvMW1GaEJVUi1CaV9tZw?oc=5",
    "langue": "nl",
    "extrait": "",
    "officiel": false,
@@ -1739,6 +1753,18 @@
    "vu_le": "2026-11-21"
   },
   {
+   "id": "a2407cf04695",
+   "date": "2026-04-28",
+   "titre": "UCB pèse sur le Bel 20 | Avis de brokers sur Bekaert, Aedifica, Ageas, Azelis, Aperam et WDP | Position \"short\" sur UCB (+Briefing)",
+   "source": "L'Echo",
+   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNVG8yUEpqamhtWHdvRnBxR0lQUlJqMHdCbnVxTmZMY1VnVmdYOE9HbGNWX1lPSGxVNjZ1VHpHX3lQdFhjNW5kVGE5MjNvOTJ1aGRodjdlTWRfZHNMZnpzWWZ5aEh6bDU3UzFxZjZLRUZMVGVoT3k0MWtSSWZDX2JEajRnN0JiSDRBZjBLeW94bDNQWFlyUWRsdVB2ckV6SFZfUVZOczRLbnBPVnhsVFhYTmxBZVlsX2FGZmNTY1BDMmhQZU5ZVXZBaE1obms0blprcjMzWEF5Y0g0eWo2TllKMF84dzd2Mm1oZnQyUlJyMFhVX3hTa2R5OWJJbjNKYjFmd3VIdGowUzhBWC1GOUU5Sm93ZVZTaHc?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-02"
+  },
+  {
    "id": "e6157a09064c",
    "date": "2026-04-21",
    "titre": "Cofinimmo/Aedifica : calcul du cash reçu lors de l’échange",
@@ -2642,7 +2668,7 @@
    "id": "d9d4ac620d1b",
    "date": "2025-10-28",
    "titre": "Aedifica zal voor fusie met Cofinimmo 300 miljoen euro zorgvastgoed in België verkopen",
-   "source": "Made in",
+   "source": "made-in.be",
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc3Z3TFhTaU9VdEktYUt6eDRGLUE3SEwyQWdzNzk2Rm5nZkxzUW1KTjVUUVYxYjdJTzdrbFlHVllIa2JIWEhzQ09iRVFFTG01MWxlWmZwa25BWkhIR0c4cllnT3BwN0tza2FsUS15eGhqSjBMaE1wMHRsY0NWci1zOXB4RjhQemZaOHlnRmhjWjdERlgzVjJ5Y3ZlNUtUTUdaS0VNYjhfakFUaWFQREt4bUJIRjQ1ckFQZ05ReFpZb2ZvSFk?oc=5",
    "langue": "nl",
    "extrait": "",
