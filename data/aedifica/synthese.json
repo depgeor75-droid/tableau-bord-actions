@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-02T12:25:52+01:00",
+ "genere_le": "2026-12-02T15:39:41+01:00",
  "societe": {
   "id": "aedifica",
   "nom": "Aedifica",
@@ -11,11 +11,11 @@
  },
  "seance": {
   "date": "2026-12-02",
-  "cours": 67.1,
+  "cours": 67.2,
   "veille": 67.1,
   "date_veille": "2026-12-01",
-  "variation_pct": 0.0,
-  "variation_eur": 0.0,
+  "variation_pct": 0.15,
+  "variation_eur": 0.1,
   "source": "Yahoo Finance (AED.BR), corrigé des augmentations de capital"
  },
  "tuiles": [
@@ -144,41 +144,41 @@
     66.4,
     63.6,
     67.65,
-    67.1
+    67.2
    ],
    "glossaire": "cours-de-cloture",
    "pourquoi": "Base de tout. C'est le cours réellement coté à la date (non corrigé des dividendes) : ce que vous voyiez à l'époque.",
    "frequence": "jour",
    "actuel": {
-    "valeur": 67.1,
+    "valeur": 67.2,
     "date_valeur": "2026-12-02"
    },
    "periodes": {
     "1m": {
      "valeur": 64.4,
      "date_valeur": "2026-11-02",
-     "variation": 4.19,
+     "variation": 4.35,
      "unite_variation": "%",
      "impact": "favorable"
     },
     "1a": {
      "valeur": 66.0,
      "date_valeur": "2025-12-02",
-     "variation": 1.67,
+     "variation": 1.82,
      "unite_variation": "%",
      "impact": "favorable"
     },
     "5a": {
      "valeur": 112.5994,
      "date_valeur": "2021-12-02",
-     "variation": -40.41,
+     "variation": -40.32,
      "unite_variation": "%",
      "impact": "defavorable"
     },
     "10a": {
      "valeur": 66.6697,
      "date_valeur": "2016-12-02",
-     "variation": 0.65,
+     "variation": 0.8,
      "unite_variation": "%",
      "impact": "favorable"
     }
@@ -495,109 +495,109 @@
    "sens_favorable": "baisse",
    "signe": false,
    "mini": [
-    2.76,
-    2.83,
+    2.75,
     2.85,
-    2.85,
-    2.85,
-    2.85,
-    2.86,
-    2.83,
-    2.87,
-    2.85,
+    2.84,
     2.88,
     2.85,
-    2.77,
-    2.75,
-    2.72,
-    2.8,
-    2.89,
-    2.95,
-    2.97,
-    2.97,
-    3.03,
-    2.92,
-    3.05,
-    2.99,
-    3.03,
-    3.11,
-    2.99,
-    3.09,
-    3.15,
-    2.95,
-    2.95,
-    3.04,
-    3.05,
-    2.93,
-    2.97,
+    2.83,
+    2.86,
+    2.83,
+    2.9,
     2.85,
-    2.91,
-    3.1,
+    2.88,
+    2.83,
+    2.76,
+    2.74,
+    2.71,
+    2.76,
+    2.85,
+    2.96,
+    2.99,
+    3.02,
+    2.95,
+    2.99,
+    3.03,
+    2.97,
+    3.01,
+    3.05,
+    3.0,
+    3.08,
+    3.16,
+    2.98,
+    2.98,
+    3.03,
+    3.06,
+    2.92,
+    2.93,
+    2.86,
+    2.93,
+    3.11,
     3.12,
+    3.15,
     3.13,
-    3.18,
-    3.18,
-    3.1,
-    3.2,
-    3.2,
-    3.24,
+    3.16,
+    3.11,
+    3.16,
     3.25,
+    3.24,
+    3.27,
+    3.36,
     3.39,
-    3.39,
-    3.53,
-    3.5,
-    3.57,
-    3.58,
-    3.45,
+    3.56,
     3.46,
-    3.42,
+    3.58,
+    3.6,
+    3.49,
+    3.43,
+    3.43,
+    3.33,
+    3.36,
+    3.32,
+    3.24,
     3.38,
-    3.37,
-    3.31,
-    3.26,
-    3.37,
-    3.38,
-    3.22,
-    3.28
+    3.32,
+    3.25,
+    3.33
    ],
    "glossaire": "bund",
    "pourquoi": "Indicateur n° 1. Quand le taux long allemand monte, le dividende d'une SIR devient moins attractif et la valeur des immeubles peut baisser.",
    "frequence": "jour",
    "actuel": {
-    "valeur": 3.28,
-    "date_valeur": "2026-12-01"
+    "valeur": 3.33,
+    "date_valeur": "2026-12-02"
    },
    "periodes": {
     "1m": {
-     "valeur": 3.34,
-     "date_valeur": "2026-10-30",
-     "variation": -0.06,
+     "valeur": 3.31,
+     "date_valeur": "2026-11-02",
+     "variation": 0.02,
      "unite_variation": "pt",
-     "variation_pb": -6.0,
-     "impact": "favorable"
+     "variation_pb": 2.0,
+     "impact": "defavorable"
     },
     "1a": {
-     "valeur": 2.72,
-     "date_valeur": "2025-12-01",
-     "variation": 0.56,
+     "valeur": 2.76,
+     "date_valeur": "2025-12-02",
+     "variation": 0.57,
      "unite_variation": "pt",
-     "variation_pb": 56.0,
+     "variation_pb": 57.0,
      "impact": "defavorable"
     },
     "5a": {
-     "valeur": -0.32,
-     "date_valeur": "2021-12-01",
-     "variation": 3.6,
+     "valeur": -0.36,
+     "date_valeur": "2021-12-02",
+     "variation": 3.69,
      "unite_variation": "pt",
-     "variation_pb": 360.0,
+     "variation_pb": 369.0,
      "impact": "defavorable"
     },
     "10a": {
-     "valeur": 0.31,
-     "date_valeur": "2016-12-01",
-     "variation": 2.97,
+     "valeur": 0.33,
+     "date_valeur": "2016-12-02",
+     "variation": 3.0,
      "unite_variation": "pt",
-     "variation_pb": 297.0,
+     "variation_pb": 300.0,
      "impact": "defavorable"
     }
    },
@@ -984,41 +984,41 @@
     6101.3301,
     5797.75,
     5929.4399,
-    6178.0898
+    6182.3501
    ],
    "glossaire": "bel-20",
    "pourquoi": "Baromètre du marché belge : permet de voir si Aedifica fait mieux ou moins bien que la bourse de Bruxelles.",
    "frequence": "jour",
    "actuel": {
-    "valeur": 6178.0898,
+    "valeur": 6182.3501,
     "date_valeur": "2026-12-02"
    },
    "periodes": {
     "1m": {
      "valeur": 5876.7598,
      "date_valeur": "2026-11-02",
-     "variation": 5.13,
+     "variation": 5.2,
      "unite_variation": "%",
      "impact": "favorable"
     },
     "1a": {
      "valeur": 5010.359863,
      "date_valeur": "2025-12-02",
-     "variation": 23.31,
+     "variation": 23.39,
      "unite_variation": "%",
      "impact": "favorable"
     },
     "5a": {
      "valeur": 4158.02002,
      "date_valeur": "2021-12-02",
-     "variation": 48.58,
+     "variation": 48.68,
      "unite_variation": "%",
      "impact": "favorable"
     },
     "10a": {
      "valeur": 3427.610107,
      "date_valeur": "2016-12-02",
-     "variation": 80.24,
+     "variation": 80.37,
      "unite_variation": "%",
      "impact": "favorable"
     }
@@ -1101,41 +1101,41 @@
     28.06,
     27.18,
     28.345,
-    28.275
+    28.48
    ],
    "glossaire": "indice-immobilier-cote-europeen",
    "pourquoi": "Compare Aedifica à son secteur : cours de l'ETF iShares European Property Yield, qui réplique un indice de foncières cotées européennes.",
    "frequence": "jour",
    "actuel": {
-    "valeur": 28.275,
+    "valeur": 28.48,
     "date_valeur": "2026-12-02"
    },
    "periodes": {
     "1m": {
      "valeur": 27.515,
      "date_valeur": "2026-11-02",
-     "variation": 2.76,
+     "variation": 3.51,
      "unite_variation": "%",
      "impact": "favorable"
     },
     "1a": {
      "valeur": 30.434999,
      "date_valeur": "2025-12-02",
-     "variation": -7.1,
+     "variation": -6.42,
      "unite_variation": "%",
      "impact": "defavorable"
     },
     "5a": {
      "valeur": 43.084999,
      "date_valeur": "2021-12-02",
-     "variation": -34.37,
+     "variation": -33.9,
      "unite_variation": "%",
      "impact": "defavorable"
     },
     "10a": {
      "valeur": 35.0,
      "date_valeur": "2016-12-02",
-     "variation": -19.21,
+     "variation": -18.63,
      "unite_variation": "%",
      "impact": "defavorable"
     }
@@ -1218,41 +1218,41 @@
     12.88,
     12.56,
     13.12,
-    13.26
+    13.24
    ],
    "glossaire": "pairs",
    "pourquoi": "Autre SIR belge d'immobilier de santé : si elle baisse aussi, le mouvement touche tout le secteur.",
    "frequence": "jour",
    "actuel": {
-    "valeur": 13.26,
+    "valeur": 13.24,
     "date_valeur": "2026-12-02"
    },
    "periodes": {
     "1m": {
      "valeur": 12.44,
      "date_valeur": "2026-11-02",
-     "variation": 6.59,
+     "variation": 6.43,
      "unite_variation": "%",
      "impact": "favorable"
     },
     "1a": {
      "valeur": 11.868206,
      "date_valeur": "2025-12-02",
-     "variation": 11.73,
+     "variation": 11.56,
      "unite_variation": "%",
      "impact": "favorable"
     },
     "5a": {
      "valeur": 23.817984,
      "date_valeur": "2021-12-02",
-     "variation": -44.33,
+     "variation": -44.41,
      "unite_variation": "%",
      "impact": "defavorable"
     },
     "10a": {
      "valeur": 16.724617,
      "date_valeur": "2016-12-02",
-     "variation": -20.72,
+     "variation": -20.84,
      "unite_variation": "%",
      "impact": "defavorable"
     }
@@ -1272,103 +1272,103 @@
    "sens_favorable": "hausse",
    "signe": false,
    "mini": [
-    203.87,
-    191.07,
-    190.4,
-    186.43,
-    189.64,
-    184.73,
-    186.08,
-    188.18,
-    181.96,
-    183.94,
-    187.5,
-    197.25,
-    210.72,
-    208.19,
-    208.45,
-    206.85,
-    207.72,
-    210.18,
-    195.94,
-    195.53,
-    198.86,
-    204.7,
-    210.99,
-    209.45,
-    208.75,
-    217.34,
-    216.47,
-    217.5,
-    212.61,
-    216.17,
+    204.31,
+    184.97,
+    189.16,
+    186.86,
+    188.0,
+    185.66,
+    186.68,
+    191.38,
+    183.68,
+    185.69,
+    185.48,
+    200.84,
+    215.48,
+    209.54,
+    207.12,
+    205.05,
     205.33,
-    200.85,
-    211.36,
-    213.5,
-    217.67,
-    227.73,
-    232.69,
-    231.59,
-    241.49,
-    245.04,
-    243.57,
-    233.1,
-    236.92,
-    234.44,
-    235.73,
-    241.15,
-    236.24,
-    236.17,
-    235.62,
-    232.26,
-    229.87,
-    232.9,
-    224.16,
-    225.47,
-    234.63,
-    234.19,
-    226.72,
-    239.0,
-    245.01,
-    244.93,
-    247.25,
-    245.14,
-    241.99
+    213.16,
+    195.0,
+    195.77,
+    202.33,
+    206.34,
+    211.33,
+    206.39,
+    210.0,
+    216.91,
+    212.95,
+    220.14,
+    218.0,
+    218.13,
+    197.36,
+    206.93,
+    210.67,
+    206.55,
+    221.43,
+    226.97,
+    237.59,
+    234.55,
+    243.25,
+    247.05,
+    241.08,
+    231.57,
+    235.04,
+    235.52,
+    237.4,
+    241.56,
+    240.42,
+    237.25,
+    234.21,
+    228.87,
+    233.61,
+    230.24,
+    225.78,
+    230.29,
+    234.85,
+    237.4,
+    227.2,
+    241.17,
+    247.35,
+    244.46,
+    243.19,
+    246.18,
+    244.17
    ],
    "glossaire": "pairs",
    "pourquoi": "Plus grande foncière de santé cotée au monde (New York) : donne le ton du secteur.",
    "frequence": "jour",
    "actuel": {
-    "valeur": 241.99,
-    "date_valeur": "2026-12-01"
+    "valeur": 244.17,
+    "date_valeur": "2026-12-02"
    },
    "periodes": {
     "1m": {
-     "valeur": 234.6,
-     "date_valeur": "2026-10-30",
-     "variation": 3.15,
+     "valeur": 239.0,
+     "date_valeur": "2026-11-02",
+     "variation": 2.16,
      "unite_variation": "%",
      "impact": "favorable"
     },
     "1a": {
-     "valeur": 203.899994,
-     "date_valeur": "2025-12-01",
-     "variation": 18.68,
+     "valeur": 203.199997,
+     "date_valeur": "2025-12-02",
+     "variation": 20.16,
      "unite_variation": "%",
      "impact": "favorable"
     },
     "5a": {
-     "valeur": 79.360001,
-     "date_valeur": "2021-12-01",
-     "variation": 204.93,
+     "valeur": 82.080002,
+     "date_valeur": "2021-12-02",
+     "variation": 197.48,
      "unite_variation": "%",
      "impact": "favorable"
     },
     "10a": {
-     "valeur": 61.41,
-     "date_valeur": "2016-12-01",
-     "variation": 294.06,
+     "valeur": 62.779999,
+     "date_valeur": "2016-12-02",
+     "variation": 288.93,
      "unite_variation": "%",
      "impact": "favorable"
     }
@@ -1638,7 +1638,7 @@
     66.4,
     63.6,
     67.65,
-    67.1
+    67.2
    ],
    "glossaire": "rendement-total",
    "pourquoi": "Pour une SIR, le dividende pèse lourd dans le gain : ce chiffre additionne la variation du cours et les dividendes réinvestis.",
@@ -1652,31 +1652,31 @@
     "1m": {
      "valeur": 64.4,
      "date_valeur": "2026-11-02",
-     "variation": 4.19,
+     "variation": 4.35,
      "unite_variation": "%",
      "impact": "favorable"
     },
     "1a": {
      "valeur": 62.2686,
      "date_valeur": "2025-12-02",
-     "variation": 7.76,
+     "variation": 7.92,
      "unite_variation": "%",
      "impact": "favorable"
     },
     "5a": {
      "valeur": 86.1923,
      "date_valeur": "2021-12-02",
-     "variation": -22.15,
+     "variation": -22.03,
      "unite_variation": "%",
-     "annualise": -4.88,
+     "annualise": -4.86,
      "impact": "defavorable"
     },
     "10a": {
      "valeur": 39.589,
      "date_valeur": "2016-12-02",
-     "variation": 69.49,
+     "variation": 69.74,
      "unite_variation": "%",
-     "annualise": 5.42,
+     "annualise": 5.43,
      "impact": "favorable"
     }
    },
@@ -1758,41 +1758,41 @@
     6150.8049,
     5891.4336,
     6266.5957,
-    6215.6477
+    6224.911
    ],
    "glossaire": "capitalisation-boursiere",
    "pourquoi": "Taille de la société en bourse : cours × nombre d'actions.",
    "frequence": "jour",
    "actuel": {
-    "valeur": 6215.647728,
+    "valeur": 6224.910989,
     "date_valeur": "2026-12-02"
    },
    "periodes": {
     "1m": {
      "valeur": 5965.539698,
      "date_valeur": "2026-11-02",
-     "variation": 4.19,
+     "variation": 4.35,
      "unite_variation": "%",
      "impact": "favorable"
     },
     "1a": {
      "valeur": 3138.307854,
      "date_valeur": "2025-12-02",
-     "variation": 98.06,
+     "variation": 98.35,
      "unite_variation": "%",
      "impact": "favorable"
     },
     "5a": {
      "valeur": 4088.276693,
      "date_valeur": "2021-12-02",
-     "variation": 52.04,
+     "variation": 52.26,
      "unite_variation": "%",
      "impact": "favorable"
     },
     "10a": {
      "valeur": 946.178516,
      "date_valeur": "2016-12-02",
-     "variation": 556.92,
+     "variation": 557.9,
      "unite_variation": "%",
      "impact": "favorable"
     }
@@ -1875,41 +1875,41 @@
     -14.6749,
     -19.6868,
     -14.5725,
-    -15.2671
+    -15.1408
    ],
    "glossaire": "decote-prime",
    "pourquoi": "Cher ou bon marché ? Écart entre le cours et la valeur comptable par action (EPRA NTA). Négatif = décote.",
    "frequence": "jour",
    "actuel": {
-    "valeur": -15.267079,
+    "valeur": -15.140801,
     "date_valeur": "2026-12-02"
    },
    "periodes": {
     "1m": {
      "valeur": -17.244924,
      "date_valeur": "2026-11-02",
-     "variation": 1.9778,
+     "variation": 2.1041,
      "unite_variation": "pt",
      "impact": "neutre"
     },
     "1a": {
      "valeur": -13.815618,
      "date_valeur": "2025-12-02",
-     "variation": -1.4515,
+     "variation": -1.3252,
      "unite_variation": "pt",
      "impact": "neutre"
     },
     "5a": {
      "valeur": 55.954848,
      "date_valeur": "2021-12-02",
-     "variation": -71.2219,
+     "variation": -71.0956,
      "unite_variation": "pt",
      "impact": "neutre"
     },
     "10a": {
      "valeur": 39.915425,
      "date_valeur": "2016-12-02",
-     "variation": -55.1825,
+     "variation": -55.0562,
      "unite_variation": "pt",
      "impact": "neutre"
     }
@@ -1992,41 +1992,41 @@
     6.3253,
     6.6038,
     6.2084,
-    6.2593
+    6.25
    ],
    "glossaire": "rendement-du-dividende",
    "pourquoi": "Revenu annuel par rapport au cours : dividende brut de l'exercice ÷ cours.",
    "frequence": "jour",
    "actuel": {
-    "valeur": 6.259314,
+    "valeur": 6.25,
     "date_valeur": "2026-12-02"
    },
    "periodes": {
     "1m": {
      "valeur": 6.521739,
      "date_valeur": "2026-11-02",
-     "variation": -0.2624,
+     "variation": -0.2717,
      "unite_variation": "pt",
      "impact": "neutre"
     },
     "1a": {
      "valeur": 6.060606,
      "date_valeur": "2025-12-02",
-     "variation": 0.1987,
+     "variation": 0.1894,
      "unite_variation": "pt",
      "impact": "neutre"
     },
     "5a": {
      "valeur": 3.019554,
      "date_valeur": "2021-12-02",
-     "variation": 3.2398,
+     "variation": 3.2304,
      "unite_variation": "pt",
      "impact": "neutre"
     },
     "10a": {
      "valeur": 3.374846,
      "date_valeur": "2016-12-02",
-     "variation": 2.8845,
+     "variation": 2.8752,
      "unite_variation": "pt",
      "impact": "neutre"
     }
@@ -2109,41 +2109,41 @@
     12.4112,
     11.8879,
     12.6449,
-    12.5421
+    12.5607
    ],
    "glossaire": "multiple",
    "pourquoi": "Nombre d'années de bénéfice récurrent que l'on paie en achetant l'action.",
    "frequence": "jour",
    "actuel": {
-    "valeur": 12.542056,
+    "valeur": 12.560748,
     "date_valeur": "2026-12-02"
    },
    "periodes": {
     "1m": {
      "valeur": 12.037383,
      "date_valeur": "2026-11-02",
-     "variation": 4.19,
+     "variation": 4.35,
      "unite_variation": "%",
      "impact": "neutre"
     },
     "1a": {
      "valeur": 12.815534,
      "date_valeur": "2025-12-02",
-     "variation": -2.13,
+     "variation": -1.99,
      "unite_variation": "%",
      "impact": "neutre"
     },
     "5a": {
      "valeur": 25.88492,
      "date_valeur": "2021-12-02",
-     "variation": -51.55,
+     "variation": -51.47,
      "unite_variation": "%",
      "impact": "neutre"
     },
     "10a": {
      "valeur": 21.164984,
      "date_valeur": "2016-12-02",
-     "variation": -40.74,
+     "variation": -40.65,
      "unite_variation": "%",
      "impact": "neutre"
     }
@@ -2296,46 +2296,46 @@
     2.9453,
     3.2838,
     2.9584,
-    2.9793
+    2.92
    ],
    "glossaire": "ecart-dividende-bund",
    "pourquoi": "Prime de risque : supplément de rendement offert par l'action par rapport à un placement sans risque. Indicateur de valorisation clé.",
    "frequence": "jour",
    "actuel": {
-    "valeur": 2.979314,
+    "valeur": 2.92,
     "date_valeur": "2026-12-02"
    },
    "periodes": {
     "1m": {
      "valeur": 3.211739,
      "date_valeur": "2026-11-02",
-     "variation": -0.2324,
+     "variation": -0.2917,
      "unite_variation": "pt",
-     "variation_pb": -23.2,
+     "variation_pb": -29.2,
      "impact": "defavorable"
     },
     "1a": {
      "valeur": 3.300606,
      "date_valeur": "2025-12-02",
-     "variation": -0.3213,
+     "variation": -0.3806,
      "unite_variation": "pt",
-     "variation_pb": -32.1,
+     "variation_pb": -38.1,
      "impact": "defavorable"
     },
     "5a": {
      "valeur": 3.379554,
      "date_valeur": "2021-12-02",
-     "variation": -0.4002,
+     "variation": -0.4596,
      "unite_variation": "pt",
-     "variation_pb": -40.0,
+     "variation_pb": -46.0,
      "impact": "defavorable"
     },
     "10a": {
      "valeur": 3.044846,
      "date_valeur": "2016-12-02",
-     "variation": -0.0655,
+     "variation": -0.1248,
      "unite_variation": "pt",
-     "variation_pb": -6.6,
+     "variation_pb": -12.5,
      "impact": "defavorable"
     }
    },
@@ -2348,7 +2348,7 @@
  },
  "valeur_comptable": {
   "date_cours": "2026-12-02",
-  "cours": 67.1,
+  "cours": 67.2,
   "nta": {
    "valeur": 79.19,
    "mesure": "EPRA NTA",
@@ -2376,11 +2376,11 @@
    }
   },
   "nombre_actions": 92632604.0,
-  "decote_pct": -15.27,
-  "decote_eur": -12.09,
-  "capitalisation_m_eur": 6215.6,
+  "decote_pct": -15.14,
+  "decote_eur": -11.99,
+  "capitalisation_m_eur": 6224.9,
   "valeur_comptable_totale_m_eur": 7335.6,
-  "potentiel_retour_nta_pct": 18.02,
+  "potentiel_retour_nta_pct": 17.84,
   "decote_historique": {
    "moyenne_10_ans": 24.43,
    "depuis": "2016-12-02",
@@ -2388,7 +2388,7 @@
    "date_minimum": "2023-10-25",
    "maximum": 118.84,
    "date_maximum": "2020-02-18",
-   "jours_moins_chers_pct": 23.0
+   "jours_moins_chers_pct": 24.0
   },
   "exercice": "2026",
   "statut_exercice": "prévision",
@@ -2396,10 +2396,10 @@
   "dividende_net": 2.94,
   "precompte_mobilier": 0.3,
   "precompte_note": "30 % depuis le 1er janvier 2026 (source : rapport financier intermédiaire T1 2026, p. 20). De 2017 à 2025, le taux réduit de 15 % s'appliquait (SIR investie à plus de 80 % en immobilier de santé dans l'Espace économique européen) ; le régime transitoire qui permettait de compter les actifs britanniques a pris fin avec l'exercice 2025.",
-  "rendement_brut_pct": 6.26,
+  "rendement_brut_pct": 6.25,
   "rendement_net_pct": 4.38,
   "epra_eps": 5.35,
-  "multiple": 12.54,
+  "multiple": 12.56,
   "source_exercice": {
    "url": "https://aedifica.eu/wp-content/uploads/2026/11/AED_CP2025_FR_Q3-2026_2026-11-18_BB_19.0.pdf",
    "page_dividende": 19,
@@ -2853,7 +2853,7 @@
    "id": "decote",
    "niveau": "attention",
    "titre": "Décote nettement plus forte que d'habitude",
-   "detail": "Écart cours/NTA de −15,3 %, contre +24,4 % en moyenne sur 10 ans (40 points d'écart, seuil : 10).",
+   "detail": "Écart cours/NTA de −15,1 %, contre +24,4 % en moyenne sur 10 ans (40 points d'écart, seuil : 10).",
    "indicateur": "decote_nta"
   }
  ],

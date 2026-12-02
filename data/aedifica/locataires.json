@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-02T12:25:51+01:00",
+ "genere_le": "2026-12-02T15:39:40+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -22,28 +22,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 4.62,
+     "valeur": 4.634,
      "date_valeur": "2026-12-02"
     },
     "periodes": {
      "1m": {
       "valeur": 3.152,
       "date_valeur": "2026-11-02",
-      "variation": 46.57,
+      "variation": 47.02,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
       "valeur": 3.832,
       "date_valeur": "2025-12-02",
-      "variation": 20.56,
+      "variation": 20.93,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
       "valeur": 26.34,
       "date_valeur": "2021-12-02",
-      "variation": -82.46,
+      "variation": -82.41,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 72.46,
+     "valeur": 72.6,
      "date_valeur": "2026-12-02"
     },
     "periodes": {
      "1m": {
       "valeur": 74.0,
       "date_valeur": "2026-11-02",
-      "variation": -2.08,
+      "variation": -1.89,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
       "valeur": 53.06,
       "date_valeur": "2025-12-02",
-      "variation": 36.56,
+      "variation": 36.83,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
       "valeur": 49.91,
       "date_valeur": "2021-12-02",
-      "variation": 45.18,
+      "variation": 45.46,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -236,21 +236,21 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 11.42,
+     "valeur": 11.48,
      "date_valeur": "2026-12-02"
     },
     "periodes": {
      "1m": {
       "valeur": 9.765,
       "date_valeur": "2026-11-02",
-      "variation": 16.95,
+      "variation": 17.56,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
       "valeur": 13.4,
       "date_valeur": "2025-12-02",
-      "variation": -14.78,
+      "variation": -14.33,
       "unite_variation": "%",
       "impact": "defavorable"
      },
@@ -565,28 +565,28 @@
     "devise": "SEK",
     "bourse": "Nasdaq Stockholm",
     "actuel": {
-     "valeur": 137.3,
+     "valeur": 137.6,
      "date_valeur": "2026-12-02"
     },
     "periodes": {
      "1m": {
       "valeur": 112.2,
       "date_valeur": "2026-11-02",
-      "variation": 22.37,
+      "variation": 22.64,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
       "valeur": 81.8,
       "date_valeur": "2025-12-02",
-      "variation": 67.85,
+      "variation": 68.22,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
       "valeur": 33.54,
       "date_valeur": "2021-12-02",
-      "variation": 309.36,
+      "variation": 310.26,
       "unite_variation": "%",
       "impact": "favorable"
      }

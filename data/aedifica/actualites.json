@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-02T12:25:36+01:00",
+ "genere_le": "2026-12-02T15:39:26+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -14,13 +14,13 @@
  "synthese": {
   "debut": "2026-06-02",
   "fin": "2026-12-02",
-  "total": 123,
+  "total": 124,
   "officiels": 15,
   "compteurs": {
    "resultats": 16,
    "dividende": 4,
    "cessions": 2,
-   "acquisitions": 30,
+   "acquisitions": 31,
    "financement": 12,
    "locataires": 0,
    "cofinimmo": 16,
@@ -42,10 +42,10 @@
    {
     "mois": "2026-07",
     "libelle": "juil. 26",
-    "total": 17,
+    "total": 18,
     "officiels": 3,
     "par_categorie": {
-     "acquisitions": 12,
+     "acquisitions": 13,
      "cofinimmo": 2,
      "autres": 3
     }
@@ -328,8 +328,8 @@
    "id": "0c2d84f55b05",
    "date": "2026-11-19",
    "titre": "KBC Securities verlaagt koersdoel Aedifica",
-   "source": "Beursduivel.be",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS012VkNvNTFQQU1YOXAyZkxIc2tNbnh0bmZLVjIzekdGTU9rMzh5WUZNY2thWVB1UFFvczY3bWpwLXJERUZZTlhWWFN6QS1abEx6b1NEV0VGQzVxcXhlaW1xcTdMbmRiSjF0UjdycFhyU2VVb1BKZHV6T3A5M0RYYlRDSFNvMW1GaEJVUi1CaV9tZw?oc=5",
+   "source": "MarketScreener Nederland",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjFFN19HZmd2b0JWMTRhZGMtbXJjaUsyRlNyYzJEejdnMlZ6cUNOZS0zTUM0UXZMM0k0UHYyYURueEQ5YjJRSHFDdUt3X21uN3lESlJrUUFZNU5OVGJBdEtqQkdmNENzSEVQU1R5SFJLNTF3OEVieGo2V2lhRHhFOU1uNmU5ODVFdXdIcVpzNXgzcDZTOG1qN3pPUXJTYTJnX21R?oc=5",
    "langue": "nl",
    "extrait": "",
    "officiel": false,
@@ -448,8 +448,8 @@
    "id": "cb721b72e7ab",
    "date": "2026-11-18",
    "titre": "Aedifica confirme ses perspectives pour 2026 après un 3e trimestre \"robuste\"",
-   "source": "DHnet",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObU0tRjJRSFhZR1RUOEtSdWp4eFdHaHlhUm5RVzhCeWF1YW1Tc2Z2bDVRdVFtZ2pDallmbnpDMWpIdVFkMFRIMnNLNXJjTTd2N29RczFldTlTRUoxTVpnVzJYQ0NTei03RTRFb3Y0T0pBeElQNE9ZWEY0N0FxblB1bGxkUXhLSkpHSVBhVWJqRWxUZ0FqUHVYd0JZZVJpZnNudnJuaUtqTnlVNjM0MlJ5LUVZY2xZQnFOUVJHN0xXMm45Ymd0amx0RnY0a2QzdU13NDlqc2F0MXEzRF9BSXY3ZnVUVGZlT0Q2?oc=5",
+   "source": "La Libre.be",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMjZNQVpYeTAyMThWdDJKbXc2aWNzLXVaa2kwNlF2bDdLaUwwekdkVmktdHYzbGtnTTdrTVpjc2tiUHRiWHZuREFuX2I1eFVHSnFJSkliOHQtMjZTSE9pbUZrWTd0Q18zWFltT0ZKM0xianlIcG5URi1ySUdDU1dWQXBjUVN2d0gwcTV2SklmN3A4VWtRTHpyT19MdkVJVjlRUlM2Wlc1Y2poRUsxNWlSQTJsRVZvQWR4d2xOZnlZQWIzSHdQTVZwUEMxcnBoMDZMWllvSEZpamwyY295N2M1NjEybzNWd0NUMGRJ?oc=5",
    "langue": "fr",
    "extrait": "",
    "officiel": false,
@@ -484,8 +484,8 @@
    "id": "eef7b4ec3a77",
    "date": "2026-11-18",
    "titre": "Aedifica bevestigt outlook na hogere winst",
-   "source": "De AandeelHouder",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQmRlMFFyYXdGbFZBZGUySlZfMXg2RUlxc2d1RVE0NlJEZzQxeEJ1RWhlVjcxcGVyamFwc1YtbVdiWWdJbUk2RFpidFpzXzkwaUpFRlUzTy1LN1NBbnZUZml1LVhtRFZaQXY1NzgzR1E0TVhQMFRJMHhmd0pDZUVhb29UV1hfdC1XNU1KeGI4d0JaQTdWVEc4?oc=5",
+   "source": "MarketScreener Nederland",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3Q3clZ5U1luUlI1Zzh0R0JyTWZxaDc1SWhWQ0ZJdXNreEZ6MW5nUmFoUUxHV3h1aHRoMHAtYWx5LTZXZ1VOWDdWZnI5enR1dDBERzE4YXhpTG9oS0xhLTVQZVdQbXh0Zmt6eEpicV9LcUd5QU9feHc0VW5zQWg4ZnJtYWo3OHcyVTZQbTdDWGw0NUZPV0VUb2hZeHNBdHFNbjJF?oc=5",
    "langue": "nl",
    "extrait": "",
    "officiel": false,
@@ -520,7 +520,7 @@
    "id": "4f6d684608e1",
    "date": "2026-11-12",
    "titre": "Aedifica haalt 500 miljoen euro op met duurzaamheidsobligatie na orderboek van 3 miljard euro",
-   "source": "www.dvo.be",
+   "source": "dvo.be",
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeUFPOENpbFNCMmpUckhDVDQ0djA0cDQ3TElNaThQRzNhVTN6TEJJR2JXVHRxb2ttTnFGMGdYVWRNazVzb3ROTzgtcXAtdnRDRk1nRlh5RzI3bVJUUWpUS0o2bU5HWDdBdEJtSWIxVXFPVVBZX2w3MHg2UkROZnJTN0x4WGhhM002MU1LUGJpX2tPcnByWV9iQVk1bUlmZHV1ZlBSVjFIaTB1VlpzZjhMTkZCWnJOWlFfQUdQeA?oc=5",
    "langue": "nl",
    "extrait": "",
@@ -1261,6 +1261,18 @@
    "vu_le": "2026-11-21"
   },
   {
+   "id": "46e677fb9b20",
+   "date": "2026-07-24",
+   "titre": "Aedifica investeert €72 miljoen in vier zorglocaties",
+   "source": "Beursduivel.be",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd083eS13TlBpcEExbjFUNXNlV2xpWGk0WHBLZnFIWUZlRXBTdHA1Z05FbXFxcGR5eDdBdS15MlVNdlZvOF9TVjkzQUMzYzJTejY4R0QteTQyMVJIQjVMZU1EMHQtTXdZNEFOZms0Q3F2QXp6QmJKaENXZmdnMnJHbDdlMmg4eWtKNDhqU3RySV96MGVEaXdvNklUdldBUQ?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "acquisitions",
+   "vu_le": "2026-12-02"
+  },
+  {
    "id": "ba717e4168b9",
    "date": "2026-07-23",
    "titre": "Aedifica NV/SA: Aedifica invests €72 million in 4 futureproof care properties in the UK & Spain",
@@ -1372,8 +1384,8 @@
    "id": "da5352c340ec",
    "date": "2026-07-01",
    "titre": "Aedifica a finalisé la fusion par absorption de Cofinimmo",
-   "source": "Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ1dYeU9iZ1Z0bVQ1Z0g3SU8zRDBreE9qN2Z4M1gyUnhZWUwtRUpxbG5ydERjeHNSTmhuZDVMb1NxUmNObUpBVk9mSG5DQTkxR0RCRnZYdFR1YkNGT2w5M3N3Yy14U3VjZXBITW5vWkNuaW0yLWhmSXI1MnJVNUtZa09RTFFNYkQwWjFrUElFYklXTXBDQUZCdzZCblF5VG1ENzExeG9IenE2RTJUR1RGck02R000aF8xLUE?oc=5",
+   "source": "Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUzlFdllTSUZDYVVVelQtTXBhakRRZmNWZm9JVHNydnlqdUQzYVVIOGhWc3UxSDNEUFpSSnhzSEFZb1ltSzV6aDY0NThSZE9LUmh4TG40Z3U1T2VUQnJTTFIzSmFfenlsYVhsOWI4ZlVON0ZZNTFveEkzZTFnZlpCaFpUNmRMeHZuZjhvQWdIZ1c0bml4Yk5TMzlORDhoSGZxUVlGMHF4NlhTRkI5Ujd1WDZLczhvanZQc2JPU1NYYll1OXlCNzRJZmdWeHhYdlFJ0gHWAUFVX3lxTE11OVBvalZZdEVqdUlVbHFET2tMa0dfUHZzR19ZRk8zU3pTYlQ0d0FJUlVIdUJEc3pfQ01mbzI5UHIyU1JHejY3WkJRWnJtYjFCbm9icVRrZHhaNE5lZzdNSnNITDVYM1RVT2paVmp0NFFENm1LZVJCLXBhU0JHT0xKS2FwRlVncGp4YTVIMkdNb1k1TzFEb0g3T25TM2N2emZyM3ZKRGlTSmxpQk9FeVhMX1BQelRQMmxITDlkbnRYNDYtUUhrdzZodG8wb0JVY05DZWZvcEE?oc=5",
    "langue": "fr",
    "extrait": "",
    "officiel": false,
@@ -3433,6 +3445,18 @@
    "vu_le": "2026-11-21"
   },
   {
+   "id": "05c3e85fbfc6",
+   "date": "2025-05-13",
+   "titre": "Euronext Brussel: de optelsommen van Galapagos en Aedifica",
+   "source": "De Tijd",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVpFM05VYkVaQ1h6T0hDTDZDcEY0Tl9zQTBFN2dOYjRBNUx0NDQ4QlhKMEc5bGhmY0o0SDRLZjduR3NJT1N4aWZzWkpUZXBsWWNENFpPMVpBNUJFOS1GenB5QTV6Q2pxY2V5RFZqNlhVUHhmRVNmMHpNeXdUWlZ0blZnbHZFVUgzekZycXFhNGJ3VlhDWk1mN0hWbG9JRDc3b3RCUkZSbzNWUTdFTjZpTGM4bk5XTlBXLXVtZg?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-02"
+  },
+  {
    "id": "43241b60ed21",
    "date": "2025-05-10",
    "titre": "Cette opération dont le CEO d'Aedifica rêvait",
@@ -3601,6 +3625,18 @@
    "vu_le": "2026-12-01"
   },
   {
+   "id": "06a73b48a5c2",
+   "date": "2025-05-02",
+   "titre": "Aedifica lanceert ruilaanbod om Cofinimmo over te nemen",
+   "source": "MarketScreener Nederland",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNW1FUHlGRE1RWVhqZjlEU1ZTWjAtbnUtN19LSXZEYlR1NGR3SG1mWkM0UmZZcDB1VDlBRHFwUzd1Vk5XbTdxd2dYVnBnTTF4RlVLZlc4UWlxcFdZRkJnNkg4azdSNFNOYnVELWxJTXdqYkpjNjFLZlBRMHR2Y2l4MkxQbnJLWndfT1Y3cHFBNGU0N3pCNUhNVldGS2o5THRwZ0hZdXFSZllpaHNmOWgzOHE1TFd3dHJvbm5HWkZMSVFUZzAzLVRUZFVHdzdfM1k?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "cofinimmo",
+   "vu_le": "2026-12-02"
+  },
+  {
    "id": "8a29eaf8ad83",
    "date": "2025-05-01",
    "titre": "Aedifica veut s'emparer Cofinimmo pour devenir un acteur de référence dans l'immobilier de la santé en Europe",
@@ -3719,6 +3755,18 @@
    "officiel": false,
    "categorie": "autres",
    "vu_le": "2026-11-21"
+  },
+  {
+   "id": "18476a5cf531",
+   "date": "2025-02-19",
+   "titre": "Nettodividendrendement Aedifica dreigt fors te zakken vanaf 2026",
+   "source": "De Tijd",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQXdGcVFIQTZzcjRtVDUzdU1kTnRJNzcyNmd0Nng2dUJhXzN0UUdnaVl6SEdYNzFyVVBPU2tCc3BzZ1k0cjhVcERRb1c3RTZPTGdCdkQ3RExYamVtTUVhRlc1eVZFWXlWbHdOUWhoM3lKR2Z4TXMwVjZwTTdyTUtPOV85bDFtVEt4TDJnQ1g5dGlWT1VBY1Z6T3ZBUlJveXBjY2ZrSVN4QkpMYXpxUjkteHF4MzU4Y0RHenhrSjVCUWlaVmVkcElUeWkyM1lYNWw0?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "dividende",
+   "vu_le": "2026-12-02"
   },
   {
    "id": "a4e2ddd6b09e",
