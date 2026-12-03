@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-02T15:39:40+01:00",
+ "genere_le": "2026-12-03T20:06:20+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -22,28 +22,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 4.634,
-     "date_valeur": "2026-12-02"
+     "valeur": 4.624,
+     "date_valeur": "2026-12-03"
     },
     "periodes": {
      "1m": {
-      "valeur": 3.152,
-      "date_valeur": "2026-11-02",
-      "variation": 47.02,
+      "valeur": 3.204,
+      "date_valeur": "2026-11-03",
+      "variation": 44.32,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 3.832,
-      "date_valeur": "2025-12-02",
-      "variation": 20.93,
+      "valeur": 3.838,
+      "date_valeur": "2025-12-03",
+      "variation": 20.48,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 26.34,
-      "date_valeur": "2021-12-02",
-      "variation": -82.41,
+      "valeur": 26.18,
+      "date_valeur": "2021-12-03",
+      "variation": -82.34,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -56,6 +56,46 @@
    "veille_actualites": true,
    "actualites": [
     {
+     "id": "0eceb756e1c0",
+     "date": "2026-12-03",
+     "titre": "Accueillir des personnes handicapées vieillissantes : l'Ehpad Korian Les Lubérons relève le défi",
+     "source": "La Provence",
+     "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTEUzOEpiaGY3bk81NVZGOWlLR25ZNUZZRlIzUFR2dUl0MXNPcFJUd0dPUUVrbG1EWUhRc052S2had1BYLUtTeVRCdHMzaDVlWm9DUzYwVnpKb3YzTEVjcll3c2hwTGhpUXd4dm1iclJ1aWpZUHpUMkI5dVFyQzVFdWhFUmZHaHh4R1Y1Q01TNnhaSHYxUGI3RGtfamZqZlA4anR4dUJyYWRDd3VlNkMxdjJmN0xwOHpweWQzSjRSVTFmMUQ3SWpqaDNrYzhGbmppWGI5cGFzUlZMQnBIWDFzN0dFY2dVOEdUZG43NzZn?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "3b2be01e64cf",
+     "date": "2026-12-03",
+     "titre": "Clariane : sa filiale Inicea ouvre six centres du sommeil d'ici fin 2026",
+     "source": "Idéal Investisseur",
+     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaE9HQUMzcnpoV1oyckVKc3doWnhCSzZUdW5sUDQ0RGNELW5pMzJBYzB0eVdWZ082b1JyT21WVC1LQ1hKYjRiXzUwc25IYURRaDNpTk1ILWY2Q2pjVjlwZmt0cVBqallITTFPamRnOFlFWFpBRDlVd0FKZzR0dkRkVnpNNnhRc2hZZHJlZlo4Q0Rkb3EtWVBRb0dLQnB6SGI5SGRzVzBRaTlSNlBfbVlKRTZWSFMwemJ3SUZuSjBsVnFIZw?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "e8cf49809ca2",
+     "date": "2026-12-03",
+     "titre": "Darrois Villey Maillot Brochier a conseillé Clariane SE",
+     "source": "Le Monde du Droit",
+     "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV1MwU01qYW8tZlFfWGVNdm12RG8wMGV5V2hEUVNYZGVIcHBIVFNMemxuSHRGWWVHMVNDaGEzWHo3TFRwNmllOWVEaXBLcDZNdFhIRUpzbEhPakt6WUVWR2dScms5Ym1jMHRzWDNjQXk5Y0FUeUp5bWdaYW91Q0QwUl9ub3Baa3R3UTRyaWc4cE5XY0NwOXFMUE0ycGFuTnVESGVnak1n?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "7da2ee5ce373",
+     "date": "2026-12-03",
+     "titre": "Clariane: its subsidiary Inicea to open six sleep centres by the end of 2026",
+     "source": "Idéal Investisseur",
+     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMkdRMl95dVoxVzduRG5Lall1RUlXZGlTa18tX0xXaDRuS0tOV0lxZHExeFpqcVl1OEpSRGdMY0lrWllGREFnd3BhOUdES2RyQTZ3ZTFZcmNBS0lnNFphdW8waHZzd1F4eUY0TW9qNE9hSEV3dGZLT1I4MnFTLVpPZGV4NnZjX0oxM1pHSGRhN3lGbHc0ZlRkX2prYWx2VjRUM0FvWkp0dTNnTU1pejg0X25Da3ZfcERaZFQ2QS0xTkZBc25CT3habF9HSVdzR0E?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "e555cfd8680d",
      "date": "2026-12-02",
      "titre": "Clariane: Der tschechische Milliardär bringt sich in Stellung",
@@ -66,72 +106,32 @@
      "mots_risque": []
     },
     {
+     "id": "46eeeec30b43",
+     "date": "2026-12-02",
+     "titre": "Clariane : le milliardaire tchèque entre en scène",
+     "source": "Zonebourse",
+     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON2lmbzZKcGxGQnVFZ1ZwdDk5MzRTSmRhRlppb2VJcUdkX3MzeTRhZ3JJVnJmZnh3SjVhMjJZNTBIdHRHQUhLay0ydHNQd2JnS21XcUFjU1YtaTBqQTQ0SDJDenZiYXViaWdiZjg0OENfWjl5Y09nZW5fUXpEUjUwZmRvSjRkTDk4SGZNV0FzTFE5YzFjdmJCM24zODF6R2szbk54d21JUnFOWEVa?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "428afb36d639",
+     "date": "2026-12-02",
+     "titre": "Rémi Boyer (Korian) | Décideurs engagés",
+     "source": "L'Hémicycle",
+     "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwcmtFVWdSLXY2cHl3T1ZUdXNhYVIyaGF2M0ZjaXlrZFBRdkUwWDNySDFsOW50N3N2dmxvLTNLSHUxa0NYV01xMDFETFJRN2FtanZReHdUWVhOWm5XZGc5THgxNHg0bkQ0SjNMZUxuNDBMbDM0ejhrVVFlYnU?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "afa7ce8c4dc0",
      "date": "2026-12-01",
      "titre": "Avis d'analystes France : ça bouge sur ST, Soitec, Clariane et Air France",
      "source": "Zonebourse Suisse",
      "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTUhodUxMWTU5QVZVY2N2VUVfdHJaZWxlakxyMElkMzBCNHJnTkxXNjBsYlptOFNrVjREWF9pMVpoM182ZUtDaFRGcURGNHhmTDNQMWRSTlpjVmpvZ2xjMGctMGRTdkJDZTEtSHpqQnpmY08wVURzQnQyNzlCMzR3X0I1WF9TUnlSTDd3ejlxeXI2LUJLc250d2F4b0JTWk5fc3pGWnFoVURFUER5ZjFfTE5kMUJnQWRRbkM5dzZiNldENHh4MjJNSQ?oc=5",
      "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "7954d6a6f8ed",
-     "date": "2026-12-01",
-     "titre": "Analystenstimmen aus Frankreich: Bewegung bei ST, Soitec, Clariane und Air France",
-     "source": "MarketScreener Schweiz",
-     "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORER5YmhQdzU1S0ZpcWZ0QjlGajNNVl9ITXBrNU41VDRZMXBSSWdsQmtoVWp1UTFYQ3hhNjhiRU0xLWRzVDJPZ01HUnJiWDB2a2Izb3FjV3JRVG80dm9aVVdkSWFkaG1LVFYtak1KQUdGQzhVcXZhVmRFSjNianJaSFMwejdBRXZ0cDhfZzUwQVlZYUNzQXEtaVlHZE5yM3NzUlZub2xsMThGQjIxLWM0UmdVRWcyRTlfcENFRnNrYk9UbENwY1VoWEJiUEJhR2RhaE9NWldKUGRhWWl5?oc=5",
-     "langue": "de",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "f738ad75b776",
-     "date": "2026-12-01",
-     "titre": "Adviezen van Franse analisten: beweging bij ST, Soitec, Clariane en Air France",
-     "source": "MarketScreener Nederland",
-     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbUlXYkx3dnkyeTlFdDdFY1ZjNUZMaXZfRy04aUdROFhWRHlwb2gtR2JCb0xKUHNFaTJkVlZ3OF82TFVHanlIcnotVFdBWHh6bTRudmJoMTRkYjNhd1ZkcE02OWMxTzJzTS1oZnl2SUszUG5pVjNJVXR6NHdPWnE1d0FmLU5vTjcyWHVkc2gwQldOMjZVYk8xcjNJS1hVUktvT2xnVWwzcURzLTRmMzZ0clV3SkNVNmtjWDVPa2pxTzBMNVFZbkFGQlBxd083T0k?oc=5",
-     "langue": "nl",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "73030a8bd259",
-     "date": "2026-11-28",
-     "titre": "A5UBXU | Clariane SE-Anleihe: bis 27.01.2027",
-     "source": "Finanzen.net",
-     "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nTW5nTkFnaE54amJST0NVVXl4c1V5MzdXVG8xM2liQWw4THY3VHJ1ZnBELWZXMUh1eEx2STRYRFNjX1RZODRYTlUwUGg2b3hjMnV6X1dKQVNadE55aklxTkdIZENWbFBtQ1lSeA?oc=5",
-     "langue": "de",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "88af15283cee",
-     "date": "2026-11-27",
-     "titre": "L'action Clariane cède 2 %, au prix exact de l'offre à 4,60 €",
-     "source": "Idéal Investisseur",
-     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeXM4OTJuTE5qWHhTazdUam5pQUtlNUpNcFZmaWJlVE1TMk1TckhZOVptc1YzNV9KQ0NJNXo4YUpCd1k0R3VTZS1ETHJDMTVTekFzZVg3a1pjajg0YzlQSGlCak9KalFTMThuMjZjT3pjWUVqV3hMN1hmb185ZUc2S1gxQTJIem95ejhtTGlGNFB1ejN4UkF4aHlYZ2F1OVo3QlNWUnZsdmlTZzVU?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "28c404c28b20",
-     "date": "2026-11-27",
-     "titre": "A&O Shearman advises on HLD's Clariane tender offer",
-     "source": "A&O Shearman",
-     "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS1drSWRNSXRlaTZaaXNNajNzREE1bHpaNGtJQlh4RjNsUV9kSmlISEhwVHFlb1cxVE5pY3hpdHJsSWFCWEZMME1yY1RaMWlqYm1hbTlRMmpSQ0VXYXg1ZnNTWGFjY0Z6NHcwYXhWbi1uNUdwSWgzWVlSUlpZcFZrSTRhX2NmeUNFNEd1elR5b25oS0ZLd0Y1Z1FJcVZXR212QVFhS0xVbFZXS1JNR3Y1cEhZcnVHVHNXQmFudg?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "57435a74d939",
-     "date": "2026-11-27",
-     "titre": "HLD Europe Plans €4.60-Per-Share Clariane Tender Offer In Bid For Control",
-     "source": "Pulse 2.0",
-     "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXhKU1BNTndGNV9lR0hVeHZxUFoxZjZqZE1Od0tweVpZckF6bkRBOTdNX3BMX1lHMUdTbkw5dURfREM1eVppbF9Ta0ZWeWc1SWJSb1ZFYnlEV3I3bGtnRmw3eUtkRXFOVUdtcHJwMXJTOEU1bkdpMi1sdDJmbmVSVGJBYzZqMWhjQUpvN3gwc3FOMVhBdzhJRQ?oc=5",
-     "langue": "en",
      "risque": false,
      "mots_risque": []
     }
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 72.6,
-     "date_valeur": "2026-12-02"
+     "valeur": 72.08,
+     "date_valeur": "2026-12-03"
     },
     "periodes": {
      "1m": {
-      "valeur": 74.0,
-      "date_valeur": "2026-11-02",
-      "variation": -1.89,
+      "valeur": 72.98,
+      "date_valeur": "2026-11-03",
+      "variation": -1.23,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
-      "valeur": 53.06,
-      "date_valeur": "2025-12-02",
-      "variation": 36.83,
+      "valeur": 53.04,
+      "date_valeur": "2025-12-03",
+      "variation": 35.9,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 49.91,
-      "date_valeur": "2021-12-02",
-      "variation": 45.46,
+      "valeur": 49.76,
+      "date_valeur": "2021-12-03",
+      "variation": 44.86,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -236,28 +236,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 11.48,
-     "date_valeur": "2026-12-02"
+     "valeur": 11.03,
+     "date_valeur": "2026-12-03"
     },
     "periodes": {
      "1m": {
-      "valeur": 9.765,
-      "date_valeur": "2026-11-02",
-      "variation": 17.56,
+      "valeur": 9.91,
+      "date_valeur": "2026-11-03",
+      "variation": 11.3,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 13.4,
-      "date_valeur": "2025-12-02",
-      "variation": -14.33,
+      "valeur": 13.36,
+      "date_valeur": "2025-12-03",
+      "variation": -17.44,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "5a": {
-      "valeur": 5258.5664,
-      "date_valeur": "2021-12-02",
-      "variation": -99.78,
+      "valeur": 5187.0386,
+      "date_valeur": "2021-12-03",
+      "variation": -99.79,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -270,82 +270,82 @@
    "veille_actualites": true,
    "actualites": [
     {
-     "id": "0d4d1c512a20",
-     "date": "2026-12-01",
-     "titre": "Christoph Schneider verlässt opseo, Nachfolger kommt von emeis",
+     "id": "a2ccf983a11a",
+     "date": "2026-12-03",
+     "titre": "emeis lance le processus de succession de son directeur général",
+     "source": "Zonebourse",
+     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZWgyWjVEZnhzWXR1aUlnVmFZaXU2c1hHcDU4cHdvWTg2d2E4ZWJ5Wk1UTjZmbU1VVm13VGtJbFA2WUg3SjlNWmFxNWpMZ1FmaXIwekZZcFVsR2dtNUFJajhydWVnMEl3QWhZSTZZdm4xdEZjQXNmTEFQOXNLRHVhci1MRnpvaEJwM3lTLUJ5VjNCaElVak5aU2NER3RiRG1YV1F0a19kZ1ZYZzRLWUVzRFNOWTBGdlpLbERMWDBWUTA?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "3da830e250a9",
+     "date": "2026-12-03",
+     "titre": "L'action Emeis cède 3,5 %, dans le peloton de queue du SBF 120",
+     "source": "Idéal Investisseur",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX3hObVJNWFdUNlMxcGlNYU9iMHFyanhFVUNQejBjQUVaTzN0WWZua2ZZdzEyVE5DNXpYTExUdjJMV3Z2UlBmazdrYlpCOHdlSmxndDh1TjE1RW5fX1I2VG54VGI1VHdUclFETWtxMFlMUXhCWkNZU3JHaWFTQXZPUENJLTNOamdySldDcXYyTGNfUzBlMEtpVFh6S3lBckw5UjdOM2l4dzlVT3kxWTB5WlVR?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "92b1e1ab7157",
+     "date": "2026-12-03",
+     "titre": "Emeis : Laurent Guillot quittera la direction générale pour présider Safran en 2028",
+     "source": "Idéal Investisseur",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQm1Qd1BDNWtGVTYzQmtLUFFsR1hBWVcwTmZTRW1nYUVFeHJOTDZ4cmhiUTJ2SVRHWl8wWXZZSnBMUmlhMllsMllta3kwd1JkVU03T1QwNDI1UnQxeFdYU195NHhkWFdQNmdjazFsRzRnQW5ndDk4QThPRmx2UGNMaFFZUTFFZHRzYlI2SzlnZmtJUE5TZWNCQVVyMnRGSUgyelBmVE5DV3BBYTVDNE1qaVk3ZlpGY3plc1lXWl9iMkpRTk0wMmxEOE1Vamg5NGFxMEE?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "aa425de86e7b",
+     "date": "2026-12-03",
+     "titre": "Emeis va devoir se passer de son redresseur / Laurent Guillot présidera Safran à compter de 2028",
+     "source": "WanSquare",
+     "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbnNjbGxMLXZQQm91X0VzQjZGQUgtYmVXUGJkMWNDV1ljeXNBTkozT0JtRm56YTNFTEZ0Wi1jajBZbnZmWXItdHhJdmpadGtqZURldTBKMlN0Z1NYZ3pSZEVTbm9pc1poXzlTaFUxZmFoUVZ3RXAyLVVVdUNRbjk4ZjBxS19IQTBNRWxv?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "05ca1796ce10",
+     "date": "2026-12-03",
+     "titre": "Führungswechsel bei emeis Deutschland: Reichmann folgt auf Kordic",
      "source": "www.haeusliche-pflege.net",
-     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcnNnV1pTekRvMGIwU0doa0VFYnJIaUVnUV9qTDN1VngzR25tR1dJazRnNnQ1ai05N0s2TzI5YjJnWDNKbWdXNmxuQWJYT2QxWUZWMWNkQmFTV0hma3E2V1VoY3kxdElBQzVJelBJRzIzX0w4aVhiNGJvWkplUEFFczRiU2JtZzhqenNsQjN3?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQk5ENnVUaEZmQllTM2lkUm1vTXRIcFdHUHlsZzgtcVVjdzkzcEJCeUNScTl5aDdsODd6QVRzMENRRHZvVnVjS3N1Rm5Tb2lYd1FYTFNLRGM4V0plcGFTd1BjTVhjZnBocmZCUnJHbHdpWTNTQlc5WDQ1c0NtMmc4VlV3Rjg4VHEwM1NPZEhBMVJJemZVcWFaMEdWQ0tMWnlJX1E?oc=5",
      "langue": "de",
      "risque": false,
      "mots_risque": []
     },
     {
-     "id": "52b6b00d8db9",
-     "date": "2026-11-27",
-     "titre": "« Les auditeurs auraient dû être le rempart face aux manipulations comptables de dirigeants peu scrupuleux » : le gendarme de l'audit réclame une lourde sanction contre les commissaires aux comptes d'Orpea",
-     "source": "Les Echos",
-     "lien": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPT0trN3ZqdXVydkRnZjI2Y3NYbDZmYS1BUURqeWlLYUNtUmdSMHduSzgtZTVsZm5QakJOdGlIam9MRXU5NWpmNzM4S3hpN2hDRUIyM3lMcnBKOUJSRTRxcExJLWtycUlsbUtWOVprSFNLTUxCY3dXNkt3TkdjcU0tRk9uYWZqd3B2UHBac1pzNVVFeDJzck92a2ZESzAyYnRabmFPQVNVMkpUa1VOclZmMUFnYzdzU3B6b3ZpQUduRmx3WUwtOFM4bEE5a2loUXJvc1hrNjlDVnhBQ2FIZFc1VlpvSUNPSkM0aDNiMnlLVzJOQ0dHYS1GYWwtYktSeW83R3Y2cDhrVEdZb0pENjQxcWVXR0dxZlNOTG1EYkZlM3ctQ0o2RGM1cThnWlJJYzB4WGhPdFk4UG01Q2RYU19iVWNkeC00cEkwRGJFOXVHUVFjNFN5cEtnSkJ1dHkyaWdSUWxMTTNfNGJYM0Z4bmtDOUx5RE1sTGF3WFBJLQ?oc=5",
-     "langue": "fr",
+     "id": "5c6142c1961b",
+     "date": "2026-12-03",
+     "titre": "Pflegebereich von Emeis Deutschland bekommt neuen Chef",
+     "source": "Care vor9",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWTcwTGhqN3Z0SF80Y3hRLUI1QnBMTkx4UlEtWmdLNE1NN1RLUHZBa04xNVdBR29IekNJVmt1cDlzQUp0djdHT3V3V29fOTg2Y2UtNEZ2eXdhX0FRUURqMk5kVGFZMDlDQjNIUXBZNGM3ZmFnOURidXdBblFaajJZalBMa1lXQ0xva1prWGdR?oc=5",
+     "langue": "de",
      "risque": false,
      "mots_risque": []
     },
     {
-     "id": "7135ff8dbbac",
-     "date": "2026-11-27",
-     "titre": "L'action Emeis cède 2 % mais garde +17 % sur un mois, dos à sa résistance",
-     "source": "Idéal Investisseur",
-     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORU5NXzZtaUplQWhGckE1ZEMtUm1fbFMxbEdidTdaLVVWMGxDaFFtM2FFQ3VzNHpGRHZHbGo4REpzUzU0ZW03bS1MNHh2VzZIMkIydU5CdDdSWndJMzhCc0d5cXdZcTd3WHdST2lxOFZReVFWdDg1TkNEY3l2Q3lVSVVUN3pTU1d6WURYZE80b19OUVVKRmtfcnVpOEVQY093UEZUZGNXRWpqeUJVbF93VnhqZldXNzlhMUlSenRB?oc=5",
-     "langue": "fr",
+     "id": "48888e70b94d",
+     "date": "2026-12-03",
+     "titre": "emeis leitet Nachfolgeprozess für seinen Generaldirektor ein",
+     "source": "MarketScreener Deutschland",
+     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNV9XcnBUaEJHcEtFd18wZkVrY1lxdi1oMXY1S2pDUFM3YVpWWFctRzN1TUdWak9vcU52eFQxckNPSXRCYlN0ZWsxTDZMbEpwcmlvTmMtVnJvMmpuNFZPYVJ6UGRtYUxYU3NjZlhCSGR4NUR0aG5xNkllQXB1cTFmYlZaYlJOQjBOVkN5em0ycXk0Vlp3amVsZHBmSU9lWEMtMVNhZW5GcGs0NTJEeF81X1hOaF9UTTFmMjhmX1NhZWNKZ21ySVE?oc=5",
+     "langue": "de",
      "risque": false,
      "mots_risque": []
     },
     {
-     "id": "7cd315d72551",
-     "date": "2026-11-27",
-     "titre": "« Prendre la vie comme elle vient » : à Bourges, Andrée Bonnet a fêté ses 105 ans à la résidence Emeis Clos des Bénédictins",
-     "source": "Le Berry Républicain",
-     "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQzlPRGlJSFRzN1F4X3Q5dW5Dak0xMUw1ZjVfQWotaUlhNktDY1dNN3VPWVRVYlJMSTN6VkNrMXgxNjhmNlFaMEhNTlpOd0FnRWdHaFhVamMzOERwejlsSTVmUm1ZdUhwVjBDTHFJNU9EYzBybnBzdUw3NjRmVG5tOUtkdEl4N0V0TlhCZE9oelRNUmRuUXZ6bkNrRDQtZXlXcTNSZkJ5WnZ5MFlVV2xlNDV6blVLYkF6bGxjVWRNTDZHbWhnc1Ywbk9LdW16TFpHdy0yaEF1SGE0Tm1xTjFHUW9kcEdqUE9LaTFaTmJVbWhEbUlFZjlQVHJ6ZTVNUTF0NzZB?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "afd1dd88acb8",
-     "date": "2026-11-27",
-     "titre": "Scandale Orpea : les commissaires aux comptes seront fixés sur leur sort le 24 mars 2027",
-     "source": "Le Monde.fr",
-     "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbkZBQ25jdk9ZT2Y2TGRQa3ZSVzRPM1l0WnoyY25WWWNJWWtFZ0dLWk96MzdJNlF4VlRnTjZDaTBkNWJjeUVqS01pOFpSWXdlTDJub2FrUElkYVlOTnFlVVBNS0dlbHlHc2p1Wk55Z05mVmx2V0ZVVVRoQmZSa285aUxzc3lQSGI5ZENIQWxyU19ONzhqa1BJMlNRMEJkNUF4a3JvcmhIaUg3U0FDS3NkRXplNjd4aC1WdDA3emRNTFBaT0pUM0ZPTUVtNUtuajNKZzJQSy1jY0VuaGFrWDFFM1JCWmpxYml3bWhaYWFNVmtDNGFJdXc?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "4e5603142898",
-     "date": "2026-11-26",
-     "titre": "Emeis : pénurie de lits en vue avec l'arrivée de la vague des baby-boomeurs",
-     "source": "Investir Les Echos",
-     "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVWU0X2tNaFN1enh1OE03cFVLRzVCZ3IwLTZJTlppUUV3dERuWVZ5b0RSVnRnRFNBRnBYZF84MTUzdUhlV1Q4UVI5cGFpYjB2Z1NBWTVVNUYwSXhDOHBPRmY3ems2WGFka2I4ZldGdHUwRmhTVUk5T1BNcWsyUHhxZ2RQRVVLYjRjajZiQW1aT1oxUGFiR0JhY3VrbWpia0o2SnZJMWpoekpKQ092Y1hDUEF3RlFNeGhaLWFDRUZpZnZpU0pEMzRWNlRzVW5xbUFaN2VWYWdXNjRLR0ZyaFE?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "f1126756911f",
-     "date": "2026-11-26",
-     "titre": "L'action Emeis signe +11 % sur la semaine et repasse au-dessus des 10,97 €",
-     "source": "Idéal Investisseur",
-     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMDdvb3NOYXFJZ0R3T0lkaEJWT19OaVpVX1lGRC1aM0NITnFrdHhnczJxM1Q1WHhpOGxvY056aDZPRWtnUVg1VUlYd2JiOFlmNkM5ZXBRQ2dSQjVZQWwxeEluMEMtRmY2S1Z2RFBzb0taT040SGJBQnpXTUNXV28xbndIcjFacFdsSTVSaE9qNlo3ci05Ti1SLVRGU25yTnY2d0lXZ2tIUjZnWHVndWl2YzZaMWpDSUNhMlB4bmRMdw?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "570ad67ce6e4",
-     "date": "2026-11-25",
-     "titre": "Scandale Orpea : la Haute autorité de l’audit se penche sur les manquements du cabinet Deloitte",
-     "source": "Le Monde.fr",
-     "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOWndsdUhxMVdkS1FaWWwxendodWlJRjRCQVBsS1czMUJfVVdMTU1wUjhNUVRtR3ZGT19WeGZQRzB0M1dDaTFfMWZibTVKSm9SdXJWZUV2dFdzRkxMVE1ibExCNy15QXRBcXV0TUhJRmxhSDU0NzdUZjhBM3c3YXNEMTFrNkNBZHh6Tkcydy0yclEwdFJEa1JxZy1aY2QzaVlGeVJUOE9zZlhwa1J4NUppdVZidnRRZkM1b1dBRDNaRGZlYkQ5WFdrRHhEM1E4Yk1IVnhDVnFtRVFGMDRoeFpsdkRweDNBT2RLcUtCSE51cDhzTVExQkZ6a05sZFcyU2lpbll1UzZQQUVhQmdOU0x5T01URVFrODFmMEZlaU5GMFg1dmVuQXRGd0laZXlZekIwRlE?oc=5",
-     "langue": "fr",
+     "id": "48b5ab71fd5b",
+     "date": "2026-12-03",
+     "titre": "Emeis-CEO tritt vor seiner Ernennung zum Safran-Verwaltungsratspräsidenten zurück",
+     "source": "MarketScreener Deutschland",
+     "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTGUwaVd0dGVmeE5YYkRLLTZNZEJFeW1VMElRSUhVWTJxc2NzLTZ4VXI0Yk5wNUVUY25BOUR4OFpMOGJGV3JCd1p0a2dYWkFibFRZMjhSV1E5RVdtS1g2Q0JoZ0NyOHAxcGVXcEZhelIxdUFCZ1dzRXhDVmpSOFJMbWZUYzhCQjZTVm43T25VWmRCVGk0ZlFLWDktcTZvZm54U1RvcGlGWlQ4aC1valdZTWwzUl85TlgyOGRPbGRaLWs4UlZvTEZRWHpjUmNkdXdIV1lFRW1JYXh4b1BXT19YdkJrSQ?oc=5",
+     "langue": "de",
      "risque": false,
      "mots_risque": []
     }
@@ -485,6 +485,16 @@
    "veille_actualites": true,
    "actualites": [
     {
+     "id": "20a7de90724e",
+     "date": "2026-12-03",
+     "titre": "Ge­mein­sam vor die Ka­me­ra: Azu­rit lädt zum Fa­mi­li­en­schnapp­schuss nach Grün­stadt ein",
+     "source": "Die Rheinpfalz",
+     "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNTJUUnJEOVh1M19NcmpFbVM3b21ILVdSRWdMRU15Ul9rZmVhYTVSTFIwV1dQa0NQbW1MTzBNbDRxLXpvTVJJVzVvZjRzU0pmbEd4aEdxcGpRT2ZVWU1SX2xEZmt1MmJyYXo5aHFwSnBoU2pQa1QtRWtOUUprazY1aGd4cG96YTRLdUFUajliaThzd2lqemxpc2tEazNYX3dvdHkwTE1KdGM1ZDZFb0NlQUVaNVVmLUdpcTg0Z3RUX09CNGloVDRpNXJBNTdoZ0lscXQtZG5fNjhUdlhzblY0UkFJYlZvSVg3R0RsRHFzcEZ3ekNB?oc=5",
+     "langue": "de",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "2094c3f041bb",
      "date": "2026-11-29",
      "titre": "CHIP-Test: ETA Azurit wird mit Note 2,0 zum besten Dampfreiniger",
@@ -565,28 +575,28 @@
     "devise": "SEK",
     "bourse": "Nasdaq Stockholm",
     "actuel": {
-     "valeur": 137.6,
-     "date_valeur": "2026-12-02"
+     "valeur": 137.8,
+     "date_valeur": "2026-12-03"
     },
     "periodes": {
      "1m": {
-      "valeur": 112.2,
-      "date_valeur": "2026-11-02",
-      "variation": 22.64,
+      "valeur": 112.8,
+      "date_valeur": "2026-11-03",
+      "variation": 22.16,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 81.8,
-      "date_valeur": "2025-12-02",
-      "variation": 68.22,
+      "valeur": 81.0,
+      "date_valeur": "2025-12-03",
+      "variation": 70.12,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 33.54,
-      "date_valeur": "2021-12-02",
-      "variation": 310.26,
+      "valeur": 32.9,
+      "date_valeur": "2021-12-03",
+      "variation": 318.84,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -598,6 +608,16 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "7d52f7042d39",
+     "date": "2026-12-03",
+     "titre": "Attendo Now Lets Businesses Verify New Hires Before Their First Day",
+     "source": "Palm Beach Daily News",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY2hmTzdodWxMXzItRlY4QmVOcHJ6YTNTbzRWYnpLRDZFSWY5bzFxeFRfeTc1ZDBqZ2t4TVBuVVlhTzRUNXlMRFJ1b1I2OXNyYU9LT1FOdGI1bUVnT1JJTTBTYWxZZ0Q2VGloZUFIOG55aGZOcHdUbmFnTE9ZbzNIRE5HaTNvcWJmWGZvaUFEZmpleHFJYWNLTV9ZVU53LWFDTV95bU43U1FPSVlhclRmeXp2azlTSk1WZ3B0cjFJekpoNGtiTERUSUdB?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "ea9f1d3f754f",
      "date": "2026-12-02",
@@ -664,16 +684,6 @@
      "titre": "Attendo Gives Blue-Collar Staff an HR App in Their Own Language",
      "source": "Deccan Herald",
      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNW5XRFhEaUd5YV9tVER6NkxYdDRFMTFKVzhoMGNSV3g4MFhGR1hoWDU0TnB4XzRlWHpyV1lCdUNUVlRPM3NEN2NEMVJSdHlTak9pQTdndW50UUQxQm9fOS1rRmcxcG54cmpncTZEMmROZFotWlkzQTViLV91ZEtPM2hQczNUUERWcVhnUk5SMDFlVlBmalpYdjVVVWo4OGQ2ZEtaOVkxYnR3bWQz?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "544ef2d4a2bc",
-     "date": "2026-11-30",
-     "titre": "Petpooja's Attendo Reaches 40,000+ Businesses, Connecting Over 14 Lakh Employees Through Digital HR",
-     "source": "Mid-Day",
-     "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZE1yNVJLcHYtM0tzYmZIUzFUWm1SSE8xM0g1QmpQVGk0YkRoeFoxOE5UejU1M1BMUXdwaE1vZWdYNi14a252Z1V4c0s2ZUJpVDFnSWRKc05XdC1YZjV2MVdUR1BHYmVKTXpwYXU5UG9uYWRWZldwUkxmNmJyZVNTbjdhRGlkVng1ejkwanl0T0k2bE10Mnh4OGw4MG1hbmwwT2VDSGxzRnJBQlB6dUVWNGFZaUxTa3ZZdG5ha3Z3anZNdXdNZDdUMmluZzhuSjJ6bWUxUUtWcjNJRy1B?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []
