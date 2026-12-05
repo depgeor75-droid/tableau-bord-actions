@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-03T20:06:06+01:00",
+ "genere_le": "2026-12-05T01:13:40+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -12,19 +12,19 @@
   "autres": "Autres"
  },
  "synthese": {
-  "debut": "2026-06-03",
-  "fin": "2026-12-03",
-  "total": 127,
-  "officiels": 15,
+  "debut": "2026-06-05",
+  "fin": "2026-12-05",
+  "total": 135,
+  "officiels": 17,
   "compteurs": {
    "resultats": 16,
    "dividende": 4,
    "cessions": 2,
-   "acquisitions": 31,
+   "acquisitions": 32,
    "financement": 13,
    "locataires": 0,
    "cofinimmo": 17,
-   "autres": 44
+   "autres": 51
   },
   "par_mois": [
    {
@@ -42,10 +42,10 @@
    {
     "mois": "2026-07",
     "libelle": "juil. 26",
-    "total": 19,
+    "total": 20,
     "officiels": 3,
     "par_categorie": {
-     "acquisitions": 13,
+     "acquisitions": 14,
      "cofinimmo": 2,
      "autres": 4
     }
@@ -77,12 +77,12 @@
    {
     "mois": "2026-10",
     "libelle": "oct. 26",
-    "total": 18,
+    "total": 19,
     "officiels": 2,
     "par_categorie": {
      "acquisitions": 4,
      "financement": 5,
-     "autres": 9
+     "autres": 10
     }
    },
    {
@@ -103,23 +103,95 @@
    {
     "mois": "2026-12",
     "libelle": "déc. 26",
-    "total": 1,
-    "officiels": 0,
+    "total": 7,
+    "officiels": 2,
     "par_categorie": {
-     "autres": 1
+     "autres": 7
     }
    }
   ],
   "derniers_officiels": [
+   "01b1172e6d33",
+   "ec761adfec60",
    "f6a1e479e9cd",
    "a868c1e40631",
-   "603a8572167b",
-   "c45df6ea4b5c",
-   "af974d8302a3"
+   "603a8572167b"
   ]
  },
  "synthese_ia": null,
  "articles": [
+  {
+   "id": "01b1172e6d33",
+   "date": "2026-12-04",
+   "titre": "Rachat d’actions propres",
+   "source": "Aedifica — communiqué officiel",
+   "lien": "https://aedifica.eu/wp-content/uploads/2026/12/AED_CP2026_FR_LTIP_2026-12-03_DS.pdf",
+   "langue": "fr",
+   "extrait": "Conformément à l’article 8:4 de l'arrêté royal belge du 29 avril 2019 portant exécution du Code des sociétés et des associations, Aedifica SA annonce avoir acquis sur Euronext Brussels, le 4 décembre 2026, 8.300 actions propres, pour un prix moyen de 67,53 € par action. Cette opération de rachat a été effectuée dans…",
+   "officiel": true,
+   "categorie": "autres",
+   "vu_le": "2026-12-05"
+  },
+  {
+   "id": "ec761adfec60",
+   "date": "2026-12-04",
+   "titre": "Aedifica se retire d’Euronext Amsterdam",
+   "source": "Aedifica — communiqué officiel",
+   "lien": "https://aedifica.eu/wp-content/uploads/2026/12/AED_CP2026_FR_Delisting-Euronext-Amsterdam_2026-12-03_DS.pdf",
+   "langue": "fr",
+   "extrait": "Les actions d’Aedifica seront radiées d'Euronext Amsterdam en vue de simplifier la structure de cotation de l’entreprise. En conséquence, le dernier jour de cotation d'Aedifica sur Euronext Amsterdam devrait être le 31 décembre 2026, et les actions devraient être radiées de la cotation à compter du 4 janvier 2027. Les…",
+   "officiel": true,
+   "categorie": "autres",
+   "vu_le": "2026-12-05"
+  },
+  {
+   "id": "184e7b4c63a6",
+   "date": "2026-12-04",
+   "titre": "Aedifica se retire d'Euronext Amsterdam",
+   "source": "DHnet",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYUJMREFSMnExYktTeS1OV3NId0c4bERLN3F4TjgxRDhtMGl2ak8xWmxZNUhnZFktVFgyRHJuZS1nalpuaXhvcnNBTEpYeWRqaTJWclZpRGhmeXE2OExaUkJCNWh5aDdFTllhYWVUWEN1aEJ0d3lWa1dnb2dON0FXNHBEVlFlcWJfRlpkNUhoakpGX1ZCRW9TUFdJbG9Fa1VyMndZWkxJWi01OHppWFdabTlCRTVLTTNP?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-05"
+  },
+  {
+   "id": "ec8dc3e9b487",
+   "date": "2026-12-04",
+   "titre": "Aedifica schrapt notering in Amsterdam",
+   "source": "Beursduivel.be",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdXJrOW5iWXpiZDRqeTJHTkF6TV9iQ3VtcUtXaGtrVm1OM1BRSXFuN1d2MUZWa2l2VXE1LWxCNHVxMVJsT0ExMW00QTZuVmk5S2xzeUw2aE5GamVIMjJ3dVNIbEZqeFA0XzAxaG94amdENzBHLVNCeFZ6NkxRS1l5eTRWNTBVOHd1clR5WA?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-05"
+  },
+  {
+   "id": "8dd0f4c57f44",
+   "date": "2026-12-04",
+   "titre": "Aedifica NV/SA: Repurchase of own shares",
+   "source": "StreetInsider",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY2hoX0lUNlg5SzR2dkdKeUo5MEs2VjlqLUdURk9pcUlhT2RuVDkzZ1gxQWs3dnNNNWhPYnd0d0pnVmZNVWF5MGZGcjVmRV9rbFBhUEVTTFJMWFpVdU54SHMxNUdpQnBCRmpMYkFEQkhyajJRUmpXeElKWmlGbHNKSXZDbHhRaVNtNEN3RDlXNGxnRFprVEhqQm9EQWR3OWVBc2c?oc=5",
+   "langue": "en",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-05"
+  },
+  {
+   "id": "aab0528b030d",
+   "date": "2026-12-04",
+   "titre": "Aedifica NV/SA: delisting from Euronext Amsterdam",
+   "source": "The Manila Times",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOW1BY0lrV3A0QWNCcnJqeUtjRTlwMzF2SzE3YXRYSXd4VlhiWnV3YS1xd2xxWXpvT1RsNHVJSDl2cDNCeG9zTXcwY25Ja2preVpidGkwUTk0VUFBMHJlcHE3NFM4MklLVGxzWUhqNElYNGdkRnVFemhQWkhpckMxQzJiYzdvelRQWDBYbzVHREFVMG1Zd2ItaXRDU0czVmZkR2tfVzUzWGViZlBmbGhRZWlzZ2tNcUxSVlNjZGMybDBWMjjSAcMBQVVfeXFMTjltQWNJa1dwNEFjQnJyanlLY0U5cDMxdksxN2F0WEl3eFZYYlp1d2EtcXdscVl6b09UbDR1SUg5dnAzQnhvc013MGNuSWtqa3laYnRpMFE5NFVBQTByZXBxNzRTODJJS1Rsc1lIajRJWDRnZEZ1RXpoUFpIaXJDMUMyYmM3b3pUUFgwWG81R0RBVTBtWXdiLWl0Q1NHM1ZmZEdrX1c1M1hlYmZQZmxoUWVpc2drTXFMUlZTY2RjMmwwVjI4?oc=5",
+   "langue": "en",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-05"
+  },
   {
    "id": "fc6feb91c75b",
    "date": "2026-12-01",
@@ -532,7 +604,7 @@
    "id": "4f6d684608e1",
    "date": "2026-11-12",
    "titre": "Aedifica haalt 500 miljoen euro op met duurzaamheidsobligatie na orderboek van 3 miljard euro",
-   "source": "www.dvo.be",
+   "source": "dvo.be",
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeUFPOENpbFNCMmpUckhDVDQ0djA0cDQ3TElNaThQRzNhVTN6TEJJR2JXVHRxb2ttTnFGMGdYVWRNazVzb3ROTzgtcXAtdnRDRk1nRlh5RzI3bVJUUWpUS0o2bU5HWDdBdEJtSWIxVXFPVVBZX2w3MHg2UkROZnJTN0x4WGhhM002MU1LUGJpX2tPcnByWV9iQVk1bUlmZHV1ZlBSVjFIaTB1VlpzZjhMTkZCWnJOWlFfQUdQeA?oc=5",
    "langue": "nl",
    "extrait": "",
@@ -599,6 +671,18 @@
    "officiel": false,
    "categorie": "autres",
    "vu_le": "2026-11-21"
+  },
+  {
+   "id": "6b6619db113d",
+   "date": "2026-10-23",
+   "titre": "Aedifica Publishes Transparency Notice on ABP Shareholding",
+   "source": "The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU2JtbFIzSlF0QXNsS0pfa3RiQ003UF9BLW9kTXJNSXZLUFlCM2ZWZW8tZUlKdnJ1cWVCM1VOX210UTVJRWJYODJfd3hBNEZwRDJJdEwweDBGd1JrYjQ4Vm9qVXZxai1VUVBVV2VyenVNdlR0ek82QW1BaG1Hc3ZjaVU5Qi1laEhvckI4cjNDbHNxN1FvNllmb2F6WjlXUmFSVFFsQTVnX2dVdlozSTVpODhnNUxSSEJibVhvVG9zOG03eU44ZUF0ZHVGTFp6WjFHaUlkQXhIb1F0WXhP?oc=5",
+   "langue": "en",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-05"
   },
   {
    "id": "603a8572167b",
@@ -1225,6 +1309,18 @@
    "vu_le": "2026-11-25"
   },
   {
+   "id": "b40ab8f81a4d",
+   "date": "2026-07-28",
+   "titre": "Aedifica investit 72 M€ dans quatre maisons de repos au Royaume-Uni et en Espagne",
+   "source": "Idéal Investisseur",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOGxReXBUaEt5N090NWlpaW1zcGo5TEI1NWpwQ1VjWHJRSlB3Y0ZoeEFORGxpZjZ1bmxlSzk3LUpPdXB0N2c1WUNRbklwbEFEaUtISDQtMTBUcS13Zkh5d1NJSEhRdGJfRE5DSW1Ual9qNTdsLWlES3pVa29oSWdqa3hHRTJlQ2xHX09mcDZQN0xxVjRNX0t6SlFZcXFxSTFDaERtYTZIdnA1OTJ2OThhck5EQjgtblpsd1ltSGprZVBWblY1cldiUTRZOWxpVGVP?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "acquisitions",
+   "vu_le": "2026-12-05"
+  },
+  {
    "id": "6f931e241f83",
    "date": "2026-07-24",
    "titre": "Aedifica investit 72 millions € dans 4 maisons de repos à l’épreuve du temps au Royaume-Uni et en Espagne",
@@ -1408,8 +1504,8 @@
    "id": "da5352c340ec",
    "date": "2026-07-01",
    "titre": "Aedifica a finalisé la fusion par absorption de Cofinimmo",
-   "source": "Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUzlFdllTSUZDYVVVelQtTXBhakRRZmNWZm9JVHNydnlqdUQzYVVIOGhWc3UxSDNEUFpSSnhzSEFZb1ltSzV6aDY0NThSZE9LUmh4TG40Z3U1T2VUQnJTTFIzSmFfenlsYVhsOWI4ZlVON0ZZNTFveEkzZTFnZlpCaFpUNmRMeHZuZjhvQWdIZ1c0bml4Yk5TMzlORDhoSGZxUVlGMHF4NlhTRkI5Ujd1WDZLczhvanZQc2JPU1NYYll1OXlCNzRJZmdWeHhYdlFJ0gHWAUFVX3lxTE11OVBvalZZdEVqdUlVbHFET2tMa0dfUHZzR19ZRk8zU3pTYlQ0d0FJUlVIdUJEc3pfQ01mbzI5UHIyU1JHejY3WkJRWnJtYjFCbm9icVRrZHhaNE5lZzdNSnNITDVYM1RVT2paVmp0NFFENm1LZVJCLXBhU0JHT0xKS2FwRlVncGp4YTVIMkdNb1k1TzFEb0g3T25TM2N2emZyM3ZKRGlTSmxpQk9FeVhMX1BQelRQMmxITDlkbnRYNDYtUUhrdzZodG8wb0JVY05DZWZvcEE?oc=5",
+   "source": "Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ1dYeU9iZ1Z0bVQ1Z0g3SU8zRDBreE9qN2Z4M1gyUnhZWUwtRUpxbG5ydERjeHNSTmhuZDVMb1NxUmNObUpBVk9mSG5DQTkxR0RCRnZYdFR1YkNGT2w5M3N3Yy14U3VjZXBITW5vWkNuaW0yLWhmSXI1MnJVNUtZa09RTFFNYkQwWjFrUElFYklXTXBDQUZCdzZCblF5VG1ENzExeG9IenE2RTJUR1RGck02R000aF8xLUE?oc=5",
    "langue": "fr",
    "extrait": "",
    "officiel": false,
@@ -2197,6 +2293,18 @@
    "vu_le": "2026-11-24"
   },
   {
+   "id": "d3ebd06ca0df",
+   "date": "2026-02-16",
+   "titre": "U kiest welk aandeel Trends Beleggen analyseert: van Aedifica tot Gimv",
+   "source": "Trends.be",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU0QzYXRmZFpseHU2X0M0QlJoTVc1VEVfRnJ6RTJheE44ZUlNb00wa29WcDVmQVZ3SDZLTVhwWFVyd3FyV2I2bG1JOHhNeHg5ZTVCM1BGbGl6S2ljSG1MeUYxSXR1a1ptWW1lVmdXVXY5ejBFemRqVl9FYzZkdkNuOHo1LVhmWDZHSkZBemxoS3YwTmVMSnc0M2xnWFlyOEZvamFwNzZXZUh6b1V2NVRUM3RB?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-05"
+  },
+  {
    "id": "e1b95554e92e",
    "date": "2026-02-13",
    "titre": "Résultats annuels 2025",
@@ -2231,6 +2339,18 @@
    "officiel": false,
    "categorie": "resultats",
    "vu_le": "2026-11-25"
+  },
+  {
+   "id": "783c7a58e069",
+   "date": "2026-02-13",
+   "titre": "Beursblik: beperkt opwaarts potentieel bij Aedifica",
+   "source": "deaandeelhouder.be",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS1ZIUGV6cmhfMlVSa0NNejB5U3BCbjMtV3liWmt3WFIzTk9SNWRxaUxHSUtQUEt1c3l2NTFoUVA3bkJzRnlIMzFieVg2bTdMYXZKVDZjbm9UTFpxWmJqZ19ZWEZhTWxnSGUzc1N3SUFoaDc2NURPeVFkenFEamxKcG4zWW5HcVN3MlNJQ1lteWlGMUJvVE9HV0t5VFdUdDYtemc?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-05"
   },
   {
    "id": "dc4f5bede1ac",
@@ -2761,6 +2881,18 @@
    "vu_le": "2026-11-21"
   },
   {
+   "id": "e976302b3e83",
+   "date": "2025-10-28",
+   "titre": "Aedifica verhoogt outlook",
+   "source": "IEX.nl",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82ZU13WlMwd0ZDdGtMRkxlWmhEYmh3QVlHOHI2MFUweHYzWHNWeXZfQ3FpM0hEXzhQcWNuRzg4YzRMS2p2MlRsTXNXb29BWUdMTUZKclA3MDV0RlEwakxPeVdSRWVrVUdLbXJwMFNfNS0?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-05"
+  },
+  {
    "id": "57683a6a81ea",
    "date": "2025-10-27",
    "titre": "Aedifica dient verzoek om goedkeuring ruilbod Cofinimmo formeel in",
@@ -2867,6 +2999,18 @@
    "officiel": true,
    "categorie": "acquisitions",
    "vu_le": "2026-11-21"
+  },
+  {
+   "id": "c89b1a0f9e64",
+   "date": "2025-08-04",
+   "titre": "Aedifica klaar voor nieuw hoofdstuk",
+   "source": "Beleggers Belangen",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVHJ1M0EzajdHb2FHWkRoQUJEbmhYMWdMLU8tWTNBbk9jTGI4RzVzTDVQeHUyVW9EUzRER28zaHA3aDFUY0s5TkJySENCV2lkc21zOXZvN25uTEdzUUJ3NWp1dkx5X3k1Q1ltbXNDQmxDVUdqRG05ckU0ZktSWjJzNURR?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-05"
   },
   {
    "id": "9504f6cd95d5",

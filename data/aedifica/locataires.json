@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-03T20:06:20+01:00",
+ "genere_le": "2026-12-05T01:13:52+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -55,6 +55,16 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "87c721512e2e",
+     "date": "2026-12-04",
+     "titre": "Oullins-Pierre-Bénite. Une démonstration de modélisme ferroviaire à l’Ehpad Korian Claude-Bernard",
+     "source": "Le Progrès",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQejQ0dXROX3ZNUHpGTHVyS3NuUWYya09xQ3R1WmFKeHhrS01DVHhuVVl5by1fT0pFd2F0cFlkZVdWLTdOUkJYQVl3T3U2UlVwQTdxNGhrVUxZMGI0amJNNE55N2pDVGhwc1FnVzZ6eTB0Z1JockQ1c2VxNmM2eWh1WGtHQjViOUx1NVhEM2xMeFhaWnkyeV9iUThhVW4xMDBKYWFoRDBoX2FSWGpYYlFaYU13TmdEbWRpQ3BoOFJuVzJNRGww?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "0eceb756e1c0",
      "date": "2026-12-03",
@@ -122,16 +132,6 @@
      "source": "L'Hémicycle",
      "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwcmtFVWdSLXY2cHl3T1ZUdXNhYVIyaGF2M0ZjaXlrZFBRdkUwWDNySDFsOW50N3N2dmxvLTNLSHUxa0NYV01xMDFETFJRN2FtanZReHdUWVhOWm5XZGc5THgxNHg0bkQ0SjNMZUxuNDBMbDM0ejhrVVFlYnU?oc=5",
      "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "afa7ce8c4dc0",
-     "date": "2026-12-01",
-     "titre": "Avis d'analystes France : ça bouge sur ST, Soitec, Clariane et Air France",
-     "source": "Zonebourse Suisse",
-     "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTUhodUxMWTU5QVZVY2N2VUVfdHJaZWxlakxyMElkMzBCNHJnTkxXNjBsYlptOFNrVjREWF9pMVpoM182ZUtDaFRGcURGNHhmTDNQMWRSTlpjVmpvZ2xjMGctMGRTdkJDZTEtSHpqQnpmY08wVURzQnQyNzlCMzR3X0I1WF9TUnlSTDd3ejlxeXI2LUJLc250d2F4b0JTWk5fc3pGWnFoVURFUER5ZjFfTE5kMUJnQWRRbkM5dzZiNldENHh4MjJNSQ?oc=5",
-     "langue": "fr",
      "risque": false,
      "mots_risque": []
     }
@@ -270,6 +270,16 @@
    "veille_actualites": true,
    "actualites": [
     {
+     "id": "575cab64da72",
+     "date": "2026-12-04",
+     "titre": "Chez Emeis, l'épineuse succession de Laurent Guillot, l’artisan du redressement",
+     "source": "L'Agefi",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMENkZHRJbVhkRzZFOWk0MDZIOWVyZ1ZzTW9qSjZ6Y0xNWHJTTUNKc29YekNueXlQM3E3MVBQYjFnYVNHVnBBYVhIVFZLUVhKRW1ndVZxbDByQm0ybXdXalV1ckc0cGhVU25KS3pZNmp4cXVkSGNpUXNFSy1vV180WGFsYW1ZYUdvWVVBWW5YZnFYUXlXejU0Vk1yMWk5NWVxU1ZkZVZnRFQ4U0o1N09GLU9SWQ?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "a2ccf983a11a",
      "date": "2026-12-03",
      "titre": "emeis lance le processus de succession de son directeur général",
@@ -335,16 +345,6 @@
      "titre": "emeis leitet Nachfolgeprozess für seinen Generaldirektor ein",
      "source": "MarketScreener Deutschland",
      "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNV9XcnBUaEJHcEtFd18wZkVrY1lxdi1oMXY1S2pDUFM3YVpWWFctRzN1TUdWak9vcU52eFQxckNPSXRCYlN0ZWsxTDZMbEpwcmlvTmMtVnJvMmpuNFZPYVJ6UGRtYUxYU3NjZlhCSGR4NUR0aG5xNkllQXB1cTFmYlZaYlJOQjBOVkN5em0ycXk0Vlp3amVsZHBmSU9lWEMtMVNhZW5GcGs0NTJEeF81X1hOaF9UTTFmMjhmX1NhZWNKZ21ySVE?oc=5",
-     "langue": "de",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "48b5ab71fd5b",
-     "date": "2026-12-03",
-     "titre": "Emeis-CEO tritt vor seiner Ernennung zum Safran-Verwaltungsratspräsidenten zurück",
-     "source": "MarketScreener Deutschland",
-     "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTGUwaVd0dGVmeE5YYkRLLTZNZEJFeW1VMElRSUhVWTJxc2NzLTZ4VXI0Yk5wNUVUY25BOUR4OFpMOGJGV3JCd1p0a2dYWkFibFRZMjhSV1E5RVdtS1g2Q0JoZ0NyOHAxcGVXcEZhelIxdUFCZ1dzRXhDVmpSOFJMbWZUYzhCQjZTVm43T25VWmRCVGk0ZlFLWDktcTZvZm54U1RvcGlGWlQ4aC1valdZTWwzUl85TlgyOGRPbGRaLWs4UlZvTEZRWHpjUmNkdXdIV1lFRW1JYXh4b1BXT19YdkJrSQ?oc=5",
      "langue": "de",
      "risque": false,
      "mots_risque": []
@@ -609,6 +609,16 @@
    "veille_actualites": true,
    "actualites": [
     {
+     "id": "5146d91fe63b",
+     "date": "2026-12-04",
+     "titre": "Attendo Announces December 2026 Nursing Home Opening in Finland",
+     "source": "TipRanks",
+     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlZSTVlRVlV1OUFLMk95a3RuLWpqMWo2czhuSFp4SVVvcHdTbklQeG85SmY5TkdlUXpyNzh5NWhQUEV6TU81b3RTVFNfYzZqSGxmUlpCYTRKLURSY2d1Z3REN1BtaHgweFZ0VGpaenVObE4tZTNBeXdYZE9iS3VsbFpwSGlyT2JhR3B5cERUd2lCa1A5V2FXSm1nclNNTHFOWE4tYWh1WXpibHk5N0F1WWRmSHJzZw?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "7d52f7042d39",
      "date": "2026-12-03",
      "titre": "Attendo Now Lets Businesses Verify New Hires Before Their First Day",
@@ -674,16 +684,6 @@
      "titre": "Attendo's Employee App Now Speaks 11 Indian Languages, So Factory, Hotel and Hospital Staff Can Manage Their Own Leave and Payslips",
      "source": "ANI News",
      "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPa0p1dmZESmhkT3JsTG5YZUh0N1ZwR0pJX0dCdjY3VW9UdWxKMTBzMng1RWpBcDljNUtXNS15LXp5SEw4VGhSYU5ib0tGNENGSGplaWtHY201WTVPZktwVXhiY25NRXZyeHJZa003dEFZbmExMnJqVkhjV0oxQlVXbnJxcEM3cjF4OVh3VVZkVXh2Q3pVNFRYeUxDcnYtbEJjT2tSem9kb1g0N2NlUnJrWnFXcm90eTNaaVMwNnd6RkpfUHlqbVFvWVNpQzlPbE5EbFYxU1NyZVdzZXo0SlpwVmVQQmxzVFpwd3A0T1l1UFNLM1UyOUNYZUR3Vk5tSkV5aW5wLVlLeThsWG8?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "1ee1c4fb78a4",
-     "date": "2026-11-30",
-     "titre": "Attendo Gives Blue-Collar Staff an HR App in Their Own Language",
-     "source": "Deccan Herald",
-     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNW5XRFhEaUd5YV9tVER6NkxYdDRFMTFKVzhoMGNSV3g4MFhGR1hoWDU0TnB4XzRlWHpyV1lCdUNUVlRPM3NEN2NEMVJSdHlTak9pQTdndW50UUQxQm9fOS1rRmcxcG54cmpncTZEMmROZFotWlkzQTViLV91ZEtPM2hQczNUUERWcVhnUk5SMDFlVlBmalpYdjVVVWo4OGQ2ZEtaOVkxYnR3bWQz?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []
