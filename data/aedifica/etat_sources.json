@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-05T01:13:53+01:00",
- "duree_secondes": 41.1,
+ "genere_le": "2026-12-08T06:49:49+01:00",
+ "duree_secondes": 65.7,
  "resume": {
   "ok": 26,
   "ko": 0,
@@ -20,14 +20,14 @@
      "etat": "OK"
     }
    ],
-   "points": 3307,
+   "points": 3308,
    "premiere_date": "2014-01-02",
-   "derniere_date": "2026-12-03",
-   "derniere_valeur": 67.8,
+   "derniere_date": "2026-12-04",
+   "derniere_valeur": 68.0,
    "ancienne": false,
    "categorie": "marche",
-   "verifie_le": "2026-12-05T01:13:13+01:00",
-   "derniere_reussite": "2026-12-05T01:13:13+01:00"
+   "verifie_le": "2026-12-08T06:48:45+01:00",
+   "derniere_reussite": "2026-12-08T06:48:45+01:00"
   },
   {
    "id": "cours_ajuste",
@@ -42,14 +42,14 @@
      "etat": "OK"
     }
    ],
-   "points": 3307,
+   "points": 3308,
    "premiere_date": "2014-01-02",
-   "derniere_date": "2026-12-03",
-   "derniere_valeur": 67.8,
+   "derniere_date": "2026-12-04",
+   "derniere_valeur": 68.0,
    "ancienne": false,
    "categorie": "marche",
-   "verifie_le": "2026-12-05T01:13:13+01:00",
-   "derniere_reussite": "2026-12-05T01:13:13+01:00"
+   "verifie_le": "2026-12-08T06:48:45+01:00",
+   "derniere_reussite": "2026-12-08T06:48:45+01:00"
   },
   {
    "id": "taux_depot_bce",
@@ -64,14 +64,14 @@
      "etat": "OK"
     }
    ],
-   "points": 4721,
+   "points": 4725,
    "premiere_date": "2014-01-01",
-   "derniere_date": "2026-12-04",
+   "derniere_date": "2026-12-08",
    "derniere_valeur": 2.5,
    "ancienne": false,
    "categorie": "marche",
-   "verifie_le": "2026-12-05T01:13:15+01:00",
-   "derniere_reussite": "2026-12-05T01:13:15+01:00"
+   "verifie_le": "2026-12-08T06:48:52+01:00",
+   "derniere_reussite": "2026-12-08T06:48:52+01:00"
   },
   {
    "id": "estr",
@@ -86,14 +86,14 @@
      "etat": "OK"
     }
    ],
-   "points": 1839,
+   "points": 1840,
    "premiere_date": "2019-10-01",
-   "derniere_date": "2026-12-03",
+   "derniere_date": "2026-12-04",
    "derniere_valeur": 2.445,
    "ancienne": false,
    "categorie": "marche",
-   "verifie_le": "2026-12-05T01:13:18+01:00",
-   "derniere_reussite": "2026-12-05T01:13:18+01:00"
+   "verifie_le": "2026-12-08T06:48:57+01:00",
+   "derniere_reussite": "2026-12-08T06:48:57+01:00"
   },
   {
    "id": "euribor3m",
@@ -114,8 +114,8 @@
    "derniere_valeur": 2.787476,
    "ancienne": false,
    "categorie": "marche",
-   "verifie_le": "2026-12-05T01:13:21+01:00",
-   "derniere_reussite": "2026-12-05T01:13:21+01:00"
+   "verifie_le": "2026-12-08T06:49:08+01:00",
+   "derniere_reussite": "2026-12-08T06:49:08+01:00"
   },
   {
    "id": "bund10",
@@ -130,14 +130,14 @@
      "etat": "OK"
     }
    ],
-   "points": 3279,
+   "points": 3280,
    "premiere_date": "2014-01-02",
-   "derniere_date": "2026-12-04",
-   "derniere_valeur": 3.24,
+   "derniere_date": "2026-12-07",
+   "derniere_valeur": 3.22,
    "ancienne": false,
    "categorie": "marche",
-   "verifie_le": "2026-12-05T01:13:22+01:00",
-   "derniere_reussite": "2026-12-05T01:13:22+01:00"
+   "verifie_le": "2026-12-08T06:49:09+01:00",
+   "derniere_reussite": "2026-12-08T06:49:09+01:00"
   },
   {
    "id": "bund10_mensuel",
@@ -158,8 +158,8 @@
    "derniere_valeur": 3.416,
    "ancienne": false,
    "categorie": "marche",
-   "verifie_le": "2026-12-05T01:13:24+01:00",
-   "derniere_reussite": "2026-12-05T01:13:24+01:00"
+   "verifie_le": "2026-12-08T06:49:15+01:00",
+   "derniere_reussite": "2026-12-08T06:49:15+01:00"
   },
   {
    "id": "olo10",
@@ -180,8 +180,8 @@
    "derniere_valeur": 4.38,
    "ancienne": false,
    "categorie": "marche",
-   "verifie_le": "2026-12-05T01:13:25+01:00",
-   "derniere_reussite": "2026-12-05T01:13:25+01:00"
+   "verifie_le": "2026-12-08T06:49:21+01:00",
+   "derniere_reussite": "2026-12-08T06:49:21+01:00"
   },
   {
    "id": "vix",
@@ -196,14 +196,14 @@
      "etat": "OK"
     }
    ],
-   "points": 3284,
+   "points": 3286,
    "premiere_date": "2014-01-02",
-   "derniere_date": "2026-12-03",
-   "derniere_valeur": 18.46,
+   "derniere_date": "2026-12-07",
+   "derniere_valeur": 23.26,
    "ancienne": false,
    "categorie": "marche",
-   "verifie_le": "2026-12-05T01:13:25+01:00",
-   "derniere_reussite": "2026-12-05T01:13:25+01:00"
+   "verifie_le": "2026-12-08T06:49:22+01:00",
+   "derniere_reussite": "2026-12-08T06:49:22+01:00"
   },
   {
    "id": "vstoxx",
@@ -218,14 +218,14 @@
      "etat": "OK"
     }
    ],
-   "points": 3292,
+   "points": 3293,
    "premiere_date": "2014-01-02",
-   "derniere_date": "2026-12-04",
-   "derniere_valeur": 17.7192,
+   "derniere_date": "2026-12-07",
+   "derniere_valeur": 18.9499,
    "ancienne": false,
    "categorie": "marche",
-   "verifie_le": "2026-12-05T01:13:26+01:00",
-   "derniere_reussite": "2026-12-05T01:13:26+01:00"
+   "verifie_le": "2026-12-08T06:49:23+01:00",
+   "derniere_reussite": "2026-12-08T06:49:23+01:00"
   },
   {
    "id": "bel20",
@@ -240,14 +240,14 @@
      "etat": "OK"
     }
    ],
-   "points": 3307,
+   "points": 3309,
    "premiere_date": "2014-01-02",
-   "derniere_date": "2026-12-03",
-   "derniere_valeur": 6253.6099,
+   "derniere_date": "2026-12-07",
+   "derniere_valeur": 6261.9702,
    "ancienne": false,
    "categorie": "marche",
-   "verifie_le": "2026-12-05T01:13:26+01:00",
-   "derniere_reussite": "2026-12-05T01:13:26+01:00"
+   "verifie_le": "2026-12-08T06:49:23+01:00",
+   "derniere_reussite": "2026-12-08T06:49:23+01:00"
   },
   {
    "id": "immo_europe",
@@ -262,14 +262,14 @@
      "etat": "OK"
     }
    ],
-   "points": 3281,
+   "points": 3282,
    "premiere_date": "2014-01-02",
-   "derniere_date": "2026-12-03",
-   "derniere_valeur": 28.59,
+   "derniere_date": "2026-12-04",
+   "derniere_valeur": 28.7,
    "ancienne": false,
    "categorie": "marche",
-   "verifie_le": "2026-12-05T01:13:26+01:00",
-   "derniere_reussite": "2026-12-05T01:13:26+01:00"
+   "verifie_le": "2026-12-08T06:49:23+01:00",
+   "derniere_reussite": "2026-12-08T06:49:23+01:00"
   },
   {
    "id": "care_property",
@@ -284,14 +284,14 @@
      "etat": "OK"
     }
    ],
-   "points": 3307,
+   "points": 3308,
    "premiere_date": "2014-01-02",
-   "derniere_date": "2026-12-03",
-   "derniere_valeur": 13.28,
+   "derniere_date": "2026-12-04",
+   "derniere_valeur": 13.46,
    "ancienne": false,
    "categorie": "marche",
-   "verifie_le": "2026-12-05T01:13:27+01:00",
-   "derniere_reussite": "2026-12-05T01:13:27+01:00"
+   "verifie_le": "2026-12-08T06:49:23+01:00",
+   "derniere_reussite": "2026-12-08T06:49:23+01:00"
   },
   {
    "id": "welltower",
@@ -306,14 +306,14 @@
      "etat": "OK"
     }
    ],
-   "points": 3251,
+   "points": 3252,
    "premiere_date": "2014-01-02",
-   "derniere_date": "2026-12-04",
-   "derniere_valeur": 254.11,
+   "derniere_date": "2026-12-07",
+   "derniere_valeur": 254.49,
    "ancienne": false,
    "categorie": "marche",
-   "verifie_le": "2026-12-05T01:13:27+01:00",
-   "derniere_reussite": "2026-12-05T01:13:27+01:00"
+   "verifie_le": "2026-12-08T06:49:23+01:00",
+   "derniere_reussite": "2026-12-08T06:49:23+01:00"
   },
   {
    "id": "eur_gbp",
@@ -328,14 +328,14 @@
      "etat": "OK"
     }
    ],
-   "points": 3309,
+   "points": 3310,
    "premiere_date": "2014-01-02",
-   "derniere_date": "2026-12-04",
-   "derniere_valeur": 0.83413,
+   "derniere_date": "2026-12-07",
+   "derniere_valeur": 0.8367,
    "ancienne": false,
    "categorie": "marche",
-   "verifie_le": "2026-12-05T01:13:31+01:00",
-   "derniere_reussite": "2026-12-05T01:13:31+01:00"
+   "verifie_le": "2026-12-08T06:49:28+01:00",
+   "derniere_reussite": "2026-12-08T06:49:28+01:00"
   },
   {
    "id": "inflation",
@@ -356,8 +356,8 @@
    "derniere_valeur": 3.7,
    "ancienne": false,
    "categorie": "marche",
-   "verifie_le": "2026-12-05T01:13:31+01:00",
-   "derniere_reussite": "2026-12-05T01:13:31+01:00"
+   "verifie_le": "2026-12-08T06:49:29+01:00",
+   "derniere_reussite": "2026-12-08T06:49:29+01:00"
   },
   {
    "id": "officiel_fr",
@@ -366,8 +366,8 @@
    "etat": "OK",
    "message": "",
    "elements": 63,
-   "verifie_le": "2026-12-05T01:13:40+01:00",
-   "derniere_reussite": "2026-12-05T01:13:40+01:00"
+   "verifie_le": "2026-12-08T06:49:35+01:00",
+   "derniere_reussite": "2026-12-08T06:49:35+01:00"
   },
   {
    "id": "presse_fr",
@@ -375,9 +375,9 @@
    "categorie": "actualites",
    "etat": "OK",
    "message": "",
-   "elements": 119,
-   "verifie_le": "2026-12-05T01:13:40+01:00",
-   "derniere_reussite": "2026-12-05T01:13:40+01:00"
+   "elements": 116,
+   "verifie_le": "2026-12-08T06:49:35+01:00",
+   "derniere_reussite": "2026-12-08T06:49:35+01:00"
   },
   {
    "id": "presse_nl",
@@ -385,9 +385,9 @@
    "categorie": "actualites",
    "etat": "OK",
    "message": "",
-   "elements": 169,
-   "verifie_le": "2026-12-05T01:13:40+01:00",
-   "derniere_reussite": "2026-12-05T01:13:40+01:00"
+   "elements": 162,
+   "verifie_le": "2026-12-08T06:49:35+01:00",
+   "derniere_reussite": "2026-12-08T06:49:35+01:00"
   },
   {
    "id": "presse_en",
@@ -395,9 +395,9 @@
    "categorie": "actualites",
    "etat": "OK",
    "message": "",
-   "elements": 66,
-   "verifie_le": "2026-12-05T01:13:40+01:00",
-   "derniere_reussite": "2026-12-05T01:13:40+01:00"
+   "elements": 71,
+   "verifie_le": "2026-12-08T06:49:35+01:00",
+   "derniere_reussite": "2026-12-08T06:49:35+01:00"
   },
   {
    "id": "loc_clariane",
@@ -412,14 +412,14 @@
      "etat": "OK"
     }
    ],
-   "points": 3309,
+   "points": 3310,
    "premiere_date": "2014-01-02",
-   "derniere_date": "2026-12-03",
-   "derniere_valeur": 4.624,
+   "derniere_date": "2026-12-04",
+   "derniere_valeur": 4.616,
    "ancienne": false,
    "categorie": "locataires",
-   "verifie_le": "2026-12-05T01:13:40+01:00",
-   "derniere_reussite": "2026-12-05T01:13:40+01:00"
+   "verifie_le": "2026-12-08T06:49:36+01:00",
+   "derniere_reussite": "2026-12-08T06:49:36+01:00"
   },
   {
    "id": "loc_abinbev",
@@ -434,14 +434,14 @@
      "etat": "OK"
     }
    ],
-   "points": 3307,
+   "points": 3308,
    "premiere_date": "2014-01-02",
-   "derniere_date": "2026-12-03",
-   "derniere_valeur": 72.08,
+   "derniere_date": "2026-12-04",
+   "derniere_valeur": 72.42,
    "ancienne": false,
    "categorie": "locataires",
-   "verifie_le": "2026-12-05T01:13:45+01:00",
-   "derniere_reussite": "2026-12-05T01:13:45+01:00"
+   "verifie_le": "2026-12-08T06:49:40+01:00",
+   "derniere_reussite": "2026-12-08T06:49:40+01:00"
   },
   {
    "id": "loc_emeis",
@@ -456,14 +456,14 @@
      "etat": "OK"
     }
    ],
-   "points": 3309,
+   "points": 3310,
    "premiere_date": "2014-01-02",
-   "derniere_date": "2026-12-03",
-   "derniere_valeur": 11.03,
+   "derniere_date": "2026-12-04",
+   "derniere_valeur": 10.89,
    "ancienne": false,
    "categorie": "locataires",
-   "verifie_le": "2026-12-05T01:13:45+01:00",
-   "derniere_reussite": "2026-12-05T01:13:45+01:00"
+   "verifie_le": "2026-12-08T06:49:40+01:00",
+   "derniere_reussite": "2026-12-08T06:49:40+01:00"
   },
   {
    "id": "loc_attendo",
@@ -478,24 +478,24 @@
      "etat": "OK"
     }
    ],
-   "points": 2769,
+   "points": 2770,
    "premiere_date": "2015-11-30",
-   "derniere_date": "2026-12-03",
-   "derniere_valeur": 137.8,
+   "derniere_date": "2026-12-04",
+   "derniere_valeur": 141.7,
    "ancienne": false,
    "categorie": "locataires",
-   "verifie_le": "2026-12-05T01:13:51+01:00",
-   "derniere_reussite": "2026-12-05T01:13:51+01:00"
+   "verifie_le": "2026-12-08T06:49:47+01:00",
+   "derniere_reussite": "2026-12-08T06:49:47+01:00"
   },
   {
    "id": "locataires_actus",
    "libelle": "Actualités des locataires — Google Actualités",
    "categorie": "locataires",
    "etat": "OK",
-   "elements": 43,
+   "elements": 44,
    "message": "",
-   "verifie_le": "2026-12-05T01:13:52+01:00",
-   "derniere_reussite": "2026-12-05T01:13:52+01:00"
+   "verifie_le": "2026-12-08T06:49:48+01:00",
+   "derniere_reussite": "2026-12-08T06:49:48+01:00"
   },
   {
    "id": "rapports",
@@ -503,9 +503,9 @@
    "categorie": "rapports",
    "etat": "OK",
    "elements": 0,
-   "verifie_le": "2026-12-05T01:13:53+01:00",
+   "verifie_le": "2026-12-08T06:49:49+01:00",
    "message": "",
-   "derniere_reussite": "2026-12-05T01:13:53+01:00"
+   "derniere_reussite": "2026-12-08T06:49:49+01:00"
   }
  ]
 }

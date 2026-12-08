@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-05T01:13:52+01:00",
+ "genere_le": "2026-12-08T06:49:48+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -22,28 +22,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 4.624,
-     "date_valeur": "2026-12-03"
+     "valeur": 4.616,
+     "date_valeur": "2026-12-04"
     },
     "periodes": {
      "1m": {
-      "valeur": 3.204,
-      "date_valeur": "2026-11-03",
-      "variation": 44.32,
+      "valeur": 3.314,
+      "date_valeur": "2026-11-04",
+      "variation": 39.29,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 3.838,
-      "date_valeur": "2025-12-03",
-      "variation": 20.48,
+      "valeur": 3.69,
+      "date_valeur": "2025-12-04",
+      "variation": 25.09,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
       "valeur": 26.18,
       "date_valeur": "2021-12-03",
-      "variation": -82.34,
+      "variation": -82.37,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -55,6 +55,36 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "dc8fe61ce1b1",
+     "date": "2026-12-06",
+     "titre": "Clariane SE PUT 1 01/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNemROb2I0UTVjSHJvTVpIWk1ETmxYV095cUxJdlRJQTBUWDRMeGhmWGZwZkxIQ3VHSDZZWWpIWjNsTWhnNDhDMnQtTFRoOUtHdFpzY2dJbXBnVVR3VEZoYkdMamREN3U4NDZWZ3o0RFNNMkdLdzNueGItakttRlpJWC1kYU5RQ0ptSFVtZzlSWDVPd1dOeEowU2sxLXpDdXVTZG5CZThQbS14SjhiZTFpZHJtU01iZXczUTRiSFBkVUR1bU14NlU0?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "162feb4cf9ad",
+     "date": "2026-12-06",
+     "titre": "Clariane SE CALL 2.7 12/26 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQVFiNFlNT0l4M3BaTVMyMXR1bks5NU9HUXVJVTJrbmhVNlpiQVgyRWk1Sl9Gc0NaY0c3S0lUQ2ZmSlpxOXFyemFxajVlbk1pSEhQLTg4MjJrNVVkdW5PTjgzXzFPMWNSYXFpODh4VldOUUpGNGptUXBNX1lvQUpRWWwxaVJLTDFPUzh5NW93bVZVdkZEN2x0VHBIVjB6cGJpYncwUmZzMWNSNDMzRnRQMDVtak5TOEJheFcxWG1nM1RYcm9tbmRrODJR?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "202c4a135fdc",
+     "date": "2026-12-05",
+     "titre": "Clariane SE PUT 3.1 02/27 (100) (KC1N273.1) - Cours Option | FREX04407984 - Cotation EURONEXT PARIS MONEP",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeTFUMUZuTW1SVWZUNklhaHRmMV85NG5GQzBmNEphZ2hPNEN5Z3FBOENpZ3phMnFKSmZkZHNHQ0MtTjZhWkZzMlR1M1VSXzBPR2xFOUlxUjYybUFZc2ZScWZvYnBGTUNlSGNudHBjSXF6b283dFhmZGN2bHlwdm9RYkFuaFBxM29sYkRBTlI0bEZ5WExPOHNOY2hWQTY1Y3BrdnhuZXdtSlFhd2NoQnExcndiYUpyc1NWS2otYXNXdkpDTno1?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "87c721512e2e",
      "date": "2026-12-04",
@@ -101,36 +131,6 @@
      "titre": "Clariane: its subsidiary Inicea to open six sleep centres by the end of 2026",
      "source": "Idéal Investisseur",
      "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMkdRMl95dVoxVzduRG5Lall1RUlXZGlTa18tX0xXaDRuS0tOV0lxZHExeFpqcVl1OEpSRGdMY0lrWllGREFnd3BhOUdES2RyQTZ3ZTFZcmNBS0lnNFphdW8waHZzd1F4eUY0TW9qNE9hSEV3dGZLT1I4MnFTLVpPZGV4NnZjX0oxM1pHSGRhN3lGbHc0ZlRkX2prYWx2VjRUM0FvWkp0dTNnTU1pejg0X25Da3ZfcERaZFQ2QS0xTkZBc25CT3habF9HSVdzR0E?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "e555cfd8680d",
-     "date": "2026-12-02",
-     "titre": "Clariane: Der tschechische Milliardär bringt sich in Stellung",
-     "source": "MarketScreener Schweiz",
-     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUlISUJYT0VWNlNjSXNybVZoTXhkYmxWV0FLOWF4YjdIYS15VkNVWXlVMmk4V3A5VWstMUxONzNuc2tvajdyNDVYdkxUOU5kbzNhM0RLcnFkQmtIWG9adGVpdUZfWHVuVnRKOUxuVlJRaFdQREJmdHBhVS1FV0lneHdfeExiRmVRSUpObUM1d2p4dGh0S3ZZcE1iUUUxcHJFRUxmWDZud2NLbzNqQU5zWm52SDJQbklESElqVktidmlQVVoxbFE?oc=5",
-     "langue": "de",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "46eeeec30b43",
-     "date": "2026-12-02",
-     "titre": "Clariane : le milliardaire tchèque entre en scène",
-     "source": "Zonebourse",
-     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON2lmbzZKcGxGQnVFZ1ZwdDk5MzRTSmRhRlppb2VJcUdkX3MzeTRhZ3JJVnJmZnh3SjVhMjJZNTBIdHRHQUhLay0ydHNQd2JnS21XcUFjU1YtaTBqQTQ0SDJDenZiYXViaWdiZjg0OENfWjl5Y09nZW5fUXpEUjUwZmRvSjRkTDk4SGZNV0FzTFE5YzFjdmJCM24zODF6R2szbk54d21JUnFOWEVa?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "428afb36d639",
-     "date": "2026-12-02",
-     "titre": "Rémi Boyer (Korian) | Décideurs engagés",
-     "source": "L'Hémicycle",
-     "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwcmtFVWdSLXY2cHl3T1ZUdXNhYVIyaGF2M0ZjaXlrZFBRdkUwWDNySDFsOW50N3N2dmxvLTNLSHUxa0NYV01xMDFETFJRN2FtanZReHdUWVhOWm5XZGc5THgxNHg0bkQ0SjNMZUxuNDBMbDM0ejhrVVFlYnU?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 72.08,
-     "date_valeur": "2026-12-03"
+     "valeur": 72.42,
+     "date_valeur": "2026-12-04"
     },
     "periodes": {
      "1m": {
-      "valeur": 72.98,
-      "date_valeur": "2026-11-03",
-      "variation": -1.23,
+      "valeur": 75.28,
+      "date_valeur": "2026-11-04",
+      "variation": -3.8,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
-      "valeur": 53.04,
-      "date_valeur": "2025-12-03",
-      "variation": 35.9,
+      "valeur": 52.54,
+      "date_valeur": "2025-12-04",
+      "variation": 37.84,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
       "valeur": 49.76,
       "date_valeur": "2021-12-03",
-      "variation": 44.86,
+      "variation": 45.54,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -236,21 +236,21 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 11.03,
-     "date_valeur": "2026-12-03"
+     "valeur": 10.89,
+     "date_valeur": "2026-12-04"
     },
     "periodes": {
      "1m": {
-      "valeur": 9.91,
-      "date_valeur": "2026-11-03",
-      "variation": 11.3,
+      "valeur": 10.2,
+      "date_valeur": "2026-11-04",
+      "variation": 6.76,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 13.36,
-      "date_valeur": "2025-12-03",
-      "variation": -17.44,
+      "valeur": 13.26,
+      "date_valeur": "2025-12-04",
+      "variation": -17.87,
       "unite_variation": "%",
       "impact": "defavorable"
      },
@@ -270,11 +270,41 @@
    "veille_actualites": true,
    "actualites": [
     {
+     "id": "c4ab2161624a",
+     "date": "2026-12-07",
+     "titre": "Emeis : le futur départ du directeur général chez Safran refroidit la Bourse",
+     "source": "Les Echos",
+     "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNN2Mwb1QwSkVBampBMTBkSFc2ZmJCaVViODNUcHhhaTZzVXZ1YWZ0YmhSR2luaEx0S3E5bGRncFlkSl9JdU1OWGh2WHY2MEZTR3NzVkVBVkp4cFlLeFBnZXdZNHhxM3NVTVNqeDBIS2Yzb2Z6V2JtV3l3QUZEODVKRll3ZTJqUjlsbE5uWFN5aDhnTGxPNmVPZGFoTzBobVFIRWxIbWdKUFdsRU13TjBsTTlQVmFkVkhUQjcwTzVTOFRaem45d0IzcEUyNDBaclRpdGsyTUJTNHozNFVYWjhCZg?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "d9554a210d88",
+     "date": "2026-12-05",
+     "titre": "Orpea Aktie: Aktienkurs, News & Analyse",
+     "source": "AktienCheck.de",
+     "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MaW9RRlBlMjVDbjl5SnhlbVYteFV3TmpVSDRKQ2dfNlR2UnBIQ2ZwRlMyLUNqUjdwLTJqeXlkTGJfVWRGOUk5Y0pnb01iT044TTdr?oc=5",
+     "langue": "de",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "575cab64da72",
      "date": "2026-12-04",
      "titre": "Chez Emeis, l'épineuse succession de Laurent Guillot, l’artisan du redressement",
      "source": "L'Agefi",
      "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMENkZHRJbVhkRzZFOWk0MDZIOWVyZ1ZzTW9qSjZ6Y0xNWHJTTUNKc29YekNueXlQM3E3MVBQYjFnYVNHVnBBYVhIVFZLUVhKRW1ndVZxbDByQm0ybXdXalV1ckc0cGhVU25KS3pZNmp4cXVkSGNpUXNFSy1vV180WGFsYW1ZYUdvWVVBWW5YZnFYUXlXejU0Vk1yMWk5NWVxU1ZkZVZnRFQ4U0o1N09GLU9SWQ?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "ad26cd5d7ee5",
+     "date": "2026-12-04",
+     "titre": "Emeis : qui pour succéder à Laurent Guillot, l'artisan du redressement?",
+     "source": "Zonebourse Suisse",
+     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0l3dXZuQzdZUlAyZDZadlliWmhWTkIzTUhWUGpYOFlIYndCYW5CTC00R1hsZFRUSlZBM01DenZnWVJIaS1mcDBDa01tZXAtUUVGYTUxdXpvVU5FQXBLVHJwNk5pTFVadWltX3EwSnRWenMxUzI0UXpkMEo5RTdrNDVSVnAtWjhZdThoWml0ZjVHaXhCdU1lbkt0b1VtOHhzdi12blVmNkoxY2ItN0J0aDc1cXJnT3RyOVJjQVY2cXhXbHd1NWc?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
@@ -316,36 +346,6 @@
      "source": "WanSquare",
      "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbnNjbGxMLXZQQm91X0VzQjZGQUgtYmVXUGJkMWNDV1ljeXNBTkozT0JtRm56YTNFTEZ0Wi1jajBZbnZmWXItdHhJdmpadGtqZURldTBKMlN0Z1NYZ3pSZEVTbm9pc1poXzlTaFUxZmFoUVZ3RXAyLVVVdUNRbjk4ZjBxS19IQTBNRWxv?oc=5",
      "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "05ca1796ce10",
-     "date": "2026-12-03",
-     "titre": "Führungswechsel bei emeis Deutschland: Reichmann folgt auf Kordic",
-     "source": "www.haeusliche-pflege.net",
-     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQk5ENnVUaEZmQllTM2lkUm1vTXRIcFdHUHlsZzgtcVVjdzkzcEJCeUNScTl5aDdsODd6QVRzMENRRHZvVnVjS3N1Rm5Tb2lYd1FYTFNLRGM4V0plcGFTd1BjTVhjZnBocmZCUnJHbHdpWTNTQlc5WDQ1c0NtMmc4VlV3Rjg4VHEwM1NPZEhBMVJJemZVcWFaMEdWQ0tMWnlJX1E?oc=5",
-     "langue": "de",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "5c6142c1961b",
-     "date": "2026-12-03",
-     "titre": "Pflegebereich von Emeis Deutschland bekommt neuen Chef",
-     "source": "Care vor9",
-     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWTcwTGhqN3Z0SF80Y3hRLUI1QnBMTkx4UlEtWmdLNE1NN1RLUHZBa04xNVdBR29IekNJVmt1cDlzQUp0djdHT3V3V29fOTg2Y2UtNEZ2eXdhX0FRUURqMk5kVGFZMDlDQjNIUXBZNGM3ZmFnOURidXdBblFaajJZalBMa1lXQ0xva1prWGdR?oc=5",
-     "langue": "de",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "48888e70b94d",
-     "date": "2026-12-03",
-     "titre": "emeis leitet Nachfolgeprozess für seinen Generaldirektor ein",
-     "source": "MarketScreener Deutschland",
-     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNV9XcnBUaEJHcEtFd18wZkVrY1lxdi1oMXY1S2pDUFM3YVpWWFctRzN1TUdWak9vcU52eFQxckNPSXRCYlN0ZWsxTDZMbEpwcmlvTmMtVnJvMmpuNFZPYVJ6UGRtYUxYU3NjZlhCSGR4NUR0aG5xNkllQXB1cTFmYlZaYlJOQjBOVkN5em0ycXk0Vlp3amVsZHBmSU9lWEMtMVNhZW5GcGs0NTJEeF81X1hOaF9UTTFmMjhmX1NhZWNKZ21ySVE?oc=5",
-     "langue": "de",
      "risque": false,
      "mots_risque": []
     }
@@ -485,6 +485,16 @@
    "veille_actualites": true,
    "actualites": [
     {
+     "id": "9dc0a004cffb",
+     "date": "2026-12-05",
+     "titre": "Das AZURIT Seniorenzentrum Palais-Balzac lädt zu einem stimmungsvollen Weihnachtsmarkt mit musikalischer Unterhaltung ein.",
+     "source": "LVZ - Leipziger Volkszeitung",
+     "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPM0MwZWhoRDFTQm5jcDhTWGpFYXN5Q2U5M2RvLTZUcFRTbWgzcUlOVWw4aTRCVjNveFhlbEdUcmxEMEg0Z01zNjFoR0dQa1hsY054c1JHelVRRFRxX0hmdlFQZ0djaUNmbVJDLS1WTVVKRUhidWxwbUp4N19LRzJJWlFFSk52a2JJY0ZDYkU4akp1ZWpPaFRXdVpyLXJESjFmNWJOc21Bb0FrV2wtWTJNT25NcWpiM2RwOUU2Um9acDN3THZINC1aVTMzUl8zVkd1WDQ2WE5BV2ZpOHRLRWV5b3BWLVJrOU5QU3VHdWNxR2xJNFlrdGE5TnA4d2hCQ1RQaHc?oc=5",
+     "langue": "de",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "20a7de90724e",
      "date": "2026-12-03",
      "titre": "Ge­mein­sam vor die Ka­me­ra: Azu­rit lädt zum Fa­mi­li­en­schnapp­schuss nach Grün­stadt ein",
@@ -575,28 +585,28 @@
     "devise": "SEK",
     "bourse": "Nasdaq Stockholm",
     "actuel": {
-     "valeur": 137.8,
-     "date_valeur": "2026-12-03"
+     "valeur": 141.7,
+     "date_valeur": "2026-12-04"
     },
     "periodes": {
      "1m": {
-      "valeur": 112.8,
-      "date_valeur": "2026-11-03",
-      "variation": 22.16,
+      "valeur": 114.6,
+      "date_valeur": "2026-11-04",
+      "variation": 23.65,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 81.0,
-      "date_valeur": "2025-12-03",
-      "variation": 70.12,
+      "valeur": 80.8,
+      "date_valeur": "2025-12-04",
+      "variation": 75.37,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
       "valeur": 32.9,
       "date_valeur": "2021-12-03",
-      "variation": 318.84,
+      "variation": 330.7,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -608,6 +618,16 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "709da8871f47",
+     "date": "2026-12-07",
+     "titre": "Attendo to Launch Finnish Nursing Home in Early 2027",
+     "source": "www.marketscreener.com",
+     "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkxOdG11Rzc0bzRXakZNUjB2d0ZXOTVBVHZ0YXJmMUZNLXo3blR4NXlKLTNma0dGcF85UHZhZnJ0dXlIYV9LS3oyMm9uNFdsWGY0QlA5aTZIcTJHai1Salc3RUNLOHJfakRXWUszczlPMkxhMjJmQm1DWEdTNkNUckRENXo3U2F3V3hEOTBxVHZsV3dUOHNoRk0tZERCVjNDVVJYY0VQYzg?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "5146d91fe63b",
      "date": "2026-12-04",
@@ -674,16 +694,6 @@
      "titre": "40,000 Businesses and 14 Lakh Employees: Attendo Brings Digital HR to the Blue-Collar Workforce",
      "source": "Oneindia",
      "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQk5hbURVNEN1ejlwRFpIM0oteUg2OWdyZ3Fjc3ZuY3ZGR19mNHJGeUxjNU1NMGgxQVRsSjZtY1RZSWYtanBtQl90VVdYVUx3ckpyVll0eTE0bHlnUWg5Mk9Tbm04eGhPWnJwNkhrM1d3cG9kRWZSX2pFRElMNndzcXd6bjFMRDVfNi04S1pwSDY1enB3X0NSU1V3aXA0N1BSU1NQZG0wX3FVY0NMMW5ncGtQUQ?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "b9cfba94eb75",
-     "date": "2026-11-30",
-     "titre": "Attendo's Employee App Now Speaks 11 Indian Languages, So Factory, Hotel and Hospital Staff Can Manage Their Own Leave and Payslips",
-     "source": "ANI News",
-     "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPa0p1dmZESmhkT3JsTG5YZUh0N1ZwR0pJX0dCdjY3VW9UdWxKMTBzMng1RWpBcDljNUtXNS15LXp5SEw4VGhSYU5ib0tGNENGSGplaWtHY201WTVPZktwVXhiY25NRXZyeHJZa003dEFZbmExMnJqVkhjV0oxQlVXbnJxcEM3cjF4OVh3VVZkVXh2Q3pVNFRYeUxDcnYtbEJjT2tSem9kb1g0N2NlUnJrWnFXcm90eTNaaVMwNnd6RkpfUHlqbVFvWVNpQzlPbE5EbFYxU1NyZVdzZXo0SlpwVmVQQmxzVFpwd3A0T1l1UFNLM1UyOUNYZUR3Vk5tSkV5aW5wLVlLeThsWG8?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []
