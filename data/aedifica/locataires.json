@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-08T06:49:48+01:00",
+ "genere_le": "2026-12-09T03:56:41+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -22,28 +22,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 4.616,
-     "date_valeur": "2026-12-04"
+     "valeur": 4.596,
+     "date_valeur": "2026-12-07"
     },
     "periodes": {
      "1m": {
-      "valeur": 3.314,
-      "date_valeur": "2026-11-04",
-      "variation": 39.29,
+      "valeur": 3.484,
+      "date_valeur": "2026-11-06",
+      "variation": 31.92,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 3.69,
-      "date_valeur": "2025-12-04",
-      "variation": 25.09,
+      "valeur": 3.76,
+      "date_valeur": "2025-12-05",
+      "variation": 22.23,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 26.18,
-      "date_valeur": "2021-12-03",
-      "variation": -82.37,
+      "valeur": 26.42,
+      "date_valeur": "2021-12-07",
+      "variation": -82.6,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -56,82 +56,82 @@
    "veille_actualites": true,
    "actualites": [
     {
-     "id": "dc8fe61ce1b1",
-     "date": "2026-12-06",
-     "titre": "Clariane SE PUT 1 01/27 (100)",
+     "id": "8779cb5afb4c",
+     "date": "2026-12-08",
+     "titre": "René Holecek se renforce au capital de Clariane",
+     "source": "Zonebourse Suisse",
+     "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbFphejVMbFQ3RDJUaTg1VmlhcDlfeGRxYTUtcXh5WGotRkkwRWwtbVNQTUJuYnktM3prUGRYTG1fZHlBWkNxb3ZqajNlejFEV0N5aU5oRHpOSVBlZWhhc1QwMUdNZ29JMVZrd3lqUjVTcnd0akotZGlidVlISjFzcWxDaHFSbTZjazZvcEdHMEF5Vkc0Z2tXU3J0WTF2Zll4OHpxWDMwOGstUTA?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "f8bd0eff09f1",
+     "date": "2026-12-08",
+     "titre": "Clariane SE PUT 0.6 09/27 (100)",
      "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNemROb2I0UTVjSHJvTVpIWk1ETmxYV095cUxJdlRJQTBUWDRMeGhmWGZwZkxIQ3VHSDZZWWpIWjNsTWhnNDhDMnQtTFRoOUtHdFpzY2dJbXBnVVR3VEZoYkdMamREN3U4NDZWZ3o0RFNNMkdLdzNueGItakttRlpJWC1kYU5RQ0ptSFVtZzlSWDVPd1dOeEowU2sxLXpDdXVTZG5CZThQbS14SjhiZTFpZHJtU01iZXczUTRiSFBkVUR1bU14NlU0?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN2FETkwzSDZnMmpEVUNxVjZGX3JwODRLT3BVUVZxTnZ2Z3F2Y2xBRm1ZYWRBV2o1cXVaMTBfRzlURmpYVFZfeUJMT0tqU1RQSE1uRXJTay15bVIzakpfQnNhbWJkY1VqMHUwbFI5c3ZIUFFBcV81akluclViNUVkcWYwbTRFV2MtUFJGdFhxOWozWUUxZ1Bqa2ViNl9GQWtZeGIxdmstdUNPaFNaOF9YX09YdEtza1ROcFJsVHM4VUpEaW5qZlUwV1Rn?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
     },
     {
-     "id": "162feb4cf9ad",
-     "date": "2026-12-06",
-     "titre": "Clariane SE CALL 2.7 12/26 (100)",
+     "id": "a44909fc33d4",
+     "date": "2026-12-08",
+     "titre": "Clariane SE PUT 3.5 01/27 (100)",
      "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQVFiNFlNT0l4M3BaTVMyMXR1bks5NU9HUXVJVTJrbmhVNlpiQVgyRWk1Sl9Gc0NaY0c3S0lUQ2ZmSlpxOXFyemFxajVlbk1pSEhQLTg4MjJrNVVkdW5PTjgzXzFPMWNSYXFpODh4VldOUUpGNGptUXBNX1lvQUpRWWwxaVJLTDFPUzh5NW93bVZVdkZEN2x0VHBIVjB6cGJpYncwUmZzMWNSNDMzRnRQMDVtak5TOEJheFcxWG1nM1RYcm9tbmRrODJR?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMGcwcjA1UVBVV1NnYzNNTjZuSUZzNlItbEtFN21sM3kwcHJmZ1hNdXJVQ3hLci1EcjBHMGtEMnNNalhMdkR6X2xrVlZDMFJadHNzZlV1ZVZnRFhtcDNTLXFHTnJvQmhGMm5DRGZSS2pBZ1BFdTVNS0h6cnRuSnZwTW5uTDlIcXRSMEY4RXpDVm0zdi14NWdqWFROOGJhNDl1N0RwRjR2TFlxWmhTRmFNVVM4dTBJeS1YOXg4SUJRcktaSFdIRTh1bE9n?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
     },
     {
-     "id": "202c4a135fdc",
-     "date": "2026-12-05",
-     "titre": "Clariane SE PUT 3.1 02/27 (100) (KC1N273.1) - Cours Option | FREX04407984 - Cotation EURONEXT PARIS MONEP",
+     "id": "62e3907decf1",
+     "date": "2026-12-08",
+     "titre": "Clariane SE PUT 2.6 09/27 (100)",
      "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeTFUMUZuTW1SVWZUNklhaHRmMV85NG5GQzBmNEphZ2hPNEN5Z3FBOENpZ3phMnFKSmZkZHNHQ0MtTjZhWkZzMlR1M1VSXzBPR2xFOUlxUjYybUFZc2ZScWZvYnBGTUNlSGNudHBjSXF6b283dFhmZGN2bHlwdm9RYkFuaFBxM29sYkRBTlI0bEZ5WExPOHNOY2hWQTY1Y3BrdnhuZXdtSlFhd2NoQnExcndiYUpyc1NWS2otYXNXdkpDTno1?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZGtrZmx2cEEwUzFnTzd5ajIyUS1nMFduOUY5cXNJU3Yzd3hFSXlBWThDYklCUkNJbjZuUjBUYzFvc1ZfQ1BkUWxnSlpVUVdqRFRNMEluMEs2NWhBTnhWa0hBeTh2Nkd3ZTBrQlM0NXlNb3FRdnl1S1BJT3dGbjY0c1VDT0prYnVHdDFid09WVTFuOU94YnZ3b3JMME9CTFIyUDZXRnFIeF9hbzgwMTBfdXZ0MVp3VGphaldIX1dZQkl6WUFoeTZZdmtR?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
     },
     {
-     "id": "87c721512e2e",
-     "date": "2026-12-04",
-     "titre": "Oullins-Pierre-Bénite. Une démonstration de modélisme ferroviaire à l’Ehpad Korian Claude-Bernard",
-     "source": "Le Progrès",
-     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQejQ0dXROX3ZNUHpGTHVyS3NuUWYya09xQ3R1WmFKeHhrS01DVHhuVVl5by1fT0pFd2F0cFlkZVdWLTdOUkJYQVl3T3U2UlVwQTdxNGhrVUxZMGI0amJNNE55N2pDVGhwc1FnVzZ6eTB0Z1JockQ1c2VxNmM2eWh1WGtHQjViOUx1NVhEM2xMeFhaWnkyeV9iUThhVW4xMDBKYWFoRDBoX2FSWGpYYlFaYU13TmdEbWRpQ3BoOFJuVzJNRGww?oc=5",
+     "id": "86cc4b1a4ec3",
+     "date": "2026-12-08",
+     "titre": "Clariane SE CALL 2.6 01/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcWJVVmt2UUk2NU9hR3dSMHZKYzhRS2NMY29rLVFDdV8yRTRhQ19KaXBuakY4VHNHMlc3UzJLWE5ZR3NGVVRpekpvVkJ3SWNCSnRIWEUxNnV0U3VOSFlsWW5KWlpBYWtPdlJxdHJzLVZaSnBOd2tDQTZhOTlXOWJqVHI1aU9mQTZyc2JDbzhZQTg5VlhiZHQtaWVrZDN0SS1qbk9mS0VZLWtkb2c4VVd6MzNKS05BMS1SdExib0ZXazZfVUJ3Y1dSbVh3?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
     },
     {
-     "id": "0eceb756e1c0",
-     "date": "2026-12-03",
-     "titre": "Accueillir des personnes handicapées vieillissantes : l'Ehpad Korian Les Lubérons relève le défi",
-     "source": "La Provence",
-     "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTEUzOEpiaGY3bk81NVZGOWlLR25ZNUZZRlIzUFR2dUl0MXNPcFJUd0dPUUVrbG1EWUhRc052S2had1BYLUtTeVRCdHMzaDVlWm9DUzYwVnpKb3YzTEVjcll3c2hwTGhpUXd4dm1iclJ1aWpZUHpUMkI5dVFyQzVFdWhFUmZHaHh4R1Y1Q01TNnhaSHYxUGI3RGtfamZqZlA4anR4dUJyYWRDd3VlNkMxdjJmN0xwOHpweWQzSjRSVTFmMUQ3SWpqaDNrYzhGbmppWGI5cGFzUlZMQnBIWDFzN0dFY2dVOEdUZG43NzZn?oc=5",
+     "id": "e8e1373ac6fe",
+     "date": "2026-12-08",
+     "titre": "Formation – Lecture à voix haute Espace Korian Paris – 25 janvier 2027",
+     "source": "Unidivers",
+     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGwyXzJFbXozdy1LclFJRG5kTTl5OC04cWpwWl9ObGwzOEhEOWRhaVUxa0FHdTBQVXJjX0ZCWjBUQmxWMzRETWpaYW9oZUdoSnhYRlozOVRYUkdXX2w0Q1VrRnhza3dIaTFPY2dkZmhPNHAwXzlTUlFOTVVPUU1jeDNLNlFVRFJ4M2NCOEFvaWpTRlNOOTA4cEk3U2VYNEpJb0hHSlB3VE0yZw?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
     },
     {
-     "id": "3b2be01e64cf",
-     "date": "2026-12-03",
-     "titre": "Clariane : sa filiale Inicea ouvre six centres du sommeil d'ici fin 2026",
-     "source": "Idéal Investisseur",
-     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaE9HQUMzcnpoV1oyckVKc3doWnhCSzZUdW5sUDQ0RGNELW5pMzJBYzB0eVdWZ082b1JyT21WVC1LQ1hKYjRiXzUwc25IYURRaDNpTk1ILWY2Q2pjVjlwZmt0cVBqallITTFPamRnOFlFWFpBRDlVd0FKZzR0dkRkVnpNNnhRc2hZZHJlZlo4Q0Rkb3EtWVBRb0dLQnB6SGI5SGRzVzBRaTlSNlBfbVlKRTZWSFMwemJ3SUZuSjBsVnFIZw?oc=5",
-     "langue": "fr",
+     "id": "64c5f9b939a7",
+     "date": "2026-12-08",
+     "titre": "Corporate Clariane University Deutschland – prinzengold",
+     "source": "dasauge",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMTdzS2pTZFFFMjRYMm1JaXlrV1JpMi1na1RuYUdpVE9zcVg0Sy1XcXFXT2VWd1hTUy1NTXlLV21seHVCSkY1TTVrN29IMXl6YkxTbXhwVTVTOXJSTFBuMU1WTnZseWZJQUc4dlFRSjMwRGVTakRYNVVDNkRUdjBqVF9MMVpnTGs?oc=5",
+     "langue": "de",
      "risque": false,
      "mots_risque": []
     },
     {
-     "id": "e8cf49809ca2",
-     "date": "2026-12-03",
-     "titre": "Darrois Villey Maillot Brochier a conseillé Clariane SE",
-     "source": "Le Monde du Droit",
-     "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV1MwU01qYW8tZlFfWGVNdm12RG8wMGV5V2hEUVNYZGVIcHBIVFNMemxuSHRGWWVHMVNDaGEzWHo3TFRwNmllOWVEaXBLcDZNdFhIRUpzbEhPakt6WUVWR2dScms5Ym1jMHRzWDNjQXk5Y0FUeUp5bWdaYW91Q0QwUl9ub3Baa3R3UTRyaWc4cE5XY0NwOXFMUE0ycGFuTnVESGVnak1n?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "7da2ee5ce373",
-     "date": "2026-12-03",
-     "titre": "Clariane: its subsidiary Inicea to open six sleep centres by the end of 2026",
-     "source": "Idéal Investisseur",
-     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMkdRMl95dVoxVzduRG5Lall1RUlXZGlTa18tX0xXaDRuS0tOV0lxZHExeFpqcVl1OEpSRGdMY0lrWllGREFnd3BhOUdES2RyQTZ3ZTFZcmNBS0lnNFphdW8waHZzd1F4eUY0TW9qNE9hSEV3dGZLT1I4MnFTLVpPZGV4NnZjX0oxM1pHSGRhN3lGbHc0ZlRkX2prYWx2VjRUM0FvWkp0dTNnTU1pejg0X25Da3ZfcERaZFQ2QS0xTkZBc25CT3habF9HSVdzR0E?oc=5",
-     "langue": "en",
+     "id": "d08be5317ee2",
+     "date": "2026-12-08",
+     "titre": "René Holecek baut Beteiligung an Clariane aus",
+     "source": "MarketScreener Deutschland",
+     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU3A2N0ZuQUZBUDVGbExNLTdFSmJVTVEwaXdEMGVVR3lWNHRfbmtJbWFwV1lJNi1RdXZFdndfTlR3OFBDcjdrU2tkc1NHc25JQ1lRZkhENE03NnZaZHhHWXhyOE5JS0lGMjZULUFVamFud3ZIZGx5bzdZaVRtTE5WZ2lrWXMtNVVDNS1DX0dEcXU0UkV2S2ZjT20yRTFKNERDMlQ3Z2tyN0ViMXpVclJhTg?oc=5",
+     "langue": "de",
      "risque": false,
      "mots_risque": []
     }
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 72.42,
-     "date_valeur": "2026-12-04"
+     "valeur": 73.12,
+     "date_valeur": "2026-12-07"
     },
     "periodes": {
      "1m": {
-      "valeur": 75.28,
-      "date_valeur": "2026-11-04",
-      "variation": -3.8,
+      "valeur": 75.7,
+      "date_valeur": "2026-11-06",
+      "variation": -3.41,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
-      "valeur": 52.54,
-      "date_valeur": "2025-12-04",
-      "variation": 37.84,
+      "valeur": 52.72,
+      "date_valeur": "2025-12-05",
+      "variation": 38.69,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 49.76,
-      "date_valeur": "2021-12-03",
-      "variation": 45.54,
+      "valeur": 52.13,
+      "date_valeur": "2021-12-07",
+      "variation": 40.26,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -236,28 +236,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 10.89,
-     "date_valeur": "2026-12-04"
+     "valeur": 10.7,
+     "date_valeur": "2026-12-07"
     },
     "periodes": {
      "1m": {
-      "valeur": 10.2,
-      "date_valeur": "2026-11-04",
-      "variation": 6.76,
+      "valeur": 10.73,
+      "date_valeur": "2026-11-06",
+      "variation": -0.28,
       "unite_variation": "%",
-      "impact": "favorable"
+      "impact": "defavorable"
      },
      "1a": {
-      "valeur": 13.26,
-      "date_valeur": "2025-12-04",
-      "variation": -17.87,
+      "valeur": 13.28,
+      "date_valeur": "2025-12-05",
+      "variation": -19.43,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "5a": {
-      "valeur": 5187.0386,
-      "date_valeur": "2021-12-03",
-      "variation": -99.79,
+      "valeur": 5323.708,
+      "date_valeur": "2021-12-07",
+      "variation": -99.8,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -269,6 +269,16 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "774107b49ad2",
+     "date": "2026-12-08",
+     "titre": "L'action Emeis rebondit de 3,5 % mais cède encore 12,9 % sur trois mois",
+     "source": "Idéal Investisseur",
+     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ0RrVnIyZ3BGdnY2U180OEdrRVh5TEU0NFBGbVFCM1hCUUE4NkxZQmwwY3BtY3dzNmpjd0hkdmg2TmQzY2xwVVBiUzhzQzAtVHRDWjZ6ajViVFdFa0Exd19XN2pDd1AzTDV5eGM4WldJQWduMlJYTWlyWDRHNGRkYXF1TlluR1M5aWJkX0NYQjVXeTNiamhqaGhUUThNZTRYQVVxZk5VOVJsaUtqT2xRWkJkWnkxNkh0cWR3?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "c4ab2161624a",
      "date": "2026-12-07",
@@ -335,16 +345,6 @@
      "titre": "Emeis : Laurent Guillot quittera la direction générale pour présider Safran en 2028",
      "source": "Idéal Investisseur",
      "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQm1Qd1BDNWtGVTYzQmtLUFFsR1hBWVcwTmZTRW1nYUVFeHJOTDZ4cmhiUTJ2SVRHWl8wWXZZSnBMUmlhMllsMllta3kwd1JkVU03T1QwNDI1UnQxeFdYU195NHhkWFdQNmdjazFsRzRnQW5ndDk4QThPRmx2UGNMaFFZUTFFZHRzYlI2SzlnZmtJUE5TZWNCQVVyMnRGSUgyelBmVE5DV3BBYTVDNE1qaVk3ZlpGY3plc1lXWl9iMkpRTk0wMmxEOE1Vamg5NGFxMEE?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "aa425de86e7b",
-     "date": "2026-12-03",
-     "titre": "Emeis va devoir se passer de son redresseur / Laurent Guillot présidera Safran à compter de 2028",
-     "source": "WanSquare",
-     "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbnNjbGxMLXZQQm91X0VzQjZGQUgtYmVXUGJkMWNDV1ljeXNBTkozT0JtRm56YTNFTEZ0Wi1jajBZbnZmWXItdHhJdmpadGtqZURldTBKMlN0Z1NYZ3pSZEVTbm9pc1poXzlTaFUxZmFoUVZ3RXAyLVVVdUNRbjk4ZjBxS19IQTBNRWxv?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
@@ -585,28 +585,28 @@
     "devise": "SEK",
     "bourse": "Nasdaq Stockholm",
     "actuel": {
-     "valeur": 141.7,
-     "date_valeur": "2026-12-04"
+     "valeur": 144.4,
+     "date_valeur": "2026-12-07"
     },
     "periodes": {
      "1m": {
-      "valeur": 114.6,
-      "date_valeur": "2026-11-04",
-      "variation": 23.65,
+      "valeur": 130.5,
+      "date_valeur": "2026-11-06",
+      "variation": 10.65,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 80.8,
-      "date_valeur": "2025-12-04",
-      "variation": 75.37,
+      "valeur": 79.7,
+      "date_valeur": "2025-12-05",
+      "variation": 81.18,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 32.9,
-      "date_valeur": "2021-12-03",
-      "variation": 330.7,
+      "valeur": 34.16,
+      "date_valeur": "2021-12-07",
+      "variation": 322.72,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -618,6 +618,26 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "6205a4bcc7db",
+     "date": "2026-12-08",
+     "titre": "Attendo : Repurchases of shares during week 49, 2026",
+     "source": "www.marketscreener.com",
+     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSi0xOGlwWTZzRjNYbmc4LWVpZkVqc3dqcTM3dXNPN3FWME5EOXdrakZNMDdDN0VId3huSGVHTHRpYmVCTXliVnlqOHFOQldYXzhrNHk1azRQdTk0VF92OHN4Z0pyNWlhSGd5eXZja3hBU21FWWRhRHdYZFdQbzZYUHVPY0VHa2FOTFFVdWJtZlVpQV8tZnFXR3ZiY3hBN1FlN3dKTw?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "25649b9ca60c",
+     "date": "2026-12-08",
+     "titre": "Attendo Repurchases 225,000 Shares in Week 49",
+     "source": "TipRanks",
+     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEFmRXFJVzNvUkFNNUZ2a2pxZV9sVW4tdUN1U0tRSS15MTF0Rk1TOXBOY3VnT0R1R0hiYzAzZVFXSk9GNzBtZTZ6YjJmN0tncnNNdmdOdTVTUHUxQkdIb3Qxd3JvMmNyNUI4eEhfQVY3cmVRVmVYYnQ2RmUwMUo1NGNmdk1wX0JKakxUOEMzNmRXam1jTkVOb2RiZFg?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "709da8871f47",
      "date": "2026-12-07",
@@ -674,26 +694,6 @@
      "titre": "Attendo Rolls Out Background Verification Built for Indian SMEs",
      "source": "ACCESS Newswire",
      "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUTFhd1ViRkhoaDl3TE1TMkRDZEpkVDUxVExER0Z6NHU4TTBpNDBiNGxjNS0yLWhNRFlIdWttUUNJcVhFUlN4cmlwX3VrZFlRQjRhTUxRTVluLVA2OGphd1o4U0VSUUx5TkkyZlpTaEVHZmo4R2lFZjdTdDBmY0Jzd1lOT1RBcVhXSFNfTHJJVkxVbk0zWS1la0ZWc1gzalZiTkVtRVhVZHZKS0JJeXA5c3BsRmc1VktmV21MeEN4N3dnSnFjRUpMY1RhTzVfcHduaFR4a1dWQXFGWEE3dFpja19sOA?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "6973d2f94359",
-     "date": "2026-12-01",
-     "titre": "Swedbank Robur reduces its holding in Attendo below 5 percent",
-     "source": "www.marketscreener.com",
-     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWWplcVlHa1JqN0tpWmJXd0FVUnBZNUR0MGxvY3l4RjA4bWotc0xxemNvR2lJbHVUcHZWNGsyQ1J2NFNsbEhpb2o5NjdtV3NyajR5b0dNX2dBTEhkUTk0SnFTUXBkVmZPcWp5S20xM3R6X2F2MFhSWWpST2dBbmltQW1CSi1ockw1QXBVZ1hCWEhSeXJvbjhvSURzOW5wRlNTUVNKbVp0SHZ3TmdNcEgwelhsa3c?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "c6b791a5ea5b",
-     "date": "2026-12-01",
-     "titre": "40,000 Businesses and 14 Lakh Employees: Attendo Brings Digital HR to the Blue-Collar Workforce",
-     "source": "Oneindia",
-     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQk5hbURVNEN1ejlwRFpIM0oteUg2OWdyZ3Fjc3ZuY3ZGR19mNHJGeUxjNU1NMGgxQVRsSjZtY1RZSWYtanBtQl90VVdYVUx3ckpyVll0eTE0bHlnUWg5Mk9Tbm04eGhPWnJwNkhrM1d3cG9kRWZSX2pFRElMNndzcXd6bjFMRDVfNi04S1pwSDY1enB3X0NSU1V3aXA0N1BSU1NQZG0wX3FVY0NMMW5ncGtQUQ?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []

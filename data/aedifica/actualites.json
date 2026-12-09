@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-08T06:49:35+01:00",
+ "genere_le": "2026-12-09T03:56:28+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -12,15 +12,15 @@
   "autres": "Autres"
  },
  "synthese": {
-  "debut": "2026-06-08",
-  "fin": "2026-12-08",
-  "total": 148,
+  "debut": "2026-06-09",
+  "fin": "2026-12-09",
+  "total": 153,
   "officiels": 17,
   "compteurs": {
-   "resultats": 16,
+   "resultats": 17,
    "dividende": 4,
    "cessions": 2,
-   "acquisitions": 33,
+   "acquisitions": 37,
    "financement": 14,
    "locataires": 0,
    "cofinimmo": 18,
@@ -88,10 +88,10 @@
    {
     "mois": "2026-11",
     "libelle": "nov. 26",
-    "total": 37,
+    "total": 38,
     "officiels": 2,
     "par_categorie": {
-     "resultats": 12,
+     "resultats": 13,
      "dividende": 1,
      "cessions": 2,
      "acquisitions": 1,
@@ -103,9 +103,10 @@
    {
     "mois": "2026-12",
     "libelle": "déc. 26",
-    "total": 16,
+    "total": 20,
     "officiels": 2,
     "par_categorie": {
+     "acquisitions": 4,
      "financement": 1,
      "autres": 15
     }
@@ -121,6 +122,54 @@
  },
  "synthese_ia": null,
  "articles": [
+  {
+   "id": "ea0670f0b012",
+   "date": "2026-12-08",
+   "titre": "Aedifica finalise son projet de centre anticancéreux en Irlande",
+   "source": "Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVRZY0FiNkJSbTFkQk9qR1Q1QjJ2LWwxVjl3XzB0bENKQXltemdEdC1FT05jSVpXTXBTYUJ5U1NaVFNrXzl1ZC16UDNDeE9OY0hyaDJuRVZtZDdqUzI3RE9RdUhYVHNYZVFPcE9tLXJQc1cyV1JrdzRxSjFBMDZfSndnTUp4SGZCTUNtRU43Rjc2ckt2ZzhIUDhtN0RNclp1QS1NTlJYejhNTjZzZjk2V213ZWM3Z1RmMjlTRnN0U2I?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "acquisitions",
+   "vu_le": "2026-12-09"
+  },
+  {
+   "id": "938324471624",
+   "date": "2026-12-08",
+   "titre": "Aedifica rondt project voor kankercentrum in Ierland af",
+   "source": "MarketScreener Nederland",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbDFibjVQMDlMVE5LVm5WdWJfeXNCZklDb1pfc2NpYUhpc3p1dXFmUUdIRm8zMVFlT2JRVlV3R3ktSUpPX3JUVmxrd0YwZWwtRUVZZGo1eFhNcTVsZld0WXd5NmxJc0tldl9yd2JucjI2VmxJOWZaR0lmWGZVaXNXa3laLXV6S0VjTHJtYVFWU0E4SHRvYUxZWE4ta1FUbGE4MVRZV01zOUVfcW84MVZ0UU16S28?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "acquisitions",
+   "vu_le": "2026-12-09"
+  },
+  {
+   "id": "6142822e3088",
+   "date": "2026-12-08",
+   "titre": "Aedifica Finalizes Cancer Center Project in Ireland",
+   "source": "www.marketscreener.com",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaXV0YmdfSnVwNFg1bURHNmZIRHpwSXFMZ21xLUxqdzY5OGJqcXRYaWs0aWJveDJuYjdreDlUZV9wdm1hUWlfR21lOVJHcmRGSlA5NkI0QXZsRTBCeDI4UUxPRVNFTDVvdUQtWHZzTmp5dUJseXVJNm96Z1BnV2t3bWUtUnltcXNNZVFuVzhPd2V0d1VQRE44N0pQZEJaQXFPTjBFZmJMdw?oc=5",
+   "langue": "en",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "acquisitions",
+   "vu_le": "2026-12-09"
+  },
+  {
+   "id": "c0f8946ba851",
+   "date": "2026-12-08",
+   "titre": "Aedifica completes Cancer Centre in Limerick and progresses on two other development projects",
+   "source": "GlobeNewswire",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZVpDWkx1SUk3dVBOS09iQS15SjFGWkNNZ0Z5Q0VsVGpOcVU5ZXIzS2JaS0VvQUhLSjVJdkNWa0xyems3dzJBVVNRRUdFT1lRSkFsOTJHaUQ2OVBuTmNod1hEV2pFcGhoWmtLeTZ6cjlscFBrZktFbnp1ZGd2NHJrV2hVTW9wV0NZbm5kU0ZZUGJzdmJRcjNiRUtmYnRTSEw5ZGw2UEpfOHpXcHZJOEVXV0p2bXlIWWVvNzRZZG90OGl0X0ZQRWh0Z0lEbnBBZ0QwbHk4MjZwd1ZvRWlDSzRvR1d6NnlxUk96dm9xVGdXRVpUR1RiaWs1Uw?oc=5",
+   "langue": "en",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "acquisitions",
+   "vu_le": "2026-12-09"
+  },
   {
    "id": "6b7a34fc645f",
    "date": "2026-12-07",
@@ -269,8 +318,8 @@
    "id": "aab0528b030d",
    "date": "2026-12-04",
    "titre": "Aedifica NV/SA: delisting from Euronext Amsterdam",
-   "source": "The Manila Times",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOW1BY0lrV3A0QWNCcnJqeUtjRTlwMzF2SzE3YXRYSXd4VlhiWnV3YS1xd2xxWXpvT1RsNHVJSDl2cDNCeG9zTXcwY25Ja2preVpidGkwUTk0VUFBMHJlcHE3NFM4MklLVGxzWUhqNElYNGdkRnVFemhQWkhpckMxQzJiYzdvelRQWDBYbzVHREFVMG1Zd2ItaXRDU0czVmZkR2tfVzUzWGViZlBmbGhRZWlzZ2tNcUxSVlNjZGMybDBWMjjSAcMBQVVfeXFMTjltQWNJa1dwNEFjQnJyanlLY0U5cDMxdksxN2F0WEl3eFZYYlp1d2EtcXdscVl6b09UbDR1SUg5dnAzQnhvc013MGNuSWtqa3laYnRpMFE5NFVBQTByZXBxNzRTODJJS1Rsc1lIajRJWDRnZEZ1RXpoUFpIaXJDMUMyYmM3b3pUUFgwWG81R0RBVTBtWXdiLWl0Q1NHM1ZmZEdrX1c1M1hlYmZQZmxoUWVpc2drTXFMUlZTY2RjMmwwVjI4?oc=5",
+   "source": "Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeVV1SE9HNE4taTh6LTh0ZGZIYUpSRWFQUUNHSUZoZk50TnlmVU0wbkdfSmRDV0MtLS1WOVFwUnJoeVRvTEJROHZOcnJRUC10ZnMwbTRqbTVfYUh5ZG1sbVJRZ0FxR2FJYXkxTjd6QWNwdC10MGcyd05PME81dU0tMFhoSXBUUDhrclE?oc=5",
    "langue": "en",
    "extrait": "",
    "officiel": false,
@@ -614,6 +663,18 @@
    "vu_le": "2026-12-03"
   },
   {
+   "id": "a8f31913e7a2",
+   "date": "2026-11-19",
+   "titre": "Point bourse : Anthropic coté dès ce jeudi, l’Europe dans le vert, hausse des bénéfices chez Aedifica",
+   "source": "Trends-Tendances",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTUcyblRyOExTMXlCYUludjBZaEpWSW5QdDg3a0RiRXZMRVllZUNHWkhZTmozQkVOcDdlZm9zMmZXZldUb1lObk1PQnRsVzdUMW5objhTOXFiUklldmNkZXIxZmJOZ0dUejlCOUZMSTk5Rmo5b0RKbVB3bGV0c1phQk1OOUpiRmxoLVhyc2p0TFNFYi1R?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "resultats",
+   "vu_le": "2026-12-09"
+  },
+  {
    "id": "f6a1e479e9cd",
    "date": "2026-11-18",
    "titre": "Rapport financier intermédiaire Q3 2026",
@@ -641,8 +702,8 @@
    "id": "cb721b72e7ab",
    "date": "2026-11-18",
    "titre": "Aedifica confirme ses perspectives pour 2026 après un 3e trimestre \"robuste\"",
-   "source": "DHnet",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObU0tRjJRSFhZR1RUOEtSdWp4eFdHaHlhUm5RVzhCeWF1YW1Tc2Z2bDVRdVFtZ2pDallmbnpDMWpIdVFkMFRIMnNLNXJjTTd2N29RczFldTlTRUoxTVpnVzJYQ0NTei03RTRFb3Y0T0pBeElQNE9ZWEY0N0FxblB1bGxkUXhLSkpHSVBhVWJqRWxUZ0FqUHVYd0JZZVJpZnNudnJuaUtqTnlVNjM0MlJ5LUVZY2xZQnFOUVJHN0xXMm45Ymd0amx0RnY0a2QzdU13NDlqc2F0MXEzRF9BSXY3ZnVUVGZlT0Q2?oc=5",
+   "source": "La Libre.be",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMjZNQVpYeTAyMThWdDJKbXc2aWNzLXVaa2kwNlF2bDdLaUwwekdkVmktdHYzbGtnTTdrTVpjc2tiUHRiWHZuREFuX2I1eFVHSnFJSkliOHQtMjZTSE9pbUZrWTd0Q18zWFltT0ZKM0xianlIcG5URi1ySUdDU1dWQXBjUVN2d0gwcTV2SklmN3A4VWtRTHpyT19MdkVJVjlRUlM2Wlc1Y2poRUsxNWlSQTJsRVZvQWR4d2xOZnlZQWIzSHdQTVZwUEMxcnBoMDZMWllvSEZpamwyY295N2M1NjEybzNWd0NUMGRJ?oc=5",
    "langue": "fr",
    "extrait": "",
    "officiel": false,
@@ -2870,6 +2931,18 @@
    "vu_le": "2026-11-21"
   },
   {
+   "id": "e2479ad5b151",
+   "date": "2025-12-25",
+   "titre": "Aandelen van het jaar (3): Cofinimmo krijgt huwelijksaanzoek van Aedifica",
+   "source": "De Tijd",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZFRCRlVxVmltaTQzMC10MUFqMW1wSV9kWXl6anRVQmFJVFhXOGJKYy0wRllnMjh2MFZPREt1anE5WUVielFsYzNwRkdnbGpaUWItd3ZhdTlXOTRTUHhCX2l0ODdnSkNMUkRWcjB4eUFfYmx0TUgtWDQ3Znlac2lDaW45WWVTSEpMRnkzSERtUzJ2NTROanVzVEhKRkE3YVdoNnBwbUI2R3BudVNmU1VmTjhhSmtreTVtU2ROZlNIWVAyWVY0eHYtcGRqY2g5S1BuZVN0aldwTjc?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "cofinimmo",
+   "vu_le": "2026-12-09"
+  },
+  {
    "id": "83ee905f1fb2",
    "date": "2025-12-17",
    "titre": "Amazon, LVMH, Novo ou Aedifica… Voici les 20 actions préférées de Leleux pour 2026",
@@ -4164,6 +4237,18 @@
    "officiel": true,
    "categorie": "cessions",
    "vu_le": "2026-11-21"
+  },
+  {
+   "id": "97b0153e8db8",
+   "date": "2025-01-21",
+   "titre": "Aedifica sells €50m Swedish healthcare portfolio",
+   "source": "Green Street News",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm1wS3RlN0V5OG1yZ2JPNl9uUHJvbERNUWpfOFNrM1d5S3pHZmEzRmVZYVlMVjhiTGc0eEFvb2FQMTN4U25ZaEU4TExuS3doVGxJcXVQRjVYN3pHQzFLbE5Meldsc2Z1WTczbkJOSVdxNWxHcmk0dGJSMk9FcHlNQUhIdFNfT0YxMGt6M2N3?oc=5",
+   "langue": "en",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "cessions",
+   "vu_le": "2026-12-09"
   },
   {
    "id": "3766ff578192",
