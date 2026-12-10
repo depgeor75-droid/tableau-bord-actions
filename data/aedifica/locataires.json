@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-09T03:56:41+01:00",
+ "genere_le": "2026-12-10T08:09:01+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -22,28 +22,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 4.596,
-     "date_valeur": "2026-12-07"
+     "valeur": 4.628,
+     "date_valeur": "2026-12-08"
     },
     "periodes": {
      "1m": {
       "valeur": 3.484,
       "date_valeur": "2026-11-06",
-      "variation": 31.92,
+      "variation": 32.84,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 3.76,
-      "date_valeur": "2025-12-05",
-      "variation": 22.23,
+      "valeur": 3.838,
+      "date_valeur": "2025-12-08",
+      "variation": 20.58,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 26.42,
-      "date_valeur": "2021-12-07",
-      "variation": -82.6,
+      "valeur": 26.16,
+      "date_valeur": "2021-12-08",
+      "variation": -82.31,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -55,6 +55,56 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "f234327ae136",
+     "date": "2026-12-09",
+     "titre": "Clariane SE CALL 2.6 06/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc284aGlPNWI0VVduX3hiUlNzNmlKU1FGZHh3MGxTZWhPMVB4d3dZazFLY1VoSXBEMWdoNmxzcHJhc3Mzd2Ixdk50TVpUOHYzMnJ2TkdSSUtGNGlzRzU4TEtjYzJSb0lHSzhFbjcxTHhJaUZsZHpBV3BRT2d2N29Sd3hDV1FVcUNUNmphLUY1cEpJWHNCTHcza3J5U1VMUEo1VEgxQUNOMnBqYllZV2ZlUlBCRnVZaUtuT0tlSFdKclRGb3RsR0ZPU2xB?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "8924136c0a96",
+     "date": "2026-12-09",
+     "titre": "Clariane SE PUT 0.6 06/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRmpnT1h2V3I1elpfTl8yQnFmRmtKeG82Q2pfbzA2U0FPNGFjUi0zNjhqQWFyZGJjWVRTSFBxVjh3LWJ3cnFFWFNDNmp2Rm1lajJzOWdRUUduZ0g4QW1Jc0FxTXhMU3NCa3A4c3dlcTVjQVFFdkd4R3FBVjl4UzRiQUlxa3JVdGp5YkkwZlFfWkJjck1QWmdoYUVSd2gyVmhLZDNoNWF1OUVpUzNKUUFVb1h4M2VQclZVTHBaWndiQmZMVHNMdllxdWJR?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "be16413e201d",
+     "date": "2026-12-09",
+     "titre": "Clariane SE PUT 2.2 06/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT0R5Z3BLM1ZxcGxMbnFDNUt1aHE1eWpkVzJUQi1hZkFFRkFnak9KUzBSMXVPaEZaNGZpNHNEOTJzVDNNMjUySHdJczh0Wk5FVXQ2ZXpHMjkyNG1QWmpYX2hjSmlhYWZjYW9vX1c0RDNHaXlQc21KbE81bEh5dkpzU0dsamJWOUUwWkVpb1hEV2twc0ZZMzdrOFplYUszS2ZfQjZ2blNxZ1pnZFQ0S1VZNTQ5RVNSamZrVGhSNlNfcE5DTEhiTmo3Y1dn?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "e4e49fdbadf6",
+     "date": "2026-12-09",
+     "titre": "Clariane SE PUT 2.2 02/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOFJST09JRXRSUVlaNjdKWURBQlRkM2RndGplUW4wQmVnWS1ESzQwckNUV01ha1RibFE5RHR0WTJGeXV4MVN1SHNUYVAtTXh6aG0yQlJRUWRKa0haRVpRYld5SFgwWXBnNEhfZ1JHaWhuVE9pRHdKbkJsNGx2NlFqNU5XbWs0RGFCUUxkZXNickxtQjRzOS1MZWhiZm5ndlREZVVEMHM2Q25qTDB2Z2hLSmpWZW0tMmpVeE9JemlLOV9ma1d2Y25nOHdB?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "382202a0d1f8",
+     "date": "2026-12-09",
+     "titre": "Clariane SE CALL 3.2 01/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObWNUOHNZNEZqWWZ2Vm1YUzE1T1JpZWVFajBjWk5CeENlMXJybDlrNDhFUncxT181aWpqcktLSHNkYXBROVl2bUxaS3MtMVdLc1drNXBjdUhFN3pwRWlkM2xYRTFPX1ZBLXQtdmNMTU9ieHN5NHh5bG1hOE1kbTMwVmx4NFFWdmlSbXpBZjNBQjlnYmwzQ3dETFZHeFZTaTdPOWhaZjJuWmVHWUZudksyTHF5ZlY3M2p0VTFyU2t2ZnYyTWJTVzE4Z2F3?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "8779cb5afb4c",
      "date": "2026-12-08",
@@ -82,56 +132,6 @@
      "source": "Bourse Direct",
      "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMGcwcjA1UVBVV1NnYzNNTjZuSUZzNlItbEtFN21sM3kwcHJmZ1hNdXJVQ3hLci1EcjBHMGtEMnNNalhMdkR6X2xrVlZDMFJadHNzZlV1ZVZnRFhtcDNTLXFHTnJvQmhGMm5DRGZSS2pBZ1BFdTVNS0h6cnRuSnZwTW5uTDlIcXRSMEY4RXpDVm0zdi14NWdqWFROOGJhNDl1N0RwRjR2TFlxWmhTRmFNVVM4dTBJeS1YOXg4SUJRcktaSFdIRTh1bE9n?oc=5",
      "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "62e3907decf1",
-     "date": "2026-12-08",
-     "titre": "Clariane SE PUT 2.6 09/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZGtrZmx2cEEwUzFnTzd5ajIyUS1nMFduOUY5cXNJU3Yzd3hFSXlBWThDYklCUkNJbjZuUjBUYzFvc1ZfQ1BkUWxnSlpVUVdqRFRNMEluMEs2NWhBTnhWa0hBeTh2Nkd3ZTBrQlM0NXlNb3FRdnl1S1BJT3dGbjY0c1VDT0prYnVHdDFid09WVTFuOU94YnZ3b3JMME9CTFIyUDZXRnFIeF9hbzgwMTBfdXZ0MVp3VGphaldIX1dZQkl6WUFoeTZZdmtR?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "86cc4b1a4ec3",
-     "date": "2026-12-08",
-     "titre": "Clariane SE CALL 2.6 01/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcWJVVmt2UUk2NU9hR3dSMHZKYzhRS2NMY29rLVFDdV8yRTRhQ19KaXBuakY4VHNHMlc3UzJLWE5ZR3NGVVRpekpvVkJ3SWNCSnRIWEUxNnV0U3VOSFlsWW5KWlpBYWtPdlJxdHJzLVZaSnBOd2tDQTZhOTlXOWJqVHI1aU9mQTZyc2JDbzhZQTg5VlhiZHQtaWVrZDN0SS1qbk9mS0VZLWtkb2c4VVd6MzNKS05BMS1SdExib0ZXazZfVUJ3Y1dSbVh3?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "e8e1373ac6fe",
-     "date": "2026-12-08",
-     "titre": "Formation – Lecture à voix haute Espace Korian Paris – 25 janvier 2027",
-     "source": "Unidivers",
-     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGwyXzJFbXozdy1LclFJRG5kTTl5OC04cWpwWl9ObGwzOEhEOWRhaVUxa0FHdTBQVXJjX0ZCWjBUQmxWMzRETWpaYW9oZUdoSnhYRlozOVRYUkdXX2w0Q1VrRnhza3dIaTFPY2dkZmhPNHAwXzlTUlFOTVVPUU1jeDNLNlFVRFJ4M2NCOEFvaWpTRlNOOTA4cEk3U2VYNEpJb0hHSlB3VE0yZw?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "64c5f9b939a7",
-     "date": "2026-12-08",
-     "titre": "Corporate Clariane University Deutschland – prinzengold",
-     "source": "dasauge",
-     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMTdzS2pTZFFFMjRYMm1JaXlrV1JpMi1na1RuYUdpVE9zcVg0Sy1XcXFXT2VWd1hTUy1NTXlLV21seHVCSkY1TTVrN29IMXl6YkxTbXhwVTVTOXJSTFBuMU1WTnZseWZJQUc4dlFRSjMwRGVTakRYNVVDNkRUdjBqVF9MMVpnTGs?oc=5",
-     "langue": "de",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "d08be5317ee2",
-     "date": "2026-12-08",
-     "titre": "René Holecek baut Beteiligung an Clariane aus",
-     "source": "MarketScreener Deutschland",
-     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU3A2N0ZuQUZBUDVGbExNLTdFSmJVTVEwaXdEMGVVR3lWNHRfbmtJbWFwV1lJNi1RdXZFdndfTlR3OFBDcjdrU2tkc1NHc25JQ1lRZkhENE03NnZaZHhHWXhyOE5JS0lGMjZULUFVamFud3ZIZGx5bzdZaVRtTE5WZ2lrWXMtNVVDNS1DX0dEcXU0UkV2S2ZjT20yRTFKNERDMlQ3Z2tyN0ViMXpVclJhTg?oc=5",
-     "langue": "de",
      "risque": false,
      "mots_risque": []
     }
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 73.12,
-     "date_valeur": "2026-12-07"
+     "valeur": 72.54,
+     "date_valeur": "2026-12-08"
     },
     "periodes": {
      "1m": {
       "valeur": 75.7,
       "date_valeur": "2026-11-06",
-      "variation": -3.41,
+      "variation": -4.17,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
-      "valeur": 52.72,
-      "date_valeur": "2025-12-05",
-      "variation": 38.69,
+      "valeur": 51.76,
+      "date_valeur": "2025-12-08",
+      "variation": 40.15,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 52.13,
-      "date_valeur": "2021-12-07",
-      "variation": 40.26,
+      "valeur": 50.9,
+      "date_valeur": "2021-12-08",
+      "variation": 42.51,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -236,28 +236,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 10.7,
-     "date_valeur": "2026-12-07"
+     "valeur": 11.04,
+     "date_valeur": "2026-12-08"
     },
     "periodes": {
      "1m": {
       "valeur": 10.73,
       "date_valeur": "2026-11-06",
-      "variation": -0.28,
+      "variation": 2.89,
       "unite_variation": "%",
-      "impact": "defavorable"
+      "impact": "favorable"
      },
      "1a": {
-      "valeur": 13.28,
-      "date_valeur": "2025-12-05",
-      "variation": -19.43,
+      "valeur": 14.2,
+      "date_valeur": "2025-12-08",
+      "variation": -22.25,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "5a": {
-      "valeur": 5323.708,
-      "date_valeur": "2021-12-07",
-      "variation": -99.8,
+      "valeur": 5268.7847,
+      "date_valeur": "2021-12-08",
+      "variation": -99.79,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -585,28 +585,28 @@
     "devise": "SEK",
     "bourse": "Nasdaq Stockholm",
     "actuel": {
-     "valeur": 144.4,
-     "date_valeur": "2026-12-07"
+     "valeur": 145.6,
+     "date_valeur": "2026-12-08"
     },
     "periodes": {
      "1m": {
       "valeur": 130.5,
       "date_valeur": "2026-11-06",
-      "variation": 10.65,
+      "variation": 11.57,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 79.7,
-      "date_valeur": "2025-12-05",
-      "variation": 81.18,
+      "valeur": 80.3,
+      "date_valeur": "2025-12-08",
+      "variation": 81.32,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 34.16,
-      "date_valeur": "2021-12-07",
-      "variation": 322.72,
+      "valeur": 33.7,
+      "date_valeur": "2021-12-08",
+      "variation": 332.05,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -618,6 +618,16 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "086f5b73dd88",
+     "date": "2026-12-09",
+     "titre": "Petpooja Payroll Rebrands as Attendo, Marking the Next Phase of Its Workforce Management Journey",
+     "source": "ANI News",
+     "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNM3pNNjg2ck9mSmpBdkc2SVRDQ01HUUJLSFBoSkRFR2VTYW5nZmptRzhrMEtxNG41aGI1VERwQjhZalRXd0hRNVN5T0JmQkhoakdtbU5iUWEzU1dlZDRQX3YzaDZUUHVEUlZCZlVqRnZnbUZKWVNSdEg4R2VxXzYtM3ZwSFhwS1lfVWlRTkhZTWdVSlZDSjhSLUVVZy1WbE1rX3ZiaHMtR2NxNGk2OUN0RDYybXE4UEZadmhzT2ZqLW8zQlNlUS12UE9wWHhZbnNqMjNhQllZUEZaQ1dUSzBlNHJOaTBGV2Fk0gHoAUFVX3lxTE0zek02ODZyT2ZKakF2RzZJVENDTUdRQktIUGhKREVHZVNhbmdmam1HOGswS3E0bjVoYjVURHBCOFlqVFd3SFE1U3lPQmZCSGhqR21tTmJRYTNTV2VkNFBfdjNoNlRQdURSVkJmVWpGdmdtRkpZU1J0SDhHZXFfNi0zdnBIWHBLWV9VaVFOSFlNZ1VKVkNKOFItRVVnLVZsTWtfdmJocy1HY3E0aTY5Q3RENjJtcThQRlp2aHNPZmotbzNCU2VRLXZQT3BYeFluc2oyM2FCWVlQRlpDV1RLMGU0ck5pMEZXYWQ?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "6205a4bcc7db",
      "date": "2026-12-08",
@@ -649,6 +659,16 @@
      "mots_risque": []
     },
     {
+     "id": "ca34c7b470e7",
+     "date": "2026-12-07",
+     "titre": "Attendo Announces New 40-Place Nursing Home in Kuopio",
+     "source": "TipRanks",
+     "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQellXUVl6M1U1TkUzamtkWjJ3N3FNSmFtaGJxQ1pjb2RPTFRoT2dWVFZkSVY3ZzRGOUU4ejZScGJubGZPSV9QbWpOWERuSUgxWVlZT0t0V0hfSEdvSXM4V05UN3ZYeU9EWjRZMmlZY2J6V1dEUl8xZ1dZd1dnUW43WlRKWE5pTGtlZGlzSzZVdEI2TTlRUzg3bFZKb1hON201VlQ5SnRsMEI?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "5146d91fe63b",
      "date": "2026-12-04",
      "titre": "Attendo Announces December 2026 Nursing Home Opening in Finland",
@@ -674,26 +694,6 @@
      "titre": "Attendo's major shareholder Jofam sells shares for SEK102m",
      "source": "www.marketscreener.com",
      "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNGhsblRuV3dvbUg5M2ZTaEVjWnZRSlowOW1LbFBDa18zMWVicGFaalpPRkZxY3NfVkotQzRTT1QyMGdJckhGTFR3WjFoX0NycXROQ3V5VGhTZGRHRVBFbzJJOFJvMHZ2SGt6SU9kRmdfcnRvdDY5bDVfY3Fub1ItSmEwWFhOZFEtOXNfeG5oZVh0cHY2RDhqT2FoTmVXYjdsLTlvN3lGcHhRVDhRMmxucA?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "84ada94659d1",
-     "date": "2026-12-01",
-     "titre": "Petpooja’s Attendo Platform: Digital Access for Over 14 Lakh Employees in India",
-     "source": "The Tribune",
-     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTXhVNVVSN09FbTZJa0lYR0pmelR6ZFFaLUtxMEc1OTZhR01CdnpKb0FEMDZDN3U3RDl6VTFBNDJwRnlKc0N0cGZ5RDFJWGJBSWhBeHg1X0p3eTd6Y3ZOMnlKZnYxS2NSY3hwSXQ3ZWZfbkFrNGl3SFQxVXBBT3diRDg1N1pzTi1sb1FCaGRMV3JZNVVaVWhOUlBBelhabHZ0QWNXa2Q2b2RYZ294azhybW5RWUhZaUtibU1seUdidTR3Vmp1?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "e9e485935c91",
-     "date": "2026-12-01",
-     "titre": "Attendo Rolls Out Background Verification Built for Indian SMEs",
-     "source": "ACCESS Newswire",
-     "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUTFhd1ViRkhoaDl3TE1TMkRDZEpkVDUxVExER0Z6NHU4TTBpNDBiNGxjNS0yLWhNRFlIdWttUUNJcVhFUlN4cmlwX3VrZFlRQjRhTUxRTVluLVA2OGphd1o4U0VSUUx5TkkyZlpTaEVHZmo4R2lFZjdTdDBmY0Jzd1lOT1RBcVhXSFNfTHJJVkxVbk0zWS1la0ZWc1gzalZiTkVtRVhVZHZKS0JJeXA5c3BsRmc1VktmV21MeEN4N3dnSnFjRUpMY1RhTzVfcHduaFR4a1dWQXFGWEE3dFpja19sOA?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []
