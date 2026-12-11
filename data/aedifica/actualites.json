@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-10T08:08:47+01:00",
+ "genere_le": "2026-12-11T09:41:39+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -12,8 +12,8 @@
   "autres": "Autres"
  },
  "synthese": {
-  "debut": "2026-06-10",
-  "fin": "2026-12-10",
+  "debut": "2026-06-11",
+  "fin": "2026-12-11",
   "total": 153,
   "officiels": 17,
   "compteurs": {
@@ -162,8 +162,8 @@
    "id": "c0f8946ba851",
    "date": "2026-12-08",
    "titre": "Aedifica completes Cancer Centre in Limerick and progresses on two other development projects",
-   "source": "GlobeNewswire",
-   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZVpDWkx1SUk3dVBOS09iQS15SjFGWkNNZ0Z5Q0VsVGpOcVU5ZXIzS2JaS0VvQUhLSjVJdkNWa0xyems3dzJBVVNRRUdFT1lRSkFsOTJHaUQ2OVBuTmNod1hEV2pFcGhoWmtLeTZ6cjlscFBrZktFbnp1ZGd2NHJrV2hVTW9wV0NZbm5kU0ZZUGJzdmJRcjNiRUtmYnRTSEw5ZGw2UEpfOHpXcHZJOEVXV0p2bXlIWWVvNzRZZG90OGl0X0ZQRWh0Z0lEbnBBZ0QwbHk4MjZwd1ZvRWlDSzRvR1d6NnlxUk96dm9xVGdXRVpUR1RiaWs1Uw?oc=5",
+   "source": "Business Insider",
+   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdmxybXFzdHlFcmZwbTJuSENWcDYtcEFsNXUtRGM5YTBMb3BSU2JVaFNMT1c1X2tkakZ5YkNsMHdfOGlMS3ZQRXFsanJKM21UMFc4QXdZXzdWT1c3VHVCX1BEcWlQb2dJNE0waDFuSFNtZmxtVUd1M2c2S01NTFJhaHRtTnJwMzNpOGJRRDZnV2MzNnd1QzUtTzE0RU9jaTlwQVUzVGVCcEk1UWRTUEg5VzR1cjd5dzVBNXJxN0d5aWFMQzhybEFsRms3ZHlMZnM1NEVfWlhJUElzaDA3MXhPazNWdEFYT0UxVGtibzdJWGxxamNKaFczeE1RQzNQNUlGUUZZ?oc=5",
    "langue": "en",
    "extrait": "",
    "officiel": false,
@@ -294,8 +294,8 @@
    "id": "ec8dc3e9b487",
    "date": "2026-12-04",
    "titre": "Aedifica schrapt notering in Amsterdam",
-   "source": "CashCow.nl",
-   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5veG1jbkZOU0EtUTJWSXo2eUFkVUg3cE5NdHFNM3AxdFFOOURESFp0eUZPV3ota2JqTWRuNlNOMGpUdm1GSG1RZFE0WGsyREstQ0JCeVhjQ3kwOWQ1VjZUSWViTTZrMGpSd1E?oc=5",
+   "source": "De AandeelHouder",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3g1RUxUWkcyWTVSSHBHNzl1Qzh0Zk9FRk9ETkNfblJYcEZHdF9KRjNBWnkwaU1hRlNMX2tNZlVRa0dxMmVNT1VGNUZYWUdwMmhxWG9MOGlpMGNmUWIyMnhNLVpqdnozN1laZGEyZDQ0V0g5LWM0SjNQOVpGcldTT3VNWjVDNE00UVVyel9hdFBzQQ?oc=5",
    "langue": "nl",
    "extrait": "",
    "officiel": false,
@@ -424,10 +424,10 @@
   },
   {
    "id": "cf5535bf3306",
-   "date": "2026-11-26",
+   "date": "2026-11-25",
    "titre": "Clifford Chance advises global coordinators and bookrunners on Aedifica's €500 million sustainability bond issuance",
-   "source": "Legal Desire",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZzhiVUNVRE9ESU1hTXNZWkJMWmdxdzZZcHh5RGw0OXhuSFc5T3hPRXlod0UzTVYtUms2dkxYUmJUQ05GTTd3T282Y1V5cjBqYTdhWmIwRFhoVUVsbTIybFlzNEV1VGxfRHB5S0ptcUZRajFZM1FzNkdZeHdPUFd0R20wX3F6NktETlQtYjEybGxpUERSanN0OV9jTWhMT2FEQktVc08wT3JRWVkyYS1tRkNpY0hqcDlUVEVVbTBHbVNKMklyai1xeDdEa3p0U195Q3U1UW9R?oc=5",
+   "source": "Clifford Chance",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZHd6N201ZDdaVENvbWc0ZWtEM1pPOTUtenl4c2ZzNmMxSVh4dktzV0FZTWRJcnhLNmlhaDZhZzRsQ2JqeWFmT1NFQndQemd2b09CWkFSSTlUZDBCenQtWTF6OE9wU2J2NHVqWWRkZVNiT1dYYjdaNlVSWmdaZFdmVV8yb2dfRW9LYXdaYWNFNkYzN2ZtcXYycUZjWmI4XzdfVW8yaklPTUczWW9HUHFzdnVBd2NrYVkzWVczYjU5bHp6LUFmNmttVjJ2dE1aeVlhOWVsNjZINmszVmlUU2RhZ09FTXFWemZJbDliS2ZNaFVPelRhdGpnd2ZIbw?oc=5",
    "langue": "en",
    "extrait": "",
    "officiel": false,
@@ -2490,7 +2490,7 @@
    "id": "511b05fb277d",
    "date": "2026-02-20",
    "titre": "Cofinimmo klopt eigen prognoses in aanloop naar overname door Aedifica",
-   "source": "made-in.be",
+   "source": "Made in",
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRGNoNkozUExOc3ZTT3gyci0wTVVXdEJJdE9melo2RmFPbk93VXV5eUFTYW9zaW1MNm51WWU4TFlxeWI3S0JwYzU3MG1TeGp5eUVfZ3lBNTRUUkZ6OW5lZmxxSWpoVGY1emN0c09rZTZtWlFkN2t0aWp2b2Nudzljb0l0ZUhmZkNibW1qOG1QRkpRbVBwRUZESG9OdkNSZjluSmlJQ0VQQXdtNkQ5U2c?oc=5",
    "langue": "nl",
    "extrait": "",
