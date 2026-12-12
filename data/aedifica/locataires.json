@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-11T09:41:52+01:00",
+ "genere_le": "2026-12-12T09:58:30+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -22,28 +22,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 4.62,
+     "valeur": 4.65,
      "date_valeur": "2026-12-11"
     },
     "periodes": {
      "1m": {
       "valeur": 3.438,
       "date_valeur": "2026-11-11",
-      "variation": 34.38,
+      "variation": 35.25,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
       "valeur": 3.684,
       "date_valeur": "2025-12-11",
-      "variation": 25.41,
+      "variation": 26.22,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
       "valeur": 26.6,
       "date_valeur": "2021-12-10",
-      "variation": -82.63,
+      "variation": -82.52,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -55,6 +55,16 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "14bd75cd56e3",
+     "date": "2026-12-11",
+     "titre": "Clariane SE PUT 4.2 02/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR1VndmhmbnplNlZDa3p0SHN5TGl2OVAxMW4zTjFCemVoUmU3Wnc1UG5BTTZNcGJabzd2bUQ4UHRlTWNiNHdyRkJZTnlUU0VRMTU1Tm0yV3BkVXd3NDZpWFl1SjhxOEZQMUdWREQ5WWI5ZThpbVlSRDN5WW1kVTEwVHBFcmVDLU5hQldXb1JmOW9SMXVtLVZobkZPVTZEUnRHWkVwXzNnVkhnWlhLc1B6cV82OU1ZNHRzT2dKU0czeGxUV0p5R29HM2dR?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "9359422608c7",
      "date": "2026-12-10",
@@ -124,16 +134,6 @@
      "langue": "fr",
      "risque": false,
      "mots_risque": []
-    },
-    {
-     "id": "a26fda187529",
-     "date": "2026-12-09",
-     "titre": "Clariane SE PUT 0.8 01/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRWFZNHhJWFAtRXJnRDM3cGR0UDdVUXZZdWFPb1ZycG13X0JwTkpQbzFpaWVIOEY4VTBZd2l1YlVscHQ2bDBqT0tCS0JJV0VJQWlOQXdjZk5ENGM2Q1lxWGVUUVhRZ1VNdXZlaXM2Q3JuczM4LUppVEFpcEZBUGhaaWI3alIxNXlFMDdvblBoSm10UjNjNm5HRnBWZ2dIR3RMNVgtSnRhem9peFAzM2FMQzRVVDRTZ01pNklxUFp2bE5FcVNYX2daUUVR?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
     }
    ],
    "alerte": null
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 71.32,
+     "valeur": 71.8,
      "date_valeur": "2026-12-11"
     },
     "periodes": {
      "1m": {
       "valeur": 75.6,
       "date_valeur": "2026-11-11",
-      "variation": -5.66,
+      "variation": -5.03,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
       "valeur": 54.12,
       "date_valeur": "2025-12-11",
-      "variation": 31.78,
+      "variation": 32.67,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
       "valeur": 51.04,
       "date_valeur": "2021-12-10",
-      "variation": 39.73,
+      "variation": 40.67,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -236,28 +236,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 10.8,
+     "valeur": 11.15,
      "date_valeur": "2026-12-11"
     },
     "periodes": {
      "1m": {
       "valeur": 10.7,
       "date_valeur": "2026-11-11",
-      "variation": 0.93,
+      "variation": 4.21,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
       "valeur": 13.3,
       "date_valeur": "2025-12-11",
-      "variation": -18.8,
+      "variation": -16.17,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "5a": {
       "valeur": 5363.3037,
       "date_valeur": "2021-12-10",
-      "variation": -99.8,
+      "variation": -99.79,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -585,28 +585,28 @@
     "devise": "SEK",
     "bourse": "Nasdaq Stockholm",
     "actuel": {
-     "valeur": 145.6,
+     "valeur": 146.1,
      "date_valeur": "2026-12-11"
     },
     "periodes": {
      "1m": {
       "valeur": 133.2,
       "date_valeur": "2026-11-11",
-      "variation": 9.31,
+      "variation": 9.68,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
       "valeur": 80.7,
       "date_valeur": "2025-12-11",
-      "variation": 80.42,
+      "variation": 81.04,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
       "valeur": 33.56,
       "date_valeur": "2021-12-10",
-      "variation": 333.85,
+      "variation": 335.34,
       "unite_variation": "%",
       "impact": "favorable"
      }

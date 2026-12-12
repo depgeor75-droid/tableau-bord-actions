@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-11T09:41:39+01:00",
+ "genere_le": "2026-12-12T09:58:17+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -12,9 +12,9 @@
   "autres": "Autres"
  },
  "synthese": {
-  "debut": "2026-06-11",
-  "fin": "2026-12-11",
-  "total": 153,
+  "debut": "2026-06-12",
+  "fin": "2026-12-12",
+  "total": 154,
   "officiels": 17,
   "compteurs": {
    "resultats": 17,
@@ -24,7 +24,7 @@
    "financement": 14,
    "locataires": 0,
    "cofinimmo": 18,
-   "autres": 61
+   "autres": 62
   },
   "par_mois": [
    {
@@ -103,12 +103,12 @@
    {
     "mois": "2026-12",
     "libelle": "déc. 26",
-    "total": 20,
+    "total": 21,
     "officiels": 2,
     "par_categorie": {
      "acquisitions": 4,
      "financement": 1,
-     "autres": 15
+     "autres": 16
     }
    }
   ],
@@ -122,6 +122,18 @@
  },
  "synthese_ia": null,
  "articles": [
+  {
+   "id": "a5f24b66216c",
+   "date": "2026-12-11",
+   "titre": "Graphique des rendements saisonniers Aedifica SA (AOO.DU)",
+   "source": "Yahoo Finance France",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEQ1hWRzRTSG9PeEhmdkRnSUJudk9lWDk4cXpfbVY2RGp5NV9XS3pSQUVsYkRxeWRqemhScXhQTGJiQ3BaczlSTFhYWnRFUk9TdnVQWW5MS0RYcUJjZC11SHNPZHk?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-12"
+  },
   {
    "id": "ea0670f0b012",
    "date": "2026-12-08",
@@ -294,8 +306,8 @@
    "id": "ec8dc3e9b487",
    "date": "2026-12-04",
    "titre": "Aedifica schrapt notering in Amsterdam",
-   "source": "De AandeelHouder",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3g1RUxUWkcyWTVSSHBHNzl1Qzh0Zk9FRk9ETkNfblJYcEZHdF9KRjNBWnkwaU1hRlNMX2tNZlVRa0dxMmVNT1VGNUZYWUdwMmhxWG9MOGlpMGNmUWIyMnhNLVpqdnozN1laZGEyZDQ0V0g5LWM0SjNQOVpGcldTT3VNWjVDNE00UVVyel9hdFBzQQ?oc=5",
+   "source": "CashCow.nl",
+   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5veG1jbkZOU0EtUTJWSXo2eUFkVUg3cE5NdHFNM3AxdFFOOURESFp0eUZPV3ota2JqTWRuNlNOMGpUdm1GSG1RZFE0WGsyREstQ0JCeVhjQ3kwOWQ1VjZUSWViTTZrMGpSd1E?oc=5",
    "langue": "nl",
    "extrait": "",
    "officiel": false,
@@ -1290,7 +1302,7 @@
    "id": "ef80f4fabbbd",
    "date": "2026-09-02",
    "titre": "Aedifica ziet huurinkomsten forser stijgen dan analisten verwacht hadden",
-   "source": "Made in",
+   "source": "made-in.be",
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlFpakEya2dTci10OFVxZEdDTk5NQi0zOE5WSEVjZ1J0ZW9ZSW9ycFJCQXF0QzBtQ1pOSkQzS2pQYzZmNUlZZHhSN01SMzRNUDE1ZjhGeGZLanJEVmxqcFhzazhSem5GZTAzN183RDYwbXlVYnJWM2dQamQ2eW1DcUVVSTBFRlNBa21zTzc2SVdJaDNTa2sxWnNqNjgxZml1dkJnT1l2VGRaVU5vTVpYTA?oc=5",
    "langue": "nl",
    "extrait": "",
@@ -2017,6 +2029,18 @@
    "officiel": false,
    "categorie": "autres",
    "vu_le": "2026-11-21"
+  },
+  {
+   "id": "56ecd3cf1c98",
+   "date": "2026-05-21",
+   "titre": "Deals of the Year: Aedifica, Aikido et Sonaca distingués",
+   "source": "Trends-Tendances",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY2l3M1FxN3BiRXZJdjRfSjd1QXF3Z0I3YkUzYktNVU03UkFQNUpzN0luVkV5ZXJ2VUtKYWRFZ25mRWdBNEZhMVI0LXRycnQyRmIySGhrQkV4Rnh6SV9ET2NPdEtCUEJTNkdUeHVFMkZ6RHpqTHp3bE5fYWpNcTdGenFkcVQ0dGprTTliQkNveFdmRFRaM3c?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "acquisitions",
+   "vu_le": "2026-12-12"
   },
   {
    "id": "f4707c9e2d23",
