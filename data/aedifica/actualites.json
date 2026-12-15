@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-12T09:58:17+01:00",
+ "genere_le": "2026-12-15T14:30:08+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -12,9 +12,9 @@
   "autres": "Autres"
  },
  "synthese": {
-  "debut": "2026-06-12",
-  "fin": "2026-12-12",
-  "total": 154,
+  "debut": "2026-06-15",
+  "fin": "2026-12-15",
+  "total": 155,
   "officiels": 17,
   "compteurs": {
    "resultats": 17,
@@ -23,19 +23,19 @@
    "acquisitions": 37,
    "financement": 14,
    "locataires": 0,
-   "cofinimmo": 18,
-   "autres": 62
+   "cofinimmo": 16,
+   "autres": 65
   },
   "par_mois": [
    {
     "mois": "2026-06",
     "libelle": "juin 26",
-    "total": 17,
+    "total": 15,
     "officiels": 4,
     "par_categorie": {
      "acquisitions": 2,
      "financement": 2,
-     "cofinimmo": 8,
+     "cofinimmo": 6,
      "autres": 5
     }
    },
@@ -103,12 +103,12 @@
    {
     "mois": "2026-12",
     "libelle": "déc. 26",
-    "total": 21,
+    "total": 24,
     "officiels": 2,
     "par_categorie": {
      "acquisitions": 4,
      "financement": 1,
-     "autres": 16
+     "autres": 19
     }
    }
   ],
@@ -123,6 +123,30 @@
  "synthese_ia": null,
  "articles": [
   {
+   "id": "063110c1f765",
+   "date": "2026-12-14",
+   "titre": "Aedifica: investeerdersdag in en rond Londen",
+   "source": "Vlaamse Federatie van Beleggers",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pd21JYUNaMlVBQ01MYUxZOUlyT3gwcVBDZFh3ZDNZSEN4aGZXd2J3OXkyQWtyQ054QzM1STJaTy14MzExYnRPY1AyUWxsNWFPZnY4dXlHemgxWUJUcklCZ3d6dHFvQlpuX0d4MVJWTTZTUDlQajFSV3dR?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-15"
+  },
+  {
+   "id": "bd94ead77c01",
+   "date": "2026-12-14",
+   "titre": "Blijft het aandeel Aedifica aantrekkelijk nu de rentelasten oplopen?",
+   "source": "Beleggers Belangen",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE9sMklIMWVHY0RuLTVpM18yaGx3ZFdSNTNOcjZXM0lZWnRTTXR4U3B1azdiejBFY1dOcjlwS29CSThJeXR4UllLT2dZVEpVa29ZdmdBMkY3REZLQ2tMWV9xZnZqVjB4RFlZNS11SGJDWk1qR3drZm1vQUlRZkRORFFvMEp5T2ZXbmZGdnoteDFZd2dUSlQ2N0FPZGRMc0ZCWkxtREhNMXo2Rm9H?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-15"
+  },
+  {
    "id": "a5f24b66216c",
    "date": "2026-12-11",
    "titre": "Graphique des rendements saisonniers Aedifica SA (AOO.DU)",
@@ -133,6 +157,18 @@
    "officiel": false,
    "categorie": "autres",
    "vu_le": "2026-12-12"
+  },
+  {
+   "id": "e53c11e6a46a",
+   "date": "2026-12-11",
+   "titre": "Aedifica: Graphique de cours statique | AED | BE0003851681",
+   "source": "Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLTjU3NnR2Z3VWOGloaGpxTjNGX0xiTFJ0b1E4eVJwS1kyakVDRDh0Rm84LU5JeXJfNjFmaEZRSkZ4bmRCRWlZekR5dlk4STNnVkVCV2V2OXlpUDNwSF96MHdEMno0aWYwa2h4eURPbGRzNzJ1RVdtLXo4V3I?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-15"
   },
   {
    "id": "ea0670f0b012",
@@ -174,8 +210,8 @@
    "id": "c0f8946ba851",
    "date": "2026-12-08",
    "titre": "Aedifica completes Cancer Centre in Limerick and progresses on two other development projects",
-   "source": "Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdmxybXFzdHlFcmZwbTJuSENWcDYtcEFsNXUtRGM5YTBMb3BSU2JVaFNMT1c1X2tkakZ5YkNsMHdfOGlMS3ZQRXFsanJKM21UMFc4QXdZXzdWT1c3VHVCX1BEcWlQb2dJNE0waDFuSFNtZmxtVUd1M2c2S01NTFJhaHRtTnJwMzNpOGJRRDZnV2MzNnd1QzUtTzE0RU9jaTlwQVUzVGVCcEk1UWRTUEg5VzR1cjd5dzVBNXJxN0d5aWFMQzhybEFsRms3ZHlMZnM1NEVfWlhJUElzaDA3MXhPazNWdEFYT0UxVGtibzdJWGxxamNKaFczeE1RQzNQNUlGUUZZ?oc=5",
+   "source": "The Manila Times",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPem03aExORHZxOVZGYk13UGVnSEp3S1JyblRBWHNsNlJZUWpSWGpLaDBCU2VUU3g0bUZpQ3hleG1EYmU0anZUNmcxZ252dmlGOElqREhJS0JsM0hzZnVwcjF4TmdqSzhuWFkxTEdNM0JVTmRGRTdyX0l0S1paWHFWN0hSNmhwdVRCbFl2Wm1HRnlPcGNpR2pqUWVZaFdreXdEX1BFYmVIY2N6VU9IOGk5N3pFRi1KbDhYdW5kWW9fX0cxcXlTd2J2d2pWeHVvcTlBUGY0SUt0dDRuTmZ5d1dDd1UwNHhtNWhWZl83MXJnY1BKMVNxM2R1VUZ6d9IBgAJBVV95cUxOdjEyMEdKSzUzX2J2VUdua0QwOGlBVkZHdUhLZ2tQN2U2Y0RvaVBSS3laNGdlX2lRdC1TclhWY1VRU2doQk5QVTF1RkF1RnoxTnVJLUxqeEZRY2MxQjVrRVlINXFkNUNzNmZxd0dyUldTOGttWGxLZXJJR0t4Vm5TS0xmM0R2ZUVsVElkV2ZaM1dmWFlUM3ZVOEY3ZGJ0WU5mOU5tRDYyNkNTbUxxN2ZEam5CUnlRdF8xd2RrQTBNMkYwMlQwa1V3NXpxM05GS1NZM1h6WHYxdmg4UlVzUlNqZG9RRGs0VkZOcDRRSm1iQkl6cjVYR0ZUOHZySjBxMnJW?oc=5",
    "langue": "en",
    "extrait": "",
    "officiel": false,
@@ -810,8 +846,8 @@
    "id": "73983aa1907b",
    "date": "2026-11-11",
    "titre": "Aedifica haalt 500 miljoen euro op met duurzame obligatie",
-   "source": "De AandeelHouder",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX1BlNTdkdEZFcFVQUzVvVnM0NGpqRTIta1hKMDNZSTk2c0IybFFOTE50UUUtOTVhRFUtMThYaksybmJ4bnJTTHZwVjJ1VDVoTl9ITFdxV0NCaDBaaklnN0pmNmR2MTVFV1BueDEyVWdFMnFhQnBFQW05Skl4VFJjYXBJXzdGMjFhSk9NdUptamIyMXZFLWs3TjhrbXczdTFVbXRfb2dEY3NRVU0?oc=5",
+   "source": "Beursduivel.be",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0F2ZzNzOGQ2anZBa0x5NWQwNUFDVUlVUVhvQTVYa1hMbmZBX3oyd2ZpSFFWbGJJbXVMRXgtMER0MERhM0pfTUp6dnFnQXA4X09jTUVNeXpVWnhtVXNjZEpvSDhSeEVYVEFnVmlHQkh1RDM5OTEtckxQcy1KalNjSzZuZmt5QzUtUkJaNVU5U0RYRGdhMUNCX2ItSjU2bzRMVUZueFJB?oc=5",
    "langue": "nl",
    "extrait": "",
    "officiel": false,
@@ -1050,8 +1086,8 @@
    "id": "8977681f590e",
    "date": "2026-10-05",
    "titre": "Citi Research verlaagt koersdoel Aedifica",
-   "source": "Beursduivel.be",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZXVOcUdJOUdVMS1UaHBUYVZtaTRHZFRzZkpNT0swMVVpdkxQaWIyOXM0UFlJczF3XzhDMm5ETkplNHVTSE1uWXZJUm9oem1EN2VFaU81T2p3SUV4MkxXRG1DSjNCY1JTSE1BTjU1NDVCSjk3b1hVbmF4TGF6MlpjMkY3Q202bFNzd2gxZlBXOWg?oc=5",
+   "source": "MarketScreener Nederland",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU3JUSEp2TWRYTXFIOENOSjVDM1oybzE3Q0ZLZ21BeXRqbmZldXR1dzIxMUNSTksySnhjT3NSZGJzZXdoaThpZXRzd3Z6VXZqclVidWhpVDQ4cWxMcHV5X1I4ZFZiSGxDRThjNEVUazhnUmxET2pZenJ3bUVtaGNxVE1PblA3cWlGeU5xaGc2cU1ITHY0ODhQVTVVdW0xcWdXVmc?oc=5",
    "langue": "nl",
    "extrait": "",
    "officiel": false,
@@ -1302,7 +1338,7 @@
    "id": "ef80f4fabbbd",
    "date": "2026-09-02",
    "titre": "Aedifica ziet huurinkomsten forser stijgen dan analisten verwacht hadden",
-   "source": "made-in.be",
+   "source": "Made in",
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlFpakEya2dTci10OFVxZEdDTk5NQi0zOE5WSEVjZ1J0ZW9ZSW9ycFJCQXF0QzBtQ1pOSkQzS2pQYzZmNUlZZHhSN01SMzRNUDE1ZjhGeGZLanJEVmxqcFhzazhSem5GZTAzN183RDYwbXlVYnJWM2dQamQ2eW1DcUVVSTBFRlNBa21zTzc2SVdJaDNTa2sxWnNqNjgxZml1dkJnT1l2VGRaVU5vTVpYTA?oc=5",
    "langue": "nl",
    "extrait": "",
@@ -1710,8 +1746,8 @@
    "id": "da5352c340ec",
    "date": "2026-07-01",
    "titre": "Aedifica a finalisé la fusion par absorption de Cofinimmo",
-   "source": "Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ1dYeU9iZ1Z0bVQ1Z0g3SU8zRDBreE9qN2Z4M1gyUnhZWUwtRUpxbG5ydERjeHNSTmhuZDVMb1NxUmNObUpBVk9mSG5DQTkxR0RCRnZYdFR1YkNGT2w5M3N3Yy14U3VjZXBITW5vWkNuaW0yLWhmSXI1MnJVNUtZa09RTFFNYkQwWjFrUElFYklXTXBDQUZCdzZCblF5VG1ENzExeG9IenE2RTJUR1RGck02R000aF8xLUE?oc=5",
+   "source": "Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUzlFdllTSUZDYVVVelQtTXBhakRRZmNWZm9JVHNydnlqdUQzYVVIOGhWc3UxSDNEUFpSSnhzSEFZb1ltSzV6aDY0NThSZE9LUmh4TG40Z3U1T2VUQnJTTFIzSmFfenlsYVhsOWI4ZlVON0ZZNTFveEkzZTFnZlpCaFpUNmRMeHZuZjhvQWdIZ1c0bml4Yk5TMzlORDhoSGZxUVlGMHF4NlhTRkI5Ujd1WDZLczhvanZQc2JPU1NYYll1OXlCNzRJZmdWeHhYdlFJ0gHWAUFVX3lxTE11OVBvalZZdEVqdUlVbHFET2tMa0dfUHZzR19ZRk8zU3pTYlQ0d0FJUlVIdUJEc3pfQ01mbzI5UHIyU1JHejY3WkJRWnJtYjFCbm9icVRrZHhaNE5lZzdNSnNITDVYM1RVT2paVmp0NFFENm1LZVJCLXBhU0JHT0xKS2FwRlVncGp4YTVIMkdNb1k1TzFEb0g3T25TM2N2emZyM3ZKRGlTSmxpQk9FeVhMX1BQelRQMmxITDlkbnRYNDYtUUhrdzZodG8wb0JVY05DZWZvcEE?oc=5",
    "langue": "fr",
    "extrait": "",
    "officiel": false,
@@ -2161,6 +2197,18 @@
    "officiel": false,
    "categorie": "autres",
    "vu_le": "2026-12-02"
+  },
+  {
+   "id": "888561da134f",
+   "date": "2026-04-22",
+   "titre": "Cofinimmo entame sa dernière année en solo avec de beaux résultats",
+   "source": "L'Echo",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOXhpU3AzMURDalIzZFltUHBtMFdvSGFGT042eFE2b3pqWnNIYnpHVWM5c2o2SS0wYkRMMGN4RkdacmRCNXo1LUFkaWpwWHo1OENyN1hmdzFyNExTeEhYZ0hZOXA0bVV3YUNkVmpyNUhrQW9vN20tTFIyQ0p6NTNNaUpmZ3JXdzNFUEg2c1QyUzJoQ3NBQzRxQm5yRmJWNm5sbUs3Zm95LWpORG9BazlsdUFsV2M1WTBNdkhwS2d5Q1dfQQ?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "resultats",
+   "vu_le": "2026-12-15"
   },
   {
    "id": "e6157a09064c",
@@ -3111,6 +3159,18 @@
    "vu_le": "2026-11-21"
   },
   {
+   "id": "8c129e081488",
+   "date": "2025-10-29",
+   "titre": "L’offre d’échange d’Aedifica sur Cofinimmo creuse son retard",
+   "source": "Testachats",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTXVrWE14STRuSzlwUWdBQVhJb0t5SUd1SkVUSkJwQW5uZnExVnNadjlaTmVVVTdtTzdmaTFPMnprcnk2SXluTzFQQTFBS3lkN3U4WEpTOTMzM2lqNV9qai1uMkdfbUxCa3plcWJrYmhHWWJobnh4T1c3ejl6T2x1bjVfMXpyTkNOUHgxa29wSWU5azdqYnhEWUNvZ3hpdFNuWjNTdE0tVTVFYzg3bEpXem1wSEE1VVQ0bDBjSUNqTVNzakNLUl9ZS1VOakpTU0tUYXdSZVVueklWQzBoTlE?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "cofinimmo",
+   "vu_le": "2026-12-15"
+  },
+  {
    "id": "dc6149df9f75",
    "date": "2025-10-28",
    "titre": "Rapport financier intermédiaire Q3 2025",
@@ -3255,6 +3315,18 @@
    "vu_le": "2026-11-21"
   },
   {
+   "id": "b59fdc0b974e",
+   "date": "2025-09-30",
+   "titre": "Aedifica pourrait devoir vendre quelques maisons de repos pour fusionner avec Cofinimmo",
+   "source": "L'Echo",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdGE5Zy1XbWFKbEpfa25FNDVJNTljcU95SmRrUWw2RGJwNHRRUVRiSTJwa0xVVVcyOEtnMzdJNXZGcllvMkNDaEdmM2Q5Y1hWb1A4Qkk3RGNvbXBIZGJpeHIxd3hjWW5neUR3SklTUEh6cGx4Z3gwQmdERGEtcFhCT2tvSU9oLTVBVU8tTGs5ekZBOEViMy1zb0sybV9xY21nYmRqbmZ1OERib0Jzd20waHpWMkVzZWc5ZUkyb1JBZTdkb0NRN2tKNmxTMzVHZTIzRTJDUjA4Vmt6a1pZd2c?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "cofinimmo",
+   "vu_le": "2026-12-15"
+  },
+  {
    "id": "9d8b7954503b",
    "date": "2025-09-25",
    "titre": "Aedifica investit 21 millions € dans le développement de 3 maisons de repos en Finlande",
@@ -3277,6 +3349,18 @@
    "officiel": true,
    "categorie": "acquisitions",
    "vu_le": "2026-11-21"
+  },
+  {
+   "id": "b38a41508b28",
+   "date": "2025-09-01",
+   "titre": "Avis de brokers sur Ageas, Aedifica, Cofinimmo, WDP et Shurgard | Ekopak prend l'eau (+Briefing)",
+   "source": "L'Echo",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN3ZILXN0OXlqUDl1SE9CVi1jZ1ZQQ296dWxuUll1U0RZNmFVS0ZZNFh5ZGh0TVRzRHZpYlZEU1dESlMwaHVZMlMtQ2o5a2ZKckYxUHlubXhrRjV1LUhlOEVvbG5TZTNIMkpkMEJCc0lDZG5ISGY3cE9rRXlyclgxRy1JNjdkbzRJOU5qamZWS2E0cTYyT0x2a2F1cEZfeno4RC1zd0dDamtXX290M2FIbGxORWRRMGpleXBQZF9XZHQtZVVIc1lVT3BhTmxhRWNkUm90bDVYNmo4b0Z4TThmdjRVWjdLNGZtTzQ1bmFlaw?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "cofinimmo",
+   "vu_le": "2026-12-15"
   },
   {
    "id": "c89b1a0f9e64",
@@ -3337,6 +3421,18 @@
    "officiel": false,
    "categorie": "cofinimmo",
    "vu_le": "2026-11-21"
+  },
+  {
+   "id": "ccf15637ab00",
+   "date": "2025-07-12",
+   "titre": "Stefaan Gielens, l'énigmatique CEO derrière l'ascension d'Aedifica",
+   "source": "L'Echo",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbGcxMzBuTjI4N0xCQlBGMWp3VlNzbUZuZk1FYWIySllJclM2RXhZejFVUHNBcHdhaGt1MTRlWk8wLUw2MGhJNWhaY3ZxOE5Wd2JQOUJmTGx1dHdLRy03bHh5SThNQUtKZ0NDaTVCY2JISGdta094WTNBQ2FrdkJWT0dISldXSEJEMmRQY2hwUjlvbjRlSVAwVkNpT3lPV3I3V3lKZnZuNWxVcG5HM0dnaUp1UkxGRklNaURqb0dUN2E?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-15"
   },
   {
    "id": "e84570181ee0",
@@ -3795,6 +3891,18 @@
    "vu_le": "2026-11-21"
   },
   {
+   "id": "f1ae75473b0c",
+   "date": "2025-05-28",
+   "titre": "Kepler zet Aedifica en Montea op de kooplijst",
+   "source": "Beursduivel.be",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV1B1YVIwUnNpczFvUjRlZEY2R0lyZkVTS3ZBT1NOU2FvamxhT2N1Z1ZnZXJhTW9hblR2czdFQ0NOdDl0c1RudU8wUzNEc2dXVGo2Rl9GWDl1anZmeVRWNHZhN05lRXk5Y01ObHhnVnM2ajJuNDRFTlFIR1lmdW1jb2d2XzBBa2Y2VUxSek0wYjRqTzYwLUE?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-15"
+  },
+  {
    "id": "e87b5705970f",
    "date": "2025-05-21",
    "titre": "Jean-Pierre Hanin (CEO de Cofinimmo) : \"Évitons une discussion de marchand de tapis\"",
@@ -4215,6 +4323,18 @@
    "vu_le": "2026-11-21"
   },
   {
+   "id": "369a6e09867d",
+   "date": "2025-03-03",
+   "titre": "Aedifica vend ses derniers biens en Suède",
+   "source": "La Libre.be",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNME1BbnY2LU45OWxfdnpBTGdlTHJ6eG1uc0VOT3NFbkY1N3dKU1VfYjB5TXZmdy1GLVRmTDNzRGJGUVJfSUs4N20wZEpvcnB4eGJ0bDgwaGxFRVFSUE9LcU5HOUVFU2ZnWU1qRmJ6QnpmSFFuOHA5bzdtajBLOE5sQTFDVDFiYlN0NkJfUGRzamlpOS1ocVFBNlJZTTl2R1l4VC1lSzVPOXJwdGVJcFhla0NhVEluVUxYdG9VUl9pcw?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "cessions",
+   "vu_le": "2026-12-15"
+  },
+  {
    "id": "7ab8f1e53639",
    "date": "2025-02-20",
    "titre": "Waarom nemen we Aedifica op in de voorbeeldportefeuille?",
@@ -4345,6 +4465,18 @@
    "officiel": false,
    "categorie": "autres",
    "vu_le": "2026-11-21"
+  },
+  {
+   "id": "5f4ea652909c",
+   "date": "2024-12-06",
+   "titre": "Belgian firm Aedifica invests £14m for redevelopment of care home",
+   "source": "UKREiiF",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZDVuWEl3T2JVZE13TWd5TXR2SXZlZUNHWlN5blRRR0x5MmdZQkswYndoZlpsWjA5QnhoUC1XOUFQLWp3enJmTGxscjNkcjVwejdFS3UzZTJHQW1vT0Z6dklyUlNOUTNHWXpSX2dRZDVta0JhNUYyblVxeG9BUnhtNEozLXNyc20tU0VmaFNtdkV2V2FJX05jc0RKamVfcGZKUjF3YVJZMmw?oc=5",
+   "langue": "en",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "acquisitions",
+   "vu_le": "2026-12-15"
   }
  ]
 }

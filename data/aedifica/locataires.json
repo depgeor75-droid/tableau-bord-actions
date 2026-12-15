@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-12T09:58:30+01:00",
+ "genere_le": "2026-12-15T14:30:21+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -22,28 +22,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 4.65,
-     "date_valeur": "2026-12-11"
+     "valeur": 4.62,
+     "date_valeur": "2026-12-15"
     },
     "periodes": {
      "1m": {
-      "valeur": 3.438,
-      "date_valeur": "2026-11-11",
-      "variation": 35.25,
+      "valeur": 3.4,
+      "date_valeur": "2026-11-13",
+      "variation": 35.88,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 3.684,
-      "date_valeur": "2025-12-11",
-      "variation": 26.22,
+      "valeur": 3.586,
+      "date_valeur": "2025-12-15",
+      "variation": 28.83,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 26.6,
-      "date_valeur": "2021-12-10",
-      "variation": -82.52,
+      "valeur": 26.68,
+      "date_valeur": "2021-12-15",
+      "variation": -82.68,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -55,6 +55,46 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "610980026844",
+     "date": "2026-12-14",
+     "titre": "La magie de Noël s'invite à la résidence Korian Bel'Saône",
+     "source": "Info-Chalon.com",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzdLZUtKUHFSd0pNYUhXZ2IzVUtrWm9oTHVsakdzc3NHNU5GNmFLMWk3SVd1QlppQlNySkdsTG90TzVHOFpIa1JfNTYzTXBWVEo0WkI5bDVvb29ncElLdFBaMUQtTVYtSzlfRE9HRGt5OGRXSTJ2MWJfcHppUW9hVkp4dlFfVjYzeXlHa3NqMDExTlpfYWtqQjhrenBKZW1HTC13elA3dGdJMDJ4S0xlc1FPYw?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "f0a0d1869478",
+     "date": "2026-12-14",
+     "titre": "11 Korian silta 3 7 2024 Itarata Oy",
+     "source": "Cision News",
+     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV19Hdy1Mak5EcmRlQVZSNzgzcXRHdWR3aFg0cERvN3RGa3Y4RGJTdHhrSXA4V2lCNVRtQ0RDSDRBcjBjblFaN0Zyc1k0VHYzNTRqLVVSZ2F2bEpQLUZWMF9Rb3NMTVFVSlhKMmh5ZWdsaS1CekJqM25DSUQwUmdxTEhteV9KMFBfZHc?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "ac7fcbdb8153",
+     "date": "2026-12-13",
+     "titre": "Clariane SE CALL 3.3 01/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeHdKYVF4aGpZOVhsSTVqRjlVREJlNmZya0ZGaDh0ai1iclVnMHZYYVMteEhwTU03QjBRREV5M2xjSmVXdGpZSDA2ZTZmSUczaWJIMm9JdGFqd05qSmk5dnAzTWVsWVVDQnpuRTZ0NWtDSUVQN0dTUHkwaVV1RzNTaFloOUdjZVBvMkJteURtZE5VV3dDdE1YWTFISTRMLXR6bERtOVR4NlhiN2xXS0ZIZmwtanpDdWxSYUJCQnVEZUprTTFuOEluWXJn?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "fcdd761dd530",
+     "date": "2026-12-12",
+     "titre": "Clariane SE CALL 3.6 02/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUW9jekR1VER6R3JQVnFiYXc3MF9UNU1la3ZvVzc5dzJXb2FYaHpZOWpsdkF0VGlfOVZTREpmcUxDamhibl9WdmE3OWNnQ2F1ZmFwNkpZWDFoNTZGaFI1MGlTNjZGYlVJWVFkeDVjMVJmQUNVNlBiWGNHVE96Wk1QSy1CdkJnSV9qcHJGRjZCM0xNcVp0NUZOUGtlaW9lRTBtZXlfTmpRYnhQTUhmdFVBZmpWLWxwUlFETG1NdjFVdXRmVnc0UVhocWN3?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "14bd75cd56e3",
      "date": "2026-12-11",
@@ -91,46 +131,6 @@
      "titre": "Clariane SE CALL 2.6 06/27 (100)",
      "source": "Bourse Direct",
      "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc284aGlPNWI0VVduX3hiUlNzNmlKU1FGZHh3MGxTZWhPMVB4d3dZazFLY1VoSXBEMWdoNmxzcHJhc3Mzd2Ixdk50TVpUOHYzMnJ2TkdSSUtGNGlzRzU4TEtjYzJSb0lHSzhFbjcxTHhJaUZsZHpBV3BRT2d2N29Sd3hDV1FVcUNUNmphLUY1cEpJWHNCTHcza3J5U1VMUEo1VEgxQUNOMnBqYllZV2ZlUlBCRnVZaUtuT0tlSFdKclRGb3RsR0ZPU2xB?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "8924136c0a96",
-     "date": "2026-12-09",
-     "titre": "Clariane SE PUT 0.6 06/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRmpnT1h2V3I1elpfTl8yQnFmRmtKeG82Q2pfbzA2U0FPNGFjUi0zNjhqQWFyZGJjWVRTSFBxVjh3LWJ3cnFFWFNDNmp2Rm1lajJzOWdRUUduZ0g4QW1Jc0FxTXhMU3NCa3A4c3dlcTVjQVFFdkd4R3FBVjl4UzRiQUlxa3JVdGp5YkkwZlFfWkJjck1QWmdoYUVSd2gyVmhLZDNoNWF1OUVpUzNKUUFVb1h4M2VQclZVTHBaWndiQmZMVHNMdllxdWJR?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "be16413e201d",
-     "date": "2026-12-09",
-     "titre": "Clariane SE PUT 2.2 06/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT0R5Z3BLM1ZxcGxMbnFDNUt1aHE1eWpkVzJUQi1hZkFFRkFnak9KUzBSMXVPaEZaNGZpNHNEOTJzVDNNMjUySHdJczh0Wk5FVXQ2ZXpHMjkyNG1QWmpYX2hjSmlhYWZjYW9vX1c0RDNHaXlQc21KbE81bEh5dkpzU0dsamJWOUUwWkVpb1hEV2twc0ZZMzdrOFplYUszS2ZfQjZ2blNxZ1pnZFQ0S1VZNTQ5RVNSamZrVGhSNlNfcE5DTEhiTmo3Y1dn?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "e4e49fdbadf6",
-     "date": "2026-12-09",
-     "titre": "Clariane SE PUT 2.2 02/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOFJST09JRXRSUVlaNjdKWURBQlRkM2RndGplUW4wQmVnWS1ESzQwckNUV01ha1RibFE5RHR0WTJGeXV4MVN1SHNUYVAtTXh6aG0yQlJRUWRKa0haRVpRYld5SFgwWXBnNEhfZ1JHaWhuVE9pRHdKbkJsNGx2NlFqNU5XbWs0RGFCUUxkZXNickxtQjRzOS1MZWhiZm5ndlREZVVEMHM2Q25qTDB2Z2hLSmpWZW0tMmpVeE9JemlLOV9ma1d2Y25nOHdB?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "382202a0d1f8",
-     "date": "2026-12-09",
-     "titre": "Clariane SE CALL 3.2 01/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObWNUOHNZNEZqWWZ2Vm1YUzE1T1JpZWVFajBjWk5CeENlMXJybDlrNDhFUncxT181aWpqcktLSHNkYXBROVl2bUxaS3MtMVdLc1drNXBjdUhFN3pwRWlkM2xYRTFPX1ZBLXQtdmNMTU9ieHN5NHh5bG1hOE1kbTMwVmx4NFFWdmlSbXpBZjNBQjlnYmwzQ3dETFZHeFZTaTdPOWhaZjJuWmVHWUZudksyTHF5ZlY3M2p0VTFyU2t2ZnYyTWJTVzE4Z2F3?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 71.8,
-     "date_valeur": "2026-12-11"
+     "valeur": 71.72,
+     "date_valeur": "2026-12-15"
     },
     "periodes": {
      "1m": {
-      "valeur": 75.6,
-      "date_valeur": "2026-11-11",
-      "variation": -5.03,
+      "valeur": 76.94,
+      "date_valeur": "2026-11-13",
+      "variation": -6.78,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
-      "valeur": 54.12,
-      "date_valeur": "2025-12-11",
-      "variation": 32.67,
+      "valeur": 54.98,
+      "date_valeur": "2025-12-15",
+      "variation": 30.45,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 51.04,
-      "date_valeur": "2021-12-10",
-      "variation": 40.67,
+      "valeur": 50.83,
+      "date_valeur": "2021-12-15",
+      "variation": 41.1,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -236,28 +236,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 11.15,
-     "date_valeur": "2026-12-11"
+     "valeur": 11.61,
+     "date_valeur": "2026-12-15"
     },
     "periodes": {
      "1m": {
-      "valeur": 10.7,
-      "date_valeur": "2026-11-11",
-      "variation": 4.21,
+      "valeur": 10.5,
+      "date_valeur": "2026-11-13",
+      "variation": 10.57,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 13.3,
-      "date_valeur": "2025-12-11",
-      "variation": -16.17,
+      "valeur": 13.12,
+      "date_valeur": "2025-12-15",
+      "variation": -11.51,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "5a": {
-      "valeur": 5363.3037,
-      "date_valeur": "2021-12-10",
-      "variation": -99.79,
+      "valeur": 5290.4985,
+      "date_valeur": "2021-12-15",
+      "variation": -99.78,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -269,6 +269,36 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "37005285cee0",
+     "date": "2026-12-14",
+     "titre": "L'action Emeis grimpe de 2,5 % et revient au contact de sa résistance de 11,68 €",
+     "source": "Idéal Investisseur",
+     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdl9ad20xcmEzZkVqcjVPbmdtbVRPQ0NCc3F6ODBKSHdYNkVRbjF4NjZUelRZMnlTOW9NTjJGMnJyY3E2RXBtbUsyZ3lRMnNiX0gxUVRPSDFpNTVtSnVTU1YtU1Z5cUdMNG1ZWXA3MFo2N3VoOXBlXzhmQWNGbnBGdG1WaWFIMVJUQ2lwMHZMMVRPaU9laHQ1N3FhR1JoeTNhVWVrUkE4Wk10SFM5blE1U2JMVlRZVUozTnhaYWZxdFV4ZFJDNFk4?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "a173621f0cdb",
+     "date": "2026-12-13",
+     "titre": "Emeis Prinsenhof",
+     "source": "Focus en WTV",
+     "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44VWE2ek1pRTFMc3dWMFJGMkRxeGFKd0h0dHB3Q2xIZ0JVcXF5cXpNMDFyVmpCY1ZRNld3a0Mya0NFdDEzczM2Z0x5T2NTLWFGczEySUtn?oc=5",
+     "langue": "nl",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "bdf4aa0721f2",
+     "date": "2026-12-11",
+     "titre": "EMEIS: Graphique de cours statique | EMEIS | FR001400NLM4",
+     "source": "Zonebourse",
+     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51Y0Q2Um85WWpvVThHU3pQM0Yzd0ZpVzN3UnJQRWN1SU14WkJibFVLb0c3S1FBdExGX3l5NndYektTcjVMV1BjbTlRT1RvZk1zRkhzdktQTUhRQzFxeDdjRDBRYTZZNldCMVRqN2dEeWMzUjAydm04?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "774107b49ad2",
      "date": "2026-12-08",
@@ -315,36 +345,6 @@
      "titre": "Emeis : qui pour succéder à Laurent Guillot, l'artisan du redressement?",
      "source": "Zonebourse Suisse",
      "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0l3dXZuQzdZUlAyZDZadlliWmhWTkIzTUhWUGpYOFlIYndCYW5CTC00R1hsZFRUSlZBM01DenZnWVJIaS1mcDBDa01tZXAtUUVGYTUxdXpvVU5FQXBLVHJwNk5pTFVadWltX3EwSnRWenMxUzI0UXpkMEo5RTdrNDVSVnAtWjhZdThoWml0ZjVHaXhCdU1lbkt0b1VtOHhzdi12blVmNkoxY2ItN0J0aDc1cXJnT3RyOVJjQVY2cXhXbHd1NWc?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "a2ccf983a11a",
-     "date": "2026-12-03",
-     "titre": "emeis lance le processus de succession de son directeur général",
-     "source": "Zonebourse",
-     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZWgyWjVEZnhzWXR1aUlnVmFZaXU2c1hHcDU4cHdvWTg2d2E4ZWJ5Wk1UTjZmbU1VVm13VGtJbFA2WUg3SjlNWmFxNWpMZ1FmaXIwekZZcFVsR2dtNUFJajhydWVnMEl3QWhZSTZZdm4xdEZjQXNmTEFQOXNLRHVhci1MRnpvaEJwM3lTLUJ5VjNCaElVak5aU2NER3RiRG1YV1F0a19kZ1ZYZzRLWUVzRFNOWTBGdlpLbERMWDBWUTA?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "3da830e250a9",
-     "date": "2026-12-03",
-     "titre": "L'action Emeis cède 3,5 %, dans le peloton de queue du SBF 120",
-     "source": "Idéal Investisseur",
-     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX3hObVJNWFdUNlMxcGlNYU9iMHFyanhFVUNQejBjQUVaTzN0WWZua2ZZdzEyVE5DNXpYTExUdjJMV3Z2UlBmazdrYlpCOHdlSmxndDh1TjE1RW5fX1I2VG54VGI1VHdUclFETWtxMFlMUXhCWkNZU3JHaWFTQXZPUENJLTNOamdySldDcXYyTGNfUzBlMEtpVFh6S3lBckw5UjdOM2l4dzlVT3kxWTB5WlVR?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "92b1e1ab7157",
-     "date": "2026-12-03",
-     "titre": "Emeis : Laurent Guillot quittera la direction générale pour présider Safran en 2028",
-     "source": "Idéal Investisseur",
-     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQm1Qd1BDNWtGVTYzQmtLUFFsR1hBWVcwTmZTRW1nYUVFeHJOTDZ4cmhiUTJ2SVRHWl8wWXZZSnBMUmlhMllsMllta3kwd1JkVU03T1QwNDI1UnQxeFdYU195NHhkWFdQNmdjazFsRzRnQW5ndDk4QThPRmx2UGNMaFFZUTFFZHRzYlI2SzlnZmtJUE5TZWNCQVVyMnRGSUgyelBmVE5DV3BBYTVDNE1qaVk3ZlpGY3plc1lXWl9iMkpRTk0wMmxEOE1Vamg5NGFxMEE?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
@@ -419,6 +419,26 @@
    "cours": null,
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "7e44e69acdc0",
+     "date": "2026-12-15",
+     "titre": "PAREF gère trois nouveaux EHPAD achetés 38,8 M€ par Parkway Life REIT à DomusVi",
+     "source": "Idéal Investisseur",
+     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbG5KaEp3Z1hnMUF2N0Q2NjJmS0picUJEdmJqNGF0LVA0U1hnLTNiR3k3NEpNZnhEaEFTUUsxV05CaXpNdVdUQlBtWGNxeU1nanhxMmxCbXFHb09mUzJJVWJlUzJxdm1BMjdnOE1hOEVrU0RhRFEyZ3Y0Q3FiS1B5SEwxNXMwd1BYV2ZHa0ZVTzZqSDlPMEVBRmxyUEhxUmxzVF9OeFJSV0ZTZDBpQnlyWWdkeV9UUmlJMmFnZXA0c3NwQjB6WW5JdnRLQTM?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "04788697dacd",
+     "date": "2026-12-15",
+     "titre": "PAREF to manage three new care homes (EHPADs) acquired by Parkway Life REIT from DomusVi for €38.8 million",
+     "source": "Idéal Investisseur",
+     "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUGVFYWNCSnp0OWg2STNJbUxQYURWOGpaTXZXNlVUM0tDQ3E4X1RJanB5UlU4emZ4aldseWlYdzBBVDFGdkVuQU11bUozZnVlVjNWUjRTaDg0dDBDbHUwRW9jdVRJQlJNRENiRlhXVHVUU3FwM2dlQWFrQktGZzJKcGNPTWctQ0llNUVkQVZKUUJlTHdSVm1sQ29zZmRlWG9BODBXYlZSWUhWWWEyYVRpVHBCWDhPN2hYa0RTdlF1SjBVN1RIdHZ0V2dKWGZMNnVVMC1PVGFKb3pXY0tXRHdyN1ZoLVhOa0FTaFlrS09IREhPTXdZRFlMQg?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "e7e7484b0416",
      "date": "2026-11-10",
@@ -585,28 +605,28 @@
     "devise": "SEK",
     "bourse": "Nasdaq Stockholm",
     "actuel": {
-     "valeur": 146.1,
-     "date_valeur": "2026-12-11"
+     "valeur": 146.0,
+     "date_valeur": "2026-12-15"
     },
     "periodes": {
      "1m": {
-      "valeur": 133.2,
-      "date_valeur": "2026-11-11",
-      "variation": 9.68,
+      "valeur": 132.7,
+      "date_valeur": "2026-11-13",
+      "variation": 10.02,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 80.7,
-      "date_valeur": "2025-12-11",
-      "variation": 81.04,
+      "valeur": 80.1,
+      "date_valeur": "2025-12-15",
+      "variation": 82.27,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 33.56,
-      "date_valeur": "2021-12-10",
-      "variation": 335.34,
+      "valeur": 32.84,
+      "date_valeur": "2021-12-15",
+      "variation": 344.58,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -618,6 +638,16 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "e9cb870a648f",
+     "date": "2026-12-15",
+     "titre": "Attendo to open new senior care facility in Finland",
+     "source": "marketscreener.com",
+     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcWxvREY2b3EwV3Z4SmhjZnp2MURjNWFnNF9wcEdHRUVFRUhUUDdQRmFKbkxPTE16VGQyS1Z5QUFzLUdFQ1RKZTRSaTBucTl6OHpoNnlrdXpmQThCNW5NbElRaTdmSDBaT19uNXJacDVJRUZZTWswT0VsbUxJaEg2WjVfbEJ4NkRaTTBlbHBoV0N5V0h6TDNZa3BFVXZfWlpvQTRqd0RzWQ?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "fb59230c4eea",
      "date": "2026-12-10",
@@ -684,16 +714,6 @@
      "titre": "Attendo Announces December 2026 Nursing Home Opening in Finland",
      "source": "TipRanks",
      "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlZSTVlRVlV1OUFLMk95a3RuLWpqMWo2czhuSFp4SVVvcHdTbklQeG85SmY5TkdlUXpyNzh5NWhQUEV6TU81b3RTVFNfYzZqSGxmUlpCYTRKLURSY2d1Z3REN1BtaHgweFZ0VGpaenVObE4tZTNBeXdYZE9iS3VsbFpwSGlyT2JhR3B5cERUd2lCa1A5V2FXSm1nclNNTHFOWE4tYWh1WXpibHk5N0F1WWRmSHJzZw?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "7d52f7042d39",
-     "date": "2026-12-03",
-     "titre": "Attendo Now Lets Businesses Verify New Hires Before Their First Day",
-     "source": "Palm Beach Daily News",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY2hmTzdodWxMXzItRlY4QmVOcHJ6YTNTbzRWYnpLRDZFSWY5bzFxeFRfeTc1ZDBqZ2t4TVBuVVlhTzRUNXlMRFJ1b1I2OXNyYU9LT1FOdGI1bUVnT1JJTTBTYWxZZ0Q2VGloZUFIOG55aGZOcHdUbmFnTE9ZbzNIRE5HaTNvcWJmWGZvaUFEZmpleHFJYWNLTV9ZVU53LWFDTV95bU43U1FPSVlhclRmeXp2azlTSk1WZ3B0cjFJekpoNGtiTERUSUdB?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []
