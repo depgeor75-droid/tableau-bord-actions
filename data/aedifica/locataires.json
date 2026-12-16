@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-15T14:30:21+01:00",
+ "genere_le": "2026-12-16T09:10:57+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -22,28 +22,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 4.62,
-     "date_valeur": "2026-12-15"
+     "valeur": 4.65,
+     "date_valeur": "2026-12-14"
     },
     "periodes": {
      "1m": {
       "valeur": 3.4,
       "date_valeur": "2026-11-13",
-      "variation": 35.88,
+      "variation": 36.76,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 3.586,
-      "date_valeur": "2025-12-15",
-      "variation": 28.83,
+      "valeur": 3.58,
+      "date_valeur": "2025-12-12",
+      "variation": 29.89,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 26.68,
-      "date_valeur": "2021-12-15",
-      "variation": -82.68,
+      "valeur": 27.04,
+      "date_valeur": "2021-12-14",
+      "variation": -82.8,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -55,6 +55,36 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "4559ed7652ea",
+     "date": "2026-12-16",
+     "titre": "Beitragssatz bleibt bei 3,6 %, Kinderlose zahlen mehr: Was heißt das für Clariane Aktie und Pflegeheimbetreiber?",
+     "source": "AktienCheck.de",
+     "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb3lhWFZLRHctN3EtSzlKQ1J4Q2c1SlU1djRHTUhnLWVjOEdTVFZRWHlwT05pN0x5WGlLMlJfbmpaYllyaDBKVDJ2RWViRkNacGRJeDNVUFBLekp0UV9nMDJRSEpmX1Q5Q3dLRlNkWFNkSS1OWTREeEFnS085d3RuWkVTc1BaTXRFTjkzb0FFdUVVbnJ6dl9pcTNxSUFKX2d5R0ZfSF9B?oc=5",
+     "langue": "de",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "611541aa8584",
+     "date": "2026-12-15",
+     "titre": "actualites Clariane SE PUT 4 01/27 (100) (KC1M274) - Option | FREX04196801 - Cotation EURONEXT PARIS MONEP",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd3JlNzF4MkdZZjIyV3FLUkM5WkNkMjdrTy1rVnJxbENPdUJPX3MtX3RwcDRrQWhYLTBrVUNsR25VZ01GLVlrS1NkRG1adEpELVU2QTlrLVYyMHBTdkpjYVRVcDREM0xrQTQtQlZhLS1KZEhmZUdxWWdGT1RsN015VTVQYXhETUp3a2R1QWhGNks2VVl4amp1OU9GRm9mQjg3dTdBdTFZXzI2dE8xeEtYY01hZUpOLVdzUmFRY21oSXhXbEpvU2tB?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "04e7e80275ac",
+     "date": "2026-12-15",
+     "titre": "Clariane SE PUT 4.9 02/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLU1MOHRzY29lckM4T1hjSlpEUmtTNlltcWZaNDFFYkdsOHdGeXVEaGt0TkxtY21zaUxQY3BPTjZzX3U5SUdWQnBMallXamJxQ1JDZzB6YVRhOGRhQ2VBSHVaTU51OWFNNlpsRlNBZjJaa1VUdXlXS3VmNEQtaVZ0S0N3MnhSTXJOM3hlaExSSkp5VG0xbHRlYkN1c0Z2a2lwM0NpQzJ6QzIwQjgzSUp0N2N3ejI1bUdBZnBwZThGaExMMGQzdVRMbzF3?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "610980026844",
      "date": "2026-12-14",
@@ -101,36 +131,6 @@
      "titre": "Clariane SE PUT 4.2 02/27 (100)",
      "source": "Bourse Direct",
      "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR1VndmhmbnplNlZDa3p0SHN5TGl2OVAxMW4zTjFCemVoUmU3Wnc1UG5BTTZNcGJabzd2bUQ4UHRlTWNiNHdyRkJZTnlUU0VRMTU1Tm0yV3BkVXd3NDZpWFl1SjhxOEZQMUdWREQ5WWI5ZThpbVlSRDN5WW1kVTEwVHBFcmVDLU5hQldXb1JmOW9SMXVtLVZobkZPVTZEUnRHWkVwXzNnVkhnWlhLc1B6cV82OU1ZNHRzT2dKU0czeGxUV0p5R29HM2dR?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "9359422608c7",
-     "date": "2026-12-10",
-     "titre": "Clariane SE PUT 2.4 01/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdjFjblF2QmpwLXlNSGxWdmJRSGREeGdQWmRHVFpIMzJvajI1Z19WTmJMSG9WRWZ1aEY5b1U0NVpqcXE2SmREdlZQR25rMDkyMnRib0l6N1ZYQkNneWkzZFRUWWNFN3VvRW01QjlZaXpKeWctbzJQN25zNnZyVjlIcGtwbWdlR3hvTWplMGEyamFtbjlHR2dGbWZpOHRiYmNvU1MxV3FXZHhuNFlpZ3NMS3VzWFhoWVNGWnc1Q01faDY0UHEwbTd5LXpR?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "fac7a2cc7ce6",
-     "date": "2026-12-10",
-     "titre": "Clariane SE CALL 2.2 03/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV2M5dWlaTkk0UTZaak0xMHRiVy10Y3pIUXRiT3o5ZGwtTE1Bak81Z0g1aVVUSDk4X1p6N1lfWTFVQVh3Q1dxZ0RLRm9IeHhralQ0VXhFQnY1V3ZpRmxzVGRRcFhGN0gtb05oWW5ZRUpaSmJ5eThVYVpWbXlTd2ZsV1k3bFh4a29WRGFLMS1URWt1WXVEVUhwZUdwM19MS0p4dVBUb0l6N2pFbEtkQlJoT3U3cldpUVROZEp3bUZnVWczSG9QS0h3eDJn?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "f234327ae136",
-     "date": "2026-12-09",
-     "titre": "Clariane SE CALL 2.6 06/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc284aGlPNWI0VVduX3hiUlNzNmlKU1FGZHh3MGxTZWhPMVB4d3dZazFLY1VoSXBEMWdoNmxzcHJhc3Mzd2Ixdk50TVpUOHYzMnJ2TkdSSUtGNGlzRzU4TEtjYzJSb0lHSzhFbjcxTHhJaUZsZHpBV3BRT2d2N29Sd3hDV1FVcUNUNmphLUY1cEpJWHNCTHcza3J5U1VMUEo1VEgxQUNOMnBqYllZV2ZlUlBCRnVZaUtuT0tlSFdKclRGb3RsR0ZPU2xB?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 71.72,
-     "date_valeur": "2026-12-15"
+     "valeur": 71.5,
+     "date_valeur": "2026-12-14"
     },
     "periodes": {
      "1m": {
       "valeur": 76.94,
       "date_valeur": "2026-11-13",
-      "variation": -6.78,
+      "variation": -7.07,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
-      "valeur": 54.98,
-      "date_valeur": "2025-12-15",
-      "variation": 30.45,
+      "valeur": 54.14,
+      "date_valeur": "2025-12-12",
+      "variation": 32.07,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 50.83,
-      "date_valeur": "2021-12-15",
-      "variation": 41.1,
+      "valeur": 51.55,
+      "date_valeur": "2021-12-14",
+      "variation": 38.7,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -236,28 +236,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 11.61,
-     "date_valeur": "2026-12-15"
+     "valeur": 11.56,
+     "date_valeur": "2026-12-14"
     },
     "periodes": {
      "1m": {
       "valeur": 10.5,
       "date_valeur": "2026-11-13",
-      "variation": 10.57,
+      "variation": 10.1,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 13.12,
-      "date_valeur": "2025-12-15",
-      "variation": -11.51,
+      "valeur": 13.01,
+      "date_valeur": "2025-12-12",
+      "variation": -11.15,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "5a": {
-      "valeur": 5290.4985,
-      "date_valeur": "2021-12-15",
-      "variation": -99.78,
+      "valeur": 5428.4448,
+      "date_valeur": "2021-12-14",
+      "variation": -99.79,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -269,6 +269,26 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "6b64cb71c055",
+     "date": "2026-12-15",
+     "titre": "Maltraitance dans les Ehpad : le scandale Orpea",
+     "source": "TF1 Info",
+     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeV9QNVliUjBhY2NORmlWdl9xOHRSV3dEa3VycmFFQ0hnTkt4N3diNG5qMXhhWFFnS0JfYmQ0dFdkN2VVVmZzYjgxVHFGZmZGQjhjS3RESFJjbDRuUF8tVkV5ME1xOFZqSG1JakxNdnE5Q0xrVW92SHY2bFNIREM0SmRHeFFmU1VWX3g1eHBCT3d0WC1MLW5xVkRncnB3Q3htb28yVm04SQ?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "ff850d17a6c4",
+     "date": "2026-12-15",
+     "titre": "Emeis Aktie: Aktienkurs, News & Analyse",
+     "source": "AktienCheck.de",
+     "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2dmNXM3VheGFIa0h4QUZkWE1IWG5HbWlkWGJ0cFo4RGdlM1loNldZWG96RjNlazlNTHRXZnJNVnU4bl9zV3JNWHAzekdHa1lEckV3?oc=5",
+     "langue": "de",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "37005285cee0",
      "date": "2026-12-14",
@@ -326,26 +346,6 @@
      "source": "AktienCheck.de",
      "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MaW9RRlBlMjVDbjl5SnhlbVYteFV3TmpVSDRKQ2dfNlR2UnBIQ2ZwRlMyLUNqUjdwLTJqeXlkTGJfVWRGOUk5Y0pnb01iT044TTdr?oc=5",
      "langue": "de",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "575cab64da72",
-     "date": "2026-12-04",
-     "titre": "Chez Emeis, l'épineuse succession de Laurent Guillot, l’artisan du redressement",
-     "source": "L'Agefi",
-     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMENkZHRJbVhkRzZFOWk0MDZIOWVyZ1ZzTW9qSjZ6Y0xNWHJTTUNKc29YekNueXlQM3E3MVBQYjFnYVNHVnBBYVhIVFZLUVhKRW1ndVZxbDByQm0ybXdXalV1ckc0cGhVU25KS3pZNmp4cXVkSGNpUXNFSy1vV180WGFsYW1ZYUdvWVVBWW5YZnFYUXlXejU0Vk1yMWk5NWVxU1ZkZVZnRFQ4U0o1N09GLU9SWQ?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "ad26cd5d7ee5",
-     "date": "2026-12-04",
-     "titre": "Emeis : qui pour succéder à Laurent Guillot, l'artisan du redressement?",
-     "source": "Zonebourse Suisse",
-     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0l3dXZuQzdZUlAyZDZadlliWmhWTkIzTUhWUGpYOFlIYndCYW5CTC00R1hsZFRUSlZBM01DenZnWVJIaS1mcDBDa01tZXAtUUVGYTUxdXpvVU5FQXBLVHJwNk5pTFVadWltX3EwSnRWenMxUzI0UXpkMEo5RTdrNDVSVnAtWjhZdThoWml0ZjVHaXhCdU1lbkt0b1VtOHhzdi12blVmNkoxY2ItN0J0aDc1cXJnT3RyOVJjQVY2cXhXbHd1NWc?oc=5",
-     "langue": "fr",
      "risque": false,
      "mots_risque": []
     }
@@ -419,6 +419,16 @@
    "cours": null,
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "0115c3822846",
+     "date": "2026-12-16",
+     "titre": "DomusVi cède les murs de trois Ehpad pour 38,8 M€ à une foncière singapourienne",
+     "source": "business-times.fr",
+     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SQ1NKOFEwQ05DS1Jad2l4SHprRVZ6WDE2VTFlbVdNQ1BFakN3RjhVNDMya3dkak8yZVROWDVkV1NyZjBwUzhucW9fUVR1UjB6X0dkUExial9VZnhGVHlycHRXWXYyYTRDR085S1NUQ25vUEctSTllVQ?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "7e44e69acdc0",
      "date": "2026-12-15",
@@ -606,27 +616,27 @@
     "bourse": "Nasdaq Stockholm",
     "actuel": {
      "valeur": 146.0,
-     "date_valeur": "2026-12-15"
+     "date_valeur": "2026-12-16"
     },
     "periodes": {
      "1m": {
-      "valeur": 132.7,
-      "date_valeur": "2026-11-13",
-      "variation": 10.02,
+      "valeur": 132.3,
+      "date_valeur": "2026-11-16",
+      "variation": 10.36,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 80.1,
-      "date_valeur": "2025-12-15",
-      "variation": 82.27,
+      "valeur": 80.4,
+      "date_valeur": "2025-12-16",
+      "variation": 81.59,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 32.84,
-      "date_valeur": "2021-12-15",
-      "variation": 344.58,
+      "valeur": 33.04,
+      "date_valeur": "2021-12-16",
+      "variation": 341.89,
       "unite_variation": "%",
       "impact": "favorable"
      }

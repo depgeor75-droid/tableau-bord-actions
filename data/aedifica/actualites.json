@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-15T14:30:08+01:00",
+ "genere_le": "2026-12-16T09:10:44+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -12,10 +12,10 @@
   "autres": "Autres"
  },
  "synthese": {
-  "debut": "2026-06-15",
-  "fin": "2026-12-15",
-  "total": 155,
-  "officiels": 17,
+  "debut": "2026-06-16",
+  "fin": "2026-12-16",
+  "total": 151,
+  "officiels": 16,
   "compteurs": {
    "resultats": 17,
    "dividende": 4,
@@ -23,30 +23,30 @@
    "acquisitions": 37,
    "financement": 14,
    "locataires": 0,
-   "cofinimmo": 16,
-   "autres": 65
+   "cofinimmo": 13,
+   "autres": 64
   },
   "par_mois": [
    {
     "mois": "2026-06",
     "libelle": "juin 26",
-    "total": 15,
-    "officiels": 4,
+    "total": 10,
+    "officiels": 3,
     "par_categorie": {
      "acquisitions": 2,
      "financement": 2,
-     "cofinimmo": 6,
-     "autres": 5
+     "cofinimmo": 2,
+     "autres": 4
     }
    },
    {
     "mois": "2026-07",
     "libelle": "juil. 26",
-    "total": 21,
+    "total": 22,
     "officiels": 3,
     "par_categorie": {
      "acquisitions": 14,
-     "cofinimmo": 3,
+     "cofinimmo": 4,
      "autres": 4
     }
    },
@@ -1086,8 +1086,8 @@
    "id": "8977681f590e",
    "date": "2026-10-05",
    "titre": "Citi Research verlaagt koersdoel Aedifica",
-   "source": "MarketScreener Nederland",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU3JUSEp2TWRYTXFIOENOSjVDM1oybzE3Q0ZLZ21BeXRqbmZldXR1dzIxMUNSTksySnhjT3NSZGJzZXdoaThpZXRzd3Z6VXZqclVidWhpVDQ4cWxMcHV5X1I4ZFZiSGxDRThjNEVUazhnUmxET2pZenJ3bUVtaGNxVE1PblA3cWlGeU5xaGc2cU1ITHY0ODhQVTVVdW0xcWdXVmc?oc=5",
+   "source": "Beursduivel.be",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZXVOcUdJOUdVMS1UaHBUYVZtaTRHZFRzZkpNT0swMVVpdkxQaWIyOXM0UFlJczF3XzhDMm5ETkplNHVTSE1uWXZJUm9oem1EN2VFaU81T2p3SUV4MkxXRG1DSjNCY1JTSE1BTjU1NDVCSjk3b1hVbmF4TGF6MlpjMkY3Q202bFNzd2gxZlBXOWg?oc=5",
    "langue": "nl",
    "extrait": "",
    "officiel": false,
@@ -1803,6 +1803,18 @@
    "vu_le": "2026-12-08"
   },
   {
+   "id": "a5dcef945ba5",
+   "date": "2026-07-01",
+   "titre": "Aedifica rondt fusie met Cofinimmo af; nieuwe voorzitter benoemd",
+   "source": "MarketScreener Nederland",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNkZEVkNZQmxkNmJoeXZPRmstR2NWcnFaN2piSGJEZzJFSDY5SFFqa19NTzA2SEkzS3ZDMlp4d1dwZ3l4N1NjNlRoNnk3OWxPblJfYkoyb3VOTGFlbVJqNmdJVlhzQ1ZXSGpEVjVtZzJObTdPOXBxWm1KX1FFOVFhdV9TVDE3NWR6R3hqTElUenFrLWlsY2RDTzNkVUdFdjYyeWVUQkdDNlJyYlREUFcteWUzSFdZTFR4c2dkOVhVRQ?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "cofinimmo",
+   "vu_le": "2026-12-16"
+  },
+  {
    "id": "6b057e4296a2",
    "date": "2026-06-30",
    "titre": "Réalisation de la fusion juridique par absorption de Cofinimmo – Admission de nouvelles actions à la négociation – Nouveau dénominateur",
@@ -2127,6 +2139,18 @@
    "vu_le": "2026-11-28"
   },
   {
+   "id": "44b8d6002685",
+   "date": "2026-05-20",
+   "titre": "Aedifica staat sterker na succesvolle overname Cofinimmo",
+   "source": "Beursduivel.be",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM2lfRFdWYlFqVU5Oci16SW5nWVFMZzJUdXU2VlJOUlpGbFgtdnVVLThXY0oxeGxzaWEwVWNXdW54ZmJERzZNWU4zMGROcG5OeEVQMHZqUnBGMnZXMXVoTFJlY09hQjdTZzd1SXdwRGpUM2ZHd2NmVGJWUllTRnpKM2xwS1dnM0RQZkNiSGZjbUVMREJrZXQ4ZzdVZXVjeEdTMzdlYzdmS0RCZ29zdDZsMQ?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "acquisitions",
+   "vu_le": "2026-12-16"
+  },
+  {
    "id": "cdc00fcebeae",
    "date": "2026-05-19",
    "titre": "Rapport financier intermédiaire Q1 2026",
@@ -2305,6 +2329,18 @@
    "officiel": false,
    "categorie": "autres",
    "vu_le": "2026-11-28"
+  },
+  {
+   "id": "776be1921253",
+   "date": "2026-03-31",
+   "titre": "Aedifica Stock (AED) - Quote Euronext Bruxelles",
+   "source": "marketscreener.com",
+   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZZFA2c29JNjVpRTlkNDd6NFl1UTQ4QlNWZ0ZqZG1mYUxhVG1PUnZYRjF1TjFsNlB6U2kxeWNKN0VMV181Q3ZRRzEzYzRDU1l0N0dBbjdiNElxdTNzLW1Ic25zbFVITW1hTVE?oc=5",
+   "langue": "en",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-16"
   },
   {
    "id": "ceac5b1093c1",
