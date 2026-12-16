@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-16T09:10:44+01:00",
+ "genere_le": "2026-12-17T00:36:22+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -12,8 +12,8 @@
   "autres": "Autres"
  },
  "synthese": {
-  "debut": "2026-06-16",
-  "fin": "2026-12-16",
+  "debut": "2026-06-17",
+  "fin": "2026-12-17",
   "total": 151,
   "officiels": 16,
   "compteurs": {
@@ -342,8 +342,8 @@
    "id": "ec8dc3e9b487",
    "date": "2026-12-04",
    "titre": "Aedifica schrapt notering in Amsterdam",
-   "source": "CashCow.nl",
-   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5veG1jbkZOU0EtUTJWSXo2eUFkVUg3cE5NdHFNM3AxdFFOOURESFp0eUZPV3ota2JqTWRuNlNOMGpUdm1GSG1RZFE0WGsyREstQ0JCeVhjQ3kwOWQ1VjZUSWViTTZrMGpSd1E?oc=5",
+   "source": "De AandeelHouder",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3g1RUxUWkcyWTVSSHBHNzl1Qzh0Zk9FRk9ETkNfblJYcEZHdF9KRjNBWnkwaU1hRlNMX2tNZlVRa0dxMmVNT1VGNUZYWUdwMmhxWG9MOGlpMGNmUWIyMnhNLVpqdnozN1laZGEyZDQ0V0g5LWM0SjNQOVpGcldTT3VNWjVDNE00UVVyel9hdFBzQQ?oc=5",
    "langue": "nl",
    "extrait": "",
    "officiel": false,

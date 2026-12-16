@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-16T09:10:57+01:00",
+ "genere_le": "2026-12-17T00:36:35+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -22,28 +22,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 4.65,
-     "date_valeur": "2026-12-14"
+     "valeur": 4.62,
+     "date_valeur": "2026-12-15"
     },
     "periodes": {
      "1m": {
       "valeur": 3.4,
       "date_valeur": "2026-11-13",
-      "variation": 36.76,
+      "variation": 35.88,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 3.58,
-      "date_valeur": "2025-12-12",
-      "variation": 29.89,
+      "valeur": 3.586,
+      "date_valeur": "2025-12-15",
+      "variation": 28.83,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 27.04,
-      "date_valeur": "2021-12-14",
-      "variation": -82.8,
+      "valeur": 26.68,
+      "date_valeur": "2021-12-15",
+      "variation": -82.68,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -66,71 +66,71 @@
      "mots_risque": []
     },
     {
-     "id": "611541aa8584",
-     "date": "2026-12-15",
-     "titre": "actualites Clariane SE PUT 4 01/27 (100) (KC1M274) - Option | FREX04196801 - Cotation EURONEXT PARIS MONEP",
+     "id": "1d9f56ddeb98",
+     "date": "2026-12-16",
+     "titre": "Clariane SE CALL 1.6 01/27 (100)",
      "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd3JlNzF4MkdZZjIyV3FLUkM5WkNkMjdrTy1rVnJxbENPdUJPX3MtX3RwcDRrQWhYLTBrVUNsR25VZ01GLVlrS1NkRG1adEpELVU2QTlrLVYyMHBTdkpjYVRVcDREM0xrQTQtQlZhLS1KZEhmZUdxWWdGT1RsN015VTVQYXhETUp3a2R1QWhGNks2VVl4amp1OU9GRm9mQjg3dTdBdTFZXzI2dE8xeEtYY01hZUpOLVdzUmFRY21oSXhXbEpvU2tB?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdE5CVXl5MjdHc193RV95NVNIRzJuN1NqY1U0Q1REbExqMUF0SWFqbUtibVFzSTgyZmZTNndNa0VSX3VRZHNCSjZNZ0cxcXRfazJEbnRXR3BBX3owMkZPWTVoNDNDVlpkeU8zbmFEeExEZXhrcWxfWDcyTC04a0JfbS0yNUxDT3cwWU1wbTRXbjhKcjBxdTFpaTlWOEhKLU1WTTBEQ0lzZ3FpRlBmOEdJSFNJTnFQODloSWRQaFgwU0x4Y1Q4YVdwOWl3?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
     },
     {
-     "id": "04e7e80275ac",
-     "date": "2026-12-15",
-     "titre": "Clariane SE PUT 4.9 02/27 (100)",
+     "id": "8924136c0a96",
+     "date": "2026-12-16",
+     "titre": "Clariane SE PUT 0.6 06/27 (100)",
      "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLU1MOHRzY29lckM4T1hjSlpEUmtTNlltcWZaNDFFYkdsOHdGeXVEaGt0TkxtY21zaUxQY3BPTjZzX3U5SUdWQnBMallXamJxQ1JDZzB6YVRhOGRhQ2VBSHVaTU51OWFNNlpsRlNBZjJaa1VUdXlXS3VmNEQtaVZ0S0N3MnhSTXJOM3hlaExSSkp5VG0xbHRlYkN1c0Z2a2lwM0NpQzJ6QzIwQjgzSUp0N2N3ejI1bUdBZnBwZThGaExMMGQzdVRMbzF3?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeThCZHp4dlFsOTVlVVZfWGttWGRBODVYdUpGZm14d20yNzAyeHlvSDVGNTMyYkZ3dGh2cDA0d3dKZU9jMWN6UUpiaE53RzlXN3NINXRHZU95aFhzR1BHSFluVWd4VG9nV0JycHZoVXFJUGxERWczNEF4Mm5tNkhqRmptbVp2c3FQbWFSMWtRdFNvUnFOZzUzX1pnRy02aDNyUnR2dlBXY2tvVmN6UzVDdnhlUWRsQlU0OTdNdGRjUjBBbXpUSElkZ0R3?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
     },
     {
-     "id": "610980026844",
-     "date": "2026-12-14",
-     "titre": "La magie de Noël s'invite à la résidence Korian Bel'Saône",
-     "source": "Info-Chalon.com",
-     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzdLZUtKUHFSd0pNYUhXZ2IzVUtrWm9oTHVsakdzc3NHNU5GNmFLMWk3SVd1QlppQlNySkdsTG90TzVHOFpIa1JfNTYzTXBWVEo0WkI5bDVvb29ncElLdFBaMUQtTVYtSzlfRE9HRGt5OGRXSTJ2MWJfcHppUW9hVkp4dlFfVjYzeXlHa3NqMDExTlpfYWtqQjhrenBKZW1HTC13elA3dGdJMDJ4S0xlc1FPYw?oc=5",
+     "id": "c0c14d11e73e",
+     "date": "2026-12-16",
+     "titre": "Clariane SE CALL 4.5 01/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWEhOSjlUSC1NVnpuVDZ5dmZicV9STWVnY0paRkVDMVNmMzk5QlhPbkY5ZVdoOTFOR2NNYzNld00xUFdwSTFWWkF5SGhBRnN2UVZfcHJuc0Z4VkkxLVk3OUZmZ0FpeVNTZF9mNEhHX09hUEFWU01UajUtam94OTZYQkhlOGtuYTJfS0VEbXBYdFlEVjhUc2pEbkk2bUtYV0ZBUXdIbmFveWp1STlfN044SnUtRGQ4Rm1lNlRsaERNamdxTW55YnB1a1ZR?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
     },
     {
-     "id": "f0a0d1869478",
-     "date": "2026-12-14",
-     "titre": "11 Korian silta 3 7 2024 Itarata Oy",
-     "source": "Cision News",
-     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV19Hdy1Mak5EcmRlQVZSNzgzcXRHdWR3aFg0cERvN3RGa3Y4RGJTdHhrSXA4V2lCNVRtQ0RDSDRBcjBjblFaN0Zyc1k0VHYzNTRqLVVSZ2F2bEpQLUZWMF9Rb3NMTVFVSlhKMmh5ZWdsaS1CekJqM25DSUQwUmdxTEhteV9KMFBfZHc?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "ac7fcbdb8153",
-     "date": "2026-12-13",
-     "titre": "Clariane SE CALL 3.3 01/27 (100)",
+     "id": "3c832de665f9",
+     "date": "2026-12-16",
+     "titre": "Clariane SE PUT 0.4 06/27 (100) (KC1R270.4) - Cours Option | FREX04240914 - Cotation EURONEXT PARIS MONEP",
      "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeHdKYVF4aGpZOVhsSTVqRjlVREJlNmZya0ZGaDh0ai1iclVnMHZYYVMteEhwTU03QjBRREV5M2xjSmVXdGpZSDA2ZTZmSUczaWJIMm9JdGFqd05qSmk5dnAzTWVsWVVDQnpuRTZ0NWtDSUVQN0dTUHkwaVV1RzNTaFloOUdjZVBvMkJteURtZE5VV3dDdE1YWTFISTRMLXR6bERtOVR4NlhiN2xXS0ZIZmwtanpDdWxSYUJCQnVEZUprTTFuOEluWXJn?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV3lFVkVJOFdhQzB2UDNXdTVBUXBuZ1JtVUNLOWxZcjdWMWNLZXpyVTlLZk96OXpBNkxRZkxzZFdXWkZ0SHc2cG9Za1pYRTJobW1kRkxvVkphVnNzWkFQU2d5b3BwQVNvSXFkZGg2bk9WbnpfaXdTc2dkcThHRU1mNXc5Q0ZqYVJwZ24zWk5pSFBhSWdhUzluQ2VPVWYta1Z0VmY0S0hjQUpmRXlweUtmcXZ2azdWR0txdVEzUk9NQjM5bDVO?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
     },
     {
-     "id": "fcdd761dd530",
-     "date": "2026-12-12",
-     "titre": "Clariane SE CALL 3.6 02/27 (100)",
+     "id": "5384d9cca079",
+     "date": "2026-12-16",
+     "titre": "Clariane SE PUT 2.2 03/27 (100)",
      "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUW9jekR1VER6R3JQVnFiYXc3MF9UNU1la3ZvVzc5dzJXb2FYaHpZOWpsdkF0VGlfOVZTREpmcUxDamhibl9WdmE3OWNnQ2F1ZmFwNkpZWDFoNTZGaFI1MGlTNjZGYlVJWVFkeDVjMVJmQUNVNlBiWGNHVE96Wk1QSy1CdkJnSV9qcHJGRjZCM0xNcVp0NUZOUGtlaW9lRTBtZXlfTmpRYnhQTUhmdFVBZmpWLWxwUlFETG1NdjFVdXRmVnc0UVhocWN3?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNERwN3ByTV9JWThqa21PYktGa3E5N2RsQlNTelUxUjhZUVJFbWpNMlVNSEJ0Z2FwOGxKSW1MNkhxWktGbFdwcU4xUE42N0JPWnlxc0tEUEo3Vi01dXdaNV9oWGZDLXBZSWM3TW5YZUVlbWItM2pGZ2pqQlZmUm5ELXF1Y0FGUkdhUEFzR2c4RE10ZGVGX3VsMERMSHV4Sl93YjloY05fSmNvaTNQNnhmcnc2Mll2WnNjUjdhcjlMa0NBeGhIWTc2MnhR?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
     },
     {
-     "id": "14bd75cd56e3",
-     "date": "2026-12-11",
-     "titre": "Clariane SE PUT 4.2 02/27 (100)",
+     "id": "132ecab5dc4e",
+     "date": "2026-12-16",
+     "titre": "Clariane SE PUT 3.1 01/27 (100)",
      "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR1VndmhmbnplNlZDa3p0SHN5TGl2OVAxMW4zTjFCemVoUmU3Wnc1UG5BTTZNcGJabzd2bUQ4UHRlTWNiNHdyRkJZTnlUU0VRMTU1Tm0yV3BkVXd3NDZpWFl1SjhxOEZQMUdWREQ5WWI5ZThpbVlSRDN5WW1kVTEwVHBFcmVDLU5hQldXb1JmOW9SMXVtLVZobkZPVTZEUnRHWkVwXzNnVkhnWlhLc1B6cV82OU1ZNHRzT2dKU0czeGxUV0p5R29HM2dR?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMWlYR2VyRWpnLUY0V0dyWEg2a1YwM096ZEl3LWoycUtCNXl5SzR0d25UaDJUSzNFbFA4MS12Ql9ZUG1mV1FTSjBhRTFWQk9iT1d4RWlWWGI0bFhLV2o4MGtBVmlLc2hOYk1ZRnBjWV9jcnNxRzcyZV95M3k1Q1huQnk3djZHdEVVQVA3eGlmTEg4VTNTNTBqRUtnYjcyOFlIY2ZwTkF3ZjI2QWZmWkV4ZUxXbjM3Y3UwdzhucVc3M2ZpaURsRHhobXZR?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "8a276eec7e66",
+     "date": "2026-12-16",
+     "titre": "Clariane SE PUT 3 02/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQlZuU1VxeDJ1cHRvS1owR3ZZTUJ5VjRMeEFLWVhOc2wxczgwam9rdmZOY1ZpTzkzQ3BIUDNGTGwtMDFBRVVfdDBuenJ3eDdUY3haejdrSzNyT0VXTm00aDZ4dE12bUJOTk1pcnNncFJualpaM0FKM3U1eTZySkN3SFR0Wm1qbzFjVlFLVnpIdlJ0LU81ZEN3UVVLWC0zTXVXWVFwS1BjUll2N0VGZzBZM2V3WHBRSk94aDdaTFFoN3JkbmlDNnVz?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 71.5,
-     "date_valeur": "2026-12-14"
+     "valeur": 71.54,
+     "date_valeur": "2026-12-15"
     },
     "periodes": {
      "1m": {
       "valeur": 76.94,
       "date_valeur": "2026-11-13",
-      "variation": -7.07,
+      "variation": -7.02,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
-      "valeur": 54.14,
-      "date_valeur": "2025-12-12",
-      "variation": 32.07,
+      "valeur": 54.98,
+      "date_valeur": "2025-12-15",
+      "variation": 30.12,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 51.55,
-      "date_valeur": "2021-12-14",
-      "variation": 38.7,
+      "valeur": 50.83,
+      "date_valeur": "2021-12-15",
+      "variation": 40.74,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -236,28 +236,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 11.56,
-     "date_valeur": "2026-12-14"
+     "valeur": 11.53,
+     "date_valeur": "2026-12-15"
     },
     "periodes": {
      "1m": {
       "valeur": 10.5,
       "date_valeur": "2026-11-13",
-      "variation": 10.1,
+      "variation": 9.81,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 13.01,
-      "date_valeur": "2025-12-12",
-      "variation": -11.15,
+      "valeur": 13.12,
+      "date_valeur": "2025-12-15",
+      "variation": -12.12,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "5a": {
-      "valeur": 5428.4448,
-      "date_valeur": "2021-12-14",
-      "variation": -99.79,
+      "valeur": 5290.4985,
+      "date_valeur": "2021-12-15",
+      "variation": -99.78,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -269,6 +269,16 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "098c5d6fa9a0",
+     "date": "2026-12-16",
+     "titre": "L'action Emeis cède 3 % et efface son gain du 14/12, à 9,4 % sous trois mois",
+     "source": "Idéal Investisseur",
+     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOEVtOXF5cGI4Wkt5SWNjZ2t0Ukx2LUt3cjEyWTFWVmlLWkxaT0FvUHdRWWs1c09GV0ppQlhiUTA5QXZjMWYxNW0zTjJxcDdESFhnMWdzNGU2YndHN2RXOURXNEdwam03cjVBV2NfTGpsc0plT1hYR0c4YU5jM3JqSHpUU2xjb1lEN3dxLU9DWXlKSU9CY2NYMjZyX05ET0hnMnFZdjQ5aGFsY2hkTlU4dzJlZ1ZfS2lFMThQejNTeW8?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "6b64cb71c055",
      "date": "2026-12-15",
@@ -336,16 +346,6 @@
      "source": "Les Echos",
      "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNN2Mwb1QwSkVBampBMTBkSFc2ZmJCaVViODNUcHhhaTZzVXZ1YWZ0YmhSR2luaEx0S3E5bGRncFlkSl9JdU1OWGh2WHY2MEZTR3NzVkVBVkp4cFlLeFBnZXdZNHhxM3NVTVNqeDBIS2Yzb2Z6V2JtV3l3QUZEODVKRll3ZTJqUjlsbE5uWFN5aDhnTGxPNmVPZGFoTzBobVFIRWxIbWdKUFdsRU13TjBsTTlQVmFkVkhUQjcwTzVTOFRaem45d0IzcEUyNDBaclRpdGsyTUJTNHozNFVYWjhCZg?oc=5",
      "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "d9554a210d88",
-     "date": "2026-12-05",
-     "titre": "Orpea Aktie: Aktienkurs, News & Analyse",
-     "source": "AktienCheck.de",
-     "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MaW9RRlBlMjVDbjl5SnhlbVYteFV3TmpVSDRKQ2dfNlR2UnBIQ2ZwRlMyLUNqUjdwLTJqeXlkTGJfVWRGOUk5Y0pnb01iT044TTdr?oc=5",
-     "langue": "de",
      "risque": false,
      "mots_risque": []
     }
@@ -616,27 +616,27 @@
     "bourse": "Nasdaq Stockholm",
     "actuel": {
      "valeur": 146.0,
-     "date_valeur": "2026-12-16"
+     "date_valeur": "2026-12-15"
     },
     "periodes": {
      "1m": {
-      "valeur": 132.3,
-      "date_valeur": "2026-11-16",
-      "variation": 10.36,
+      "valeur": 132.7,
+      "date_valeur": "2026-11-13",
+      "variation": 10.02,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 80.4,
-      "date_valeur": "2025-12-16",
-      "variation": 81.59,
+      "valeur": 80.1,
+      "date_valeur": "2025-12-15",
+      "variation": 82.27,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 33.04,
-      "date_valeur": "2021-12-16",
-      "variation": 341.89,
+      "valeur": 32.84,
+      "date_valeur": "2021-12-15",
+      "variation": 344.58,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -648,6 +648,16 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "5af0fee3a1f3",
+     "date": "2026-12-16",
+     "titre": "Attendo to Move From Mid Cap to Large Cap on 4 January 2027",
+     "source": "TipRanks",
+     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZjdGek5SaTNwQVU2cHY0R1h3RjVOazNpV3JOM2JCc2xPTXc4ZGpLSkdUa2p4bmpKVVJtbHpLOEloaTIxdml3X0RxRUpHTG4yMjl0ZDdmUXBEZkozUGNtbmpLbndRbkJULWg2ME8zR09MVGl3ZmJCZ042Ni00VFY5WkZHRDBqY3BrN2Y2VW1aZGR2ZS10SGU2TGo5SUFMNkVldUIxTU9rZDBxVnpUT3ZwNA?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "e9cb870a648f",
      "date": "2026-12-15",
@@ -714,16 +724,6 @@
      "titre": "Attendo Announces New 40-Place Nursing Home in Kuopio",
      "source": "TipRanks",
      "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQellXUVl6M1U1TkUzamtkWjJ3N3FNSmFtaGJxQ1pjb2RPTFRoT2dWVFZkSVY3ZzRGOUU4ejZScGJubGZPSV9QbWpOWERuSUgxWVlZT0t0V0hfSEdvSXM4V05UN3ZYeU9EWjRZMmlZY2J6V1dEUl8xZ1dZd1dnUW43WlRKWE5pTGtlZGlzSzZVdEI2TTlRUzg3bFZKb1hON201VlQ5SnRsMEI?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "5146d91fe63b",
-     "date": "2026-12-04",
-     "titre": "Attendo Announces December 2026 Nursing Home Opening in Finland",
-     "source": "TipRanks",
-     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlZSTVlRVlV1OUFLMk95a3RuLWpqMWo2czhuSFp4SVVvcHdTbklQeG85SmY5TkdlUXpyNzh5NWhQUEV6TU81b3RTVFNfYzZqSGxmUlpCYTRKLURSY2d1Z3REN1BtaHgweFZ0VGpaenVObE4tZTNBeXdYZE9iS3VsbFpwSGlyT2JhR3B5cERUd2lCa1A5V2FXSm1nclNNTHFOWE4tYWh1WXpibHk5N0F1WWRmSHJzZw?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []
