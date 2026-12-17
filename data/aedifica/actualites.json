@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-17T00:36:22+01:00",
+ "genere_le": "2026-12-17T22:31:24+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -14,13 +14,13 @@
  "synthese": {
   "debut": "2026-06-17",
   "fin": "2026-12-17",
-  "total": 151,
-  "officiels": 16,
+  "total": 152,
+  "officiels": 17,
   "compteurs": {
    "resultats": 17,
    "dividende": 4,
    "cessions": 2,
-   "acquisitions": 37,
+   "acquisitions": 38,
    "financement": 14,
    "locataires": 0,
    "cofinimmo": 13,
@@ -103,25 +103,37 @@
    {
     "mois": "2026-12",
     "libelle": "déc. 26",
-    "total": 24,
-    "officiels": 2,
+    "total": 25,
+    "officiels": 3,
     "par_categorie": {
-     "acquisitions": 4,
+     "acquisitions": 5,
      "financement": 1,
      "autres": 19
     }
    }
   ],
   "derniers_officiels": [
+   "6870a4bc12c2",
    "01b1172e6d33",
    "ec761adfec60",
    "f6a1e479e9cd",
-   "a868c1e40631",
-   "603a8572167b"
+   "a868c1e40631"
   ]
  },
  "synthese_ia": null,
  "articles": [
+  {
+   "id": "6870a4bc12c2",
+   "date": "2026-12-17",
+   "titre": "Aedifica investit 31 millions € dans trois établissements de soins en Allemagne et en Finlande",
+   "source": "Aedifica — communiqué officiel",
+   "lien": "https://aedifica.eu/wp-content/uploads/2026/12/AED_CP2026_FR_BundeTurkuRovaniemi_2026-12-17d_TV.pdf",
+   "langue": "fr",
+   "extrait": "dans 3 établissements de soins en Allemagne et en Finlande - Acquisition1 d’un campus de soins en exploitation à Bünde (Allemagne) et développement « in house » de deux maisons de repos à Turku & Rovaniemi (Finlande) - Investissement total : environ 31 millions € - Rendement moyen pondéré attractif supérieur à 6,5 %…",
+   "officiel": true,
+   "categorie": "acquisitions",
+   "vu_le": "2026-12-17"
+  },
   {
    "id": "063110c1f765",
    "date": "2026-12-14",
@@ -594,8 +606,8 @@
    "id": "46662021944a",
    "date": "2026-11-19",
    "titre": "Rentezwaard hangt boven zorgvastgoedbelegger Aedifica",
-   "source": "Headliner.nl",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeTJhdTFvYWhjaUc5Ql9iQmpRcGZ2R1Q2UmhzQnFnTFJrLWJ1Y19ldkpiUTlseVg3U1ZlSUlTSFMydzluUUI0MjBsa0lWYklrQTFqeXBCVkpCSVI0elhrZm1JNml0Xy1TRVJZR3RXaXdKVUdGM3UzM3NvOFk5ckttYmZTOXA5OXFfWklZekwzSHpIT0pjNDVtVmM0czF6M0dxVHBV?oc=5",
+   "source": "Beursduivel.be",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFhTUGRIZnpKQWxnYjdCTE1nUjJVMGVqMHlvdjFiWXRMbkkzaWg3YzgzQWVpVHdqRGo0d29IN1dHRmEzOHN1anhWNzhrVzhQTUpDYlItNnlQRzhBeS1vVmFrdVJ3S29yX0YyTHVZMW5KNHdwMXhZRUY5S0ZGYjFjYXdLTm5FMFZQOGJaTkNSa0dTTUh0bnFhdmVvNFBhTlItY2t0NE9zd1Y0d0Yx?oc=5",
    "langue": "nl",
    "extrait": "",
    "officiel": false,
@@ -1338,7 +1350,7 @@
    "id": "ef80f4fabbbd",
    "date": "2026-09-02",
    "titre": "Aedifica ziet huurinkomsten forser stijgen dan analisten verwacht hadden",
-   "source": "Made in",
+   "source": "made-in.be",
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlFpakEya2dTci10OFVxZEdDTk5NQi0zOE5WSEVjZ1J0ZW9ZSW9ycFJCQXF0QzBtQ1pOSkQzS2pQYzZmNUlZZHhSN01SMzRNUDE1ZjhGeGZLanJEVmxqcFhzazhSem5GZTAzN183RDYwbXlVYnJWM2dQamQ2eW1DcUVVSTBFRlNBa21zTzc2SVdJaDNTa2sxWnNqNjgxZml1dkJnT1l2VGRaVU5vTVpYTA?oc=5",
    "langue": "nl",
    "extrait": "",
@@ -2341,6 +2353,18 @@
    "officiel": false,
    "categorie": "autres",
    "vu_le": "2026-12-16"
+  },
+  {
+   "id": "0db4397b4ec4",
+   "date": "2026-03-24",
+   "titre": "De beste belegging van Aedifica-CEO Stefaan Gielens",
+   "source": "De Tijd",
+   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uamxtMVhPaXlWOVQyNXVkczJaM0RKX3dTZEFrV0FWZjRuS0pCTVR5dnlibjk1OE1adFhQRUV6WHV5cUd1TExjUUcwcw?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-17"
   },
   {
    "id": "ceac5b1093c1",

@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-17T00:36:35+01:00",
+ "genere_le": "2026-12-17T22:31:43+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -23,27 +23,27 @@
     "bourse": "Euronext Paris",
     "actuel": {
      "valeur": 4.62,
-     "date_valeur": "2026-12-15"
+     "date_valeur": "2026-12-17"
     },
     "periodes": {
      "1m": {
-      "valeur": 3.4,
-      "date_valeur": "2026-11-13",
-      "variation": 35.88,
+      "valeur": 3.326,
+      "date_valeur": "2026-11-17",
+      "variation": 38.91,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 3.586,
-      "date_valeur": "2025-12-15",
-      "variation": 28.83,
+      "valeur": 3.622,
+      "date_valeur": "2025-12-17",
+      "variation": 27.55,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 26.68,
-      "date_valeur": "2021-12-15",
-      "variation": -82.68,
+      "valeur": 27.22,
+      "date_valeur": "2021-12-17",
+      "variation": -83.03,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -56,82 +56,82 @@
    "veille_actualites": true,
    "actualites": [
     {
+     "id": "d665301088cd",
+     "date": "2026-12-17",
+     "titre": "Clariane SE CALL 3.4 01/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeGFaSk0tWmxzS2ljNjZnNjZCUGExSDdXSE9hcXNtUk1UZEVZMXJYRkR1SjViamhYT1kwZDF2X3pHaElHQTc5c0w4ZzluMlBTMUFWV2h6dllTSXZnU3UtWF82YzVuX1hVaFdRTHJyN1ZJM3l4UFlPc0pZRFVwTzU5dHVvV1A5U1NHXzQxRk01TVItSG1Sa3d1VnB1bU44emw2bHBxNXdjQzlRd2dEYk5TU1dfcGdMNWhVZEw4U295NkRnODlUV2FCcV9n?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "723f1cd61852",
+     "date": "2026-12-17",
+     "titre": "Clariane SE PUT 4.9 12/26 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVFhjczhqODFkUmY2OHItUV9YeUpFSnZGT1dZUlZuOVQ3TjUzY0h0UEpsRGFaWnlMWlNlRE5weDE1b1VteWk1SzJKc0FOV09SbTRfTnh4Yi01Q2xjRWNGckZKUl83NzAxMTktUlJQcWljRUYzNFkwaC03U0dlZ3R5Z1ZrbmtldjRDMnVDOFN2dDdyN3A3SG1ENk84WGh1R1U4SnljSHV4Ni1XSFRaREJUUERBckhqMm54SEE4TUlZWHJhV3I3V2RoTmdB?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "0f08467ad15c",
+     "date": "2026-12-17",
+     "titre": "Clariane SE PUT 4.4 01/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbVV6Mlc0UHZIZVEwRXhhaVpZLTkyaEZhMEJ3cnBfMDU4WkhNeExQN01kX3BfMUsyUkg4bjc3Wl9NM295bFYtVFgybF84VWR4QzJtY3pIUTZ4Q3lkTkExN1h4bmd3akNRTFRKWWJDX3VFMEtkRHNwNWF2UkhibG9sRWNVRzFIU3AteEVmU2pMRjRaa2FIODdjV0UxdXhUdnhUWDBKWENGR25ZMjl0NWFKalZVSlZUek9fYmpHcXVnU0hha3VCWE9Gd0h3?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "257a9a1e36c8",
+     "date": "2026-12-17",
+     "titre": "actualites Clariane SE PUT 3 02/27 (100) (KC1N273) - Option | FREX04407968 - Cotation EURONEXT PARIS MONEP",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcXVvZWFNTl9WWk8zWUdNS0VGTnBqOWNLcXY0UkRLbFNnSlFwQ2pseUpaMGVtTmgzb1NvbFlfTkdza0tZanFDR3owV2pWRjJvLUlVa2tYRDdJZWpUQ3VtNjNsRnlYSGdWX2s1OHV6RmxCVFZobmVJa29DRjhQWGtpbXNXOUdqbmw2cloydHp4WEFPSm1xNW5qb0NYS2tLaG5acEVrclRzNlVvelRfbVVqa3E3Z0lvY1RUZW5YalAzWXVLWU1hcE0w?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "d1011c6e1922",
+     "date": "2026-12-17",
+     "titre": "actualites Clariane SE CALL 8 09/27 (100) (KC1I278) - Option | FREX04432685 - Cotation EURONEXT PARIS MONEP",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNXBPZ296bHBRVmZxeW9sSEJnVWpFSjhMbVd4d3VwalpLQTdzZGYtcUtwcUhmLTlJSzRWNUdibmlvZl9vSXhMZHE5b0lMbUlpQVMyWmR6cjVSbmU1N1ZFdEhSY09ydlR5a2g2R2lSTVQ0am5OdDRsY1hmWnVXNVFuaF9RZFZJWjhOSWRnRllGRG53SWY1OTUweloyUDhLcGpTVU1rS0dXNEpDUzU3dmtGT2hQMmlybWFmYXhGbUxjdXBCelc1U1Zz?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "7726b6a5922a",
+     "date": "2026-12-17",
+     "titre": "Clariane SE PUT 2 01/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaUpsZGI0SkVxVjZmekRURVQ1b2pnNnZ1VWc4Z0dTRXdFdXQyNUFIZE1DZUViRzhseW4tUXFXY2NvSjk4WG51aGJrTnQzNmw5b2dJa21ZNmVpYl9oUVZDUnl4SFVwejJJYzFvbDM1WkhLaEVyeURvbUY2U1lnLXdYcFZHbjdkWmQxdU85bEJEMm5WaFE0bXhhVVAwaWFsTU1raFlNT19yc3A2R3gyY21uUEtXN0dhYmxkNE9iY3Jfd3FubU5mNU80?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "6cfc4e398985",
+     "date": "2026-12-17",
+     "titre": "Clariane SE CALL 0.4 06/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVENDa0VQZFdkUm9nT1p2QUtBUHh1ZDM4UENieTZ4WVJNMUFnNi04MFBhTXVKbmZDbF85VXUtVmZhTDBZbGdLejVOMUNod25IX082dDVGRnkzZDJvNXNNR0ZFUWppRFVCY1NkVnpRSDAwcHZSNk9rQ0J6ZVktQTU4Tm1CV3NHTG5RWDFKamswT3VRMUVSV2pzSGlaSGl3TmQ3ZDBUVXdocFM4YjBxMEg0LWFxaFlabFVWWkVNTGROeXY2QW5TUjhpY0hn?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "4559ed7652ea",
      "date": "2026-12-16",
      "titre": "Beitragssatz bleibt bei 3,6 %, Kinderlose zahlen mehr: Was heißt das für Clariane Aktie und Pflegeheimbetreiber?",
      "source": "AktienCheck.de",
      "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb3lhWFZLRHctN3EtSzlKQ1J4Q2c1SlU1djRHTUhnLWVjOEdTVFZRWHlwT05pN0x5WGlLMlJfbmpaYllyaDBKVDJ2RWViRkNacGRJeDNVUFBLekp0UV9nMDJRSEpmX1Q5Q3dLRlNkWFNkSS1OWTREeEFnS085d3RuWkVTc1BaTXRFTjkzb0FFdUVVbnJ6dl9pcTNxSUFKX2d5R0ZfSF9B?oc=5",
      "langue": "de",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "1d9f56ddeb98",
-     "date": "2026-12-16",
-     "titre": "Clariane SE CALL 1.6 01/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdE5CVXl5MjdHc193RV95NVNIRzJuN1NqY1U0Q1REbExqMUF0SWFqbUtibVFzSTgyZmZTNndNa0VSX3VRZHNCSjZNZ0cxcXRfazJEbnRXR3BBX3owMkZPWTVoNDNDVlpkeU8zbmFEeExEZXhrcWxfWDcyTC04a0JfbS0yNUxDT3cwWU1wbTRXbjhKcjBxdTFpaTlWOEhKLU1WTTBEQ0lzZ3FpRlBmOEdJSFNJTnFQODloSWRQaFgwU0x4Y1Q4YVdwOWl3?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "8924136c0a96",
-     "date": "2026-12-16",
-     "titre": "Clariane SE PUT 0.6 06/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeThCZHp4dlFsOTVlVVZfWGttWGRBODVYdUpGZm14d20yNzAyeHlvSDVGNTMyYkZ3dGh2cDA0d3dKZU9jMWN6UUpiaE53RzlXN3NINXRHZU95aFhzR1BHSFluVWd4VG9nV0JycHZoVXFJUGxERWczNEF4Mm5tNkhqRmptbVp2c3FQbWFSMWtRdFNvUnFOZzUzX1pnRy02aDNyUnR2dlBXY2tvVmN6UzVDdnhlUWRsQlU0OTdNdGRjUjBBbXpUSElkZ0R3?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "c0c14d11e73e",
-     "date": "2026-12-16",
-     "titre": "Clariane SE CALL 4.5 01/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWEhOSjlUSC1NVnpuVDZ5dmZicV9STWVnY0paRkVDMVNmMzk5QlhPbkY5ZVdoOTFOR2NNYzNld00xUFdwSTFWWkF5SGhBRnN2UVZfcHJuc0Z4VkkxLVk3OUZmZ0FpeVNTZF9mNEhHX09hUEFWU01UajUtam94OTZYQkhlOGtuYTJfS0VEbXBYdFlEVjhUc2pEbkk2bUtYV0ZBUXdIbmFveWp1STlfN044SnUtRGQ4Rm1lNlRsaERNamdxTW55YnB1a1ZR?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "3c832de665f9",
-     "date": "2026-12-16",
-     "titre": "Clariane SE PUT 0.4 06/27 (100) (KC1R270.4) - Cours Option | FREX04240914 - Cotation EURONEXT PARIS MONEP",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV3lFVkVJOFdhQzB2UDNXdTVBUXBuZ1JtVUNLOWxZcjdWMWNLZXpyVTlLZk96OXpBNkxRZkxzZFdXWkZ0SHc2cG9Za1pYRTJobW1kRkxvVkphVnNzWkFQU2d5b3BwQVNvSXFkZGg2bk9WbnpfaXdTc2dkcThHRU1mNXc5Q0ZqYVJwZ24zWk5pSFBhSWdhUzluQ2VPVWYta1Z0VmY0S0hjQUpmRXlweUtmcXZ2azdWR0txdVEzUk9NQjM5bDVO?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "5384d9cca079",
-     "date": "2026-12-16",
-     "titre": "Clariane SE PUT 2.2 03/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNERwN3ByTV9JWThqa21PYktGa3E5N2RsQlNTelUxUjhZUVJFbWpNMlVNSEJ0Z2FwOGxKSW1MNkhxWktGbFdwcU4xUE42N0JPWnlxc0tEUEo3Vi01dXdaNV9oWGZDLXBZSWM3TW5YZUVlbWItM2pGZ2pqQlZmUm5ELXF1Y0FGUkdhUEFzR2c4RE10ZGVGX3VsMERMSHV4Sl93YjloY05fSmNvaTNQNnhmcnc2Mll2WnNjUjdhcjlMa0NBeGhIWTc2MnhR?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "132ecab5dc4e",
-     "date": "2026-12-16",
-     "titre": "Clariane SE PUT 3.1 01/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMWlYR2VyRWpnLUY0V0dyWEg2a1YwM096ZEl3LWoycUtCNXl5SzR0d25UaDJUSzNFbFA4MS12Ql9ZUG1mV1FTSjBhRTFWQk9iT1d4RWlWWGI0bFhLV2o4MGtBVmlLc2hOYk1ZRnBjWV9jcnNxRzcyZV95M3k1Q1huQnk3djZHdEVVQVA3eGlmTEg4VTNTNTBqRUtnYjcyOFlIY2ZwTkF3ZjI2QWZmWkV4ZUxXbjM3Y3UwdzhucVc3M2ZpaURsRHhobXZR?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "8a276eec7e66",
-     "date": "2026-12-16",
-     "titre": "Clariane SE PUT 3 02/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQlZuU1VxeDJ1cHRvS1owR3ZZTUJ5VjRMeEFLWVhOc2wxczgwam9rdmZOY1ZpTzkzQ3BIUDNGTGwtMDFBRVVfdDBuenJ3eDdUY3haejdrSzNyT0VXTm00aDZ4dE12bUJOTk1pcnNncFJualpaM0FKM3U1eTZySkN3SFR0Wm1qbzFjVlFLVnpIdlJ0LU81ZEN3UVVLWC0zTXVXWVFwS1BjUll2N0VGZzBZM2V3WHBRSk94aDdaTFFoN3JkbmlDNnVz?oc=5",
-     "langue": "fr",
      "risque": false,
      "mots_risque": []
     }
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 71.54,
-     "date_valeur": "2026-12-15"
+     "valeur": 69.52,
+     "date_valeur": "2026-12-17"
     },
     "periodes": {
      "1m": {
-      "valeur": 76.94,
-      "date_valeur": "2026-11-13",
-      "variation": -7.02,
+      "valeur": 76.04,
+      "date_valeur": "2026-11-17",
+      "variation": -8.57,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
-      "valeur": 54.98,
-      "date_valeur": "2025-12-15",
-      "variation": 30.12,
+      "valeur": 55.58,
+      "date_valeur": "2025-12-17",
+      "variation": 25.08,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 50.83,
-      "date_valeur": "2021-12-15",
-      "variation": 40.74,
+      "valeur": 53.16,
+      "date_valeur": "2021-12-17",
+      "variation": 30.78,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -236,28 +236,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 11.53,
-     "date_valeur": "2026-12-15"
+     "valeur": 11.12,
+     "date_valeur": "2026-12-17"
     },
     "periodes": {
      "1m": {
-      "valeur": 10.5,
-      "date_valeur": "2026-11-13",
-      "variation": 9.81,
+      "valeur": 10.11,
+      "date_valeur": "2026-11-17",
+      "variation": 9.99,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 13.12,
-      "date_valeur": "2025-12-15",
-      "variation": -12.12,
+      "valeur": 12.39,
+      "date_valeur": "2025-12-17",
+      "variation": -10.25,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "5a": {
-      "valeur": 5290.4985,
-      "date_valeur": "2021-12-15",
-      "variation": -99.78,
+      "valeur": 5533.1821,
+      "date_valeur": "2021-12-17",
+      "variation": -99.8,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -615,28 +615,28 @@
     "devise": "SEK",
     "bourse": "Nasdaq Stockholm",
     "actuel": {
-     "valeur": 146.0,
-     "date_valeur": "2026-12-15"
+     "valeur": 148.5,
+     "date_valeur": "2026-12-17"
     },
     "periodes": {
      "1m": {
-      "valeur": 132.7,
-      "date_valeur": "2026-11-13",
-      "variation": 10.02,
+      "valeur": 131.9,
+      "date_valeur": "2026-11-17",
+      "variation": 12.59,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
       "valeur": 80.1,
-      "date_valeur": "2025-12-15",
-      "variation": 82.27,
+      "date_valeur": "2025-12-17",
+      "variation": 85.39,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 32.84,
-      "date_valeur": "2021-12-15",
-      "variation": 344.58,
+      "valeur": 34.3,
+      "date_valeur": "2021-12-17",
+      "variation": 332.94,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -654,6 +654,16 @@
      "titre": "Attendo to Move From Mid Cap to Large Cap on 4 January 2027",
      "source": "TipRanks",
      "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZjdGek5SaTNwQVU2cHY0R1h3RjVOazNpV3JOM2JCc2xPTXc4ZGpLSkdUa2p4bmpKVVJtbHpLOEloaTIxdml3X0RxRUpHTG4yMjl0ZDdmUXBEZkozUGNtbmpLbndRbkJULWg2ME8zR09MVGl3ZmJCZ042Ni00VFY5WkZHRDBqY3BrN2Y2VW1aZGR2ZS10SGU2TGo5SUFMNkVldUIxTU9rZDBxVnpUT3ZwNA?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "eb3d4b352930",
+     "date": "2026-12-16",
+     "titre": "Attendo : advances to Nasdaq Stockholm's Large Cap segment",
+     "source": "www.marketscreener.com",
+     "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNcU0wdWIxNmNhSGRqcmZvQkthZkdFVFdNU1JXS1A2UC16V3dvRmZhOW11X2pjejRkUm5DY0J4SEFwd2VHVk1rdFZ1UUJqTHlDczlZSUhWZmY4TE9MbTJfbnBVem5XaXZKV3lrNXVqY3dpbkV3WHBjSDhWbUJaeUpCZXRkTWNLOWFKQ0dRT3BZdmsySkxIWTI0bVRjOE5GOFM3NHB5c2p1QzBYZHBhMTZqWkJmQ0Z5SXFmOUlNZExpejV1b3pORmRoZlhZYlZlTHBLN0lqQ2J2YVVmMnBsU0tiNXFseEk5UWxkNDZMRjUyR2lZa0Z2QldablU1ajJPRFFyeWpoNVE4Z3k1NmFWN19nWDdhQ09RdVgxZGY3Tw?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []
@@ -714,16 +724,6 @@
      "titre": "Attendo to Launch Finnish Nursing Home in Early 2027",
      "source": "www.marketscreener.com",
      "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkxOdG11Rzc0bzRXakZNUjB2d0ZXOTVBVHZ0YXJmMUZNLXo3blR4NXlKLTNma0dGcF85UHZhZnJ0dXlIYV9LS3oyMm9uNFdsWGY0QlA5aTZIcTJHai1Salc3RUNLOHJfakRXWUszczlPMkxhMjJmQm1DWEdTNkNUckRENXo3U2F3V3hEOTBxVHZsV3dUOHNoRk0tZERCVjNDVVJYY0VQYzg?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "ca34c7b470e7",
-     "date": "2026-12-07",
-     "titre": "Attendo Announces New 40-Place Nursing Home in Kuopio",
-     "source": "TipRanks",
-     "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQellXUVl6M1U1TkUzamtkWjJ3N3FNSmFtaGJxQ1pjb2RPTFRoT2dWVFZkSVY3ZzRGOUU4ejZScGJubGZPSV9QbWpOWERuSUgxWVlZT0t0V0hfSEdvSXM4V05UN3ZYeU9EWjRZMmlZY2J6V1dEUl8xZ1dZd1dnUW43WlRKWE5pTGtlZGlzSzZVdEI2TTlRUzg3bFZKb1hON201VlQ5SnRsMEI?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []
