@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-17T22:31:24+01:00",
+ "genere_le": "2026-12-18T22:19:51+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -12,15 +12,15 @@
   "autres": "Autres"
  },
  "synthese": {
-  "debut": "2026-06-17",
-  "fin": "2026-12-17",
-  "total": 152,
+  "debut": "2026-06-18",
+  "fin": "2026-12-18",
+  "total": 153,
   "officiels": 17,
   "compteurs": {
    "resultats": 17,
    "dividende": 4,
    "cessions": 2,
-   "acquisitions": 38,
+   "acquisitions": 39,
    "financement": 14,
    "locataires": 0,
    "cofinimmo": 13,
@@ -103,10 +103,10 @@
    {
     "mois": "2026-12",
     "libelle": "déc. 26",
-    "total": 25,
+    "total": 26,
     "officiels": 3,
     "par_categorie": {
-     "acquisitions": 5,
+     "acquisitions": 6,
      "financement": 1,
      "autres": 19
     }
@@ -122,6 +122,18 @@
  },
  "synthese_ia": null,
  "articles": [
+  {
+   "id": "01ac053efebe",
+   "date": "2026-12-18",
+   "titre": "Aedifica investeert in drie zorglocaties in Duitsland en Finland",
+   "source": "Beursduivel.be",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQUpRdWxGNkJDOEc3ZUlIVmxPNE04WUJHYVFkY0QtTk05YU5XWVc2Q1hIc0ZBanhENVowTDBqSXlJVXpkbDNhaGV2OGZWdUp6MEFXQUU0cE1HeEk4VDN2akUwS053WEtnajljLXRBTmJ6SnlRUEFGcXU5N1VQbXZZdDRJSndWbVJHTE9xOGtzU3RMREd2UlhMM2FDb3Z6bHRLVlZzWlYxUFZET2YtVHBr?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "acquisitions",
+   "vu_le": "2026-12-18"
+  },
   {
    "id": "6870a4bc12c2",
    "date": "2026-12-17",
@@ -186,8 +198,8 @@
    "id": "ea0670f0b012",
    "date": "2026-12-08",
    "titre": "Aedifica finalise son projet de centre anticancéreux en Irlande",
-   "source": "Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVRZY0FiNkJSbTFkQk9qR1Q1QjJ2LWwxVjl3XzB0bENKQXltemdEdC1FT05jSVpXTXBTYUJ5U1NaVFNrXzl1ZC16UDNDeE9OY0hyaDJuRVZtZDdqUzI3RE9RdUhYVHNYZVFPcE9tLXJQc1cyV1JrdzRxSjFBMDZfSndnTUp4SGZCTUNtRU43Rjc2ckt2ZzhIUDhtN0RNclp1QS1NTlJYejhNTjZzZjk2V213ZWM3Z1RmMjlTRnN0U2I?oc=5",
+   "source": "Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZU5sWUdSaTR0M3N2WGI2cnpQS1lUX19weFFIVlZNZjRiZ1Z4R19yMnBNN21BTm50OWN1UmwxVDlMUFNnQ0NjRG5NUGxnWGlOQk9RcWFzZlo3anZlZXpqeXpoZjZ3N0tGSlVFS1d0NEpXVUlUNDE5RTN4cnpkbkVCN0tYYWtxZ3lVRVNfQmxuN2JETkRnRi1yc2dkSmJCTHVMYnN3OTR3UWQ2S245WlQ0b3hTUEh1cERuOGhCcU1BUHEzdw?oc=5",
    "langue": "fr",
    "extrait": "",
    "officiel": false,
@@ -222,8 +234,8 @@
    "id": "c0f8946ba851",
    "date": "2026-12-08",
    "titre": "Aedifica completes Cancer Centre in Limerick and progresses on two other development projects",
-   "source": "The Manila Times",
-   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPem03aExORHZxOVZGYk13UGVnSEp3S1JyblRBWHNsNlJZUWpSWGpLaDBCU2VUU3g0bUZpQ3hleG1EYmU0anZUNmcxZ252dmlGOElqREhJS0JsM0hzZnVwcjF4TmdqSzhuWFkxTEdNM0JVTmRGRTdyX0l0S1paWHFWN0hSNmhwdVRCbFl2Wm1HRnlPcGNpR2pqUWVZaFdreXdEX1BFYmVIY2N6VU9IOGk5N3pFRi1KbDhYdW5kWW9fX0cxcXlTd2J2d2pWeHVvcTlBUGY0SUt0dDRuTmZ5d1dDd1UwNHhtNWhWZl83MXJnY1BKMVNxM2R1VUZ6d9IBgAJBVV95cUxOdjEyMEdKSzUzX2J2VUdua0QwOGlBVkZHdUhLZ2tQN2U2Y0RvaVBSS3laNGdlX2lRdC1TclhWY1VRU2doQk5QVTF1RkF1RnoxTnVJLUxqeEZRY2MxQjVrRVlINXFkNUNzNmZxd0dyUldTOGttWGxLZXJJR0t4Vm5TS0xmM0R2ZUVsVElkV2ZaM1dmWFlUM3ZVOEY3ZGJ0WU5mOU5tRDYyNkNTbUxxN2ZEam5CUnlRdF8xd2RrQTBNMkYwMlQwa1V3NXpxM05GS1NZM1h6WHYxdmg4UlVzUlNqZG9RRGs0VkZOcDRRSm1iQkl6cjVYR0ZUOHZySjBxMnJW?oc=5",
+   "source": "GlobeNewswire",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZVpDWkx1SUk3dVBOS09iQS15SjFGWkNNZ0Z5Q0VsVGpOcVU5ZXIzS2JaS0VvQUhLSjVJdkNWa0xyems3dzJBVVNRRUdFT1lRSkFsOTJHaUQ2OVBuTmNod1hEV2pFcGhoWmtLeTZ6cjlscFBrZktFbnp1ZGd2NHJrV2hVTW9wV0NZbm5kU0ZZUGJzdmJRcjNiRUtmYnRTSEw5ZGw2UEpfOHpXcHZJOEVXV0p2bXlIWWVvNzRZZG90OGl0X0ZQRWh0Z0lEbnBBZ0QwbHk4MjZwd1ZvRWlDSzRvR1d6NnlxUk96dm9xVGdXRVpUR1RiaWs1Uw?oc=5",
    "langue": "en",
    "extrait": "",
    "officiel": false,
@@ -3246,7 +3258,7 @@
    "id": "d9d4ac620d1b",
    "date": "2025-10-28",
    "titre": "Aedifica zal voor fusie met Cofinimmo 300 miljoen euro zorgvastgoed in België verkopen",
-   "source": "Made in",
+   "source": "made-in.be",
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc3Z3TFhTaU9VdEktYUt6eDRGLUE3SEwyQWdzNzk2Rm5nZkxzUW1KTjVUUVYxYjdJTzdrbFlHVllIa2JIWEhzQ09iRVFFTG01MWxlWmZwa25BWkhIR0c4cllnT3BwN0tza2FsUS15eGhqSjBMaE1wMHRsY0NWci1zOXB4RjhQemZaOHlnRmhjWjdERlgzVjJ5Y3ZlNUtUTUdaS0VNYjhfakFUaWFQREt4bUJIRjQ1ckFQZ05ReFpZb2ZvSFk?oc=5",
    "langue": "nl",
    "extrait": "",
