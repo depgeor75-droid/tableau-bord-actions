@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-18T22:20:03+01:00",
+ "genere_le": "2026-12-22T00:50:18+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -55,6 +55,16 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "1363af631805",
+     "date": "2026-12-19",
+     "titre": "Korian Deutschland bekommt eine neue Finanzchefin",
+     "source": "Care vor9",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZGJWYXMzdDZHNEtSMG4yZ1c4QVZRZFN2MW1nSmpIeUVNN2lMU2JFaVRYQXdaN3d6TXEtX0xwbG9YZFVIZFZJR3RUaGNkYVpGOHVhdFQ5anBTNXVnaEtza1JwNFFkZzctdG5qd29GMHZTTmF5R19xR1pUUXhNLU9OVkFTT0REOUE?oc=5",
+     "langue": "de",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "c5ff4bebbd4f",
      "date": "2026-12-18",
@@ -116,21 +126,11 @@
      "mots_risque": []
     },
     {
-     "id": "d665301088cd",
-     "date": "2026-12-17",
-     "titre": "Clariane SE CALL 3.4 01/27 (100)",
+     "id": "ff5334006385",
+     "date": "2026-12-18",
+     "titre": "Clariane SE PUT 1.6 01/27 (100) (KC1M271.6) - Cours Option | FREX04230691 - Cotation EURONEXT PARIS MONEP",
      "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeGFaSk0tWmxzS2ljNjZnNjZCUGExSDdXSE9hcXNtUk1UZEVZMXJYRkR1SjViamhYT1kwZDF2X3pHaElHQTc5c0w4ZzluMlBTMUFWV2h6dllTSXZnU3UtWF82YzVuX1hVaFdRTHJyN1ZJM3l4UFlPc0pZRFVwTzU5dHVvV1A5U1NHXzQxRk01TVItSG1Sa3d1VnB1bU44emw2bHBxNXdjQzlRd2dEYk5TU1dfcGdMNWhVZEw4U295NkRnODlUV2FCcV9n?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "723f1cd61852",
-     "date": "2026-12-17",
-     "titre": "Clariane SE PUT 4.9 12/26 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVFhjczhqODFkUmY2OHItUV9YeUpFSnZGT1dZUlZuOVQ3TjUzY0h0UEpsRGFaWnlMWlNlRE5weDE1b1VteWk1SzJKc0FOV09SbTRfTnh4Yi01Q2xjRWNGckZKUl83NzAxMTktUlJQcWljRUYzNFkwaC03U0dlZ3R5Z1ZrbmtldjRDMnVDOFN2dDdyN3A3SG1ENk84WGh1R1U4SnljSHV4Ni1XSFRaREJUUERBckhqMm54SEE4TUlZWHJhV3I3V2RoTmdB?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdHJoV0FTQ3RQSTJ4ZjU0RWJKOVlDUjhreTFhc0RJSzJ0Q1owc0pyQzQ4LTF6bVVVYUoyNXVJMExRNTdoMC05cHgyVDY5T3B4NjRoM0FYRzd1WGJ4STkwZjdfeE1Vbl9TeDhCMWVFNjI0Rjk5SmtCX21ISnVyYk9jaFpTMi1peThuV3dNaUJ0dUV0Q3lKazFCMXJqUUhTV21kVTZOaXFkOTlXcU5SS1c5VUwxNTRmRGJvOWZKUm1OTGRkSVA0?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
@@ -280,6 +280,16 @@
      "mots_risque": []
     },
     {
+     "id": "e408ddc7756c",
+     "date": "2026-12-18",
+     "titre": "Action EMEIS | Cours EMEIS Bourse Euronext Paris",
+     "source": "Zonebourse",
+     "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9heFZCczNOYnVIQ2tsbmRQYUdQUUlyM2JOa25oeXBCZ25RVW53SjB5ZHpPQVlOTExsTDFnbHl2eTQ3akVEWkxvaUdyY0N4QzNhODRSZWpGWV9pUzdtNGFsaw?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "098c5d6fa9a0",
      "date": "2026-12-16",
      "titre": "L'action Emeis cède 3 % et efface son gain du 14/12, à 9,4 % sous trois mois",
@@ -335,16 +345,6 @@
      "titre": "EMEIS: Graphique de cours statique | EMEIS | FR001400NLM4",
      "source": "Zonebourse",
      "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51Y0Q2Um85WWpvVThHU3pQM0Yzd0ZpVzN3UnJQRWN1SU14WkJibFVLb0c3S1FBdExGX3l5NndYektTcjVMV1BjbTlRT1RvZk1zRkhzdktQTUhRQzFxeDdjRDBRYTZZNldCMVRqN2dEeWMzUjAydm04?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "774107b49ad2",
-     "date": "2026-12-08",
-     "titre": "L'action Emeis rebondit de 3,5 % mais cède encore 12,9 % sur trois mois",
-     "source": "Idéal Investisseur",
-     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ0RrVnIyZ3BGdnY2U180OEdrRVh5TEU0NFBGbVFCM1hCUUE4NkxZQmwwY3BtY3dzNmpjd0hkdmg2TmQzY2xwVVBiUzhzQzAtVHRDWjZ6ajViVFdFa0Exd19XN2pDd1AzTDV5eGM4WldJQWduMlJYTWlyWDRHNGRkYXF1TlluR1M5aWJkX0NYQjVXeTNiamhqaGhUUThNZTRYQVVxZk5VOVJsaUtqT2xRWkJkWnkxNkh0cWR3?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
@@ -450,6 +450,16 @@
      "mots_risque": []
     },
     {
+     "id": "b380ee6ba7ec",
+     "date": "2026-12-09",
+     "titre": "Emploi dans le grand âge : DomusVi et France Travail à Marseille",
+     "source": "Presse Agence",
+     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdHVFSl9TSlgtM2tsVDVua2RiVmlybE5uSTFXU0t1ZWVqeGt6NXhmYmR4R3FGS19xMjVlMXM5Y2FTd3hha2Rrc0NMb0FyWURCOHdvQWRPblBReVFmTjhQOXJqQUcyR19jUHQ3bWczYWZSdC11OVAyLW51MzVlMHUwZFdvMHpRX19VcXBxTzI1U0NBdXNSc3R5RWVxcHZWUkJWYW9PZkZnSlpjcERiLWR1eGNMcWtEQmYwRnltUUYxb1RLZw?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "e7e7484b0416",
      "date": "2026-11-10",
      "titre": "Avec « À l’Ehpad ! », DomusVi donne la parole aux aînés face aux politiques",
@@ -485,16 +495,6 @@
      "titre": "Emploi dans le grand âge : DomusVi et France Travail à Marseille",
      "source": "Presse Agence",
      "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdHVFSl9TSlgtM2tsVDVua2RiVmlybE5uSTFXU0t1ZWVqeGt6NXhmYmR4R3FGS19xMjVlMXM5Y2FTd3hha2Rrc0NMb0FyWURCOHdvQWRPblBReVFmTjhQOXJqQUcyR19jUHQ3bWczYWZSdC11OVAyLW51MzVlMHUwZFdvMHpRX19VcXBxTzI1U0NBdXNSc3R5RWVxcHZWUkJWYW9PZkZnSlpjcERiLWR1eGNMcWtEQmYwRnltUUYxb1RLZw?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "688ce4d2f912",
-     "date": "2026-10-17",
-     "titre": "DomusVi prolonge la durée de vie de sa dette",
-     "source": "CFNEWS",
-     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNU1VajdXQ2tyQUJGWWpQc2ZuZnBabFFEb3lCMW1vblpRR2NlMlJoc1RWcmZta1RablRmdEx3Um1MLVN0WGs4TzQ4VjFSZ0djNV8zMlF6em9aNEhkZUY4a2dkbE9fbVR1RXFJZFVMVGt6b291NE5ZVm1CbVQ1WmtyeDZNUGtZenFxRDVpQkgyUmZfbEs5aFRTQ3Q1WW9kc0x3NlVjcjd0LUcyNFlSLWtlVTE3RXNTdw?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
@@ -598,7 +598,28 @@
    "note": "A repris en juillet 2026 l'exploitation du campus Klein Veldekens (auparavant Armonea) : 18 sites depuis lors.",
    "cours": null,
    "veille_actualites": true,
-   "actualites": [],
+   "actualites": [
+    {
+     "id": "898de0e98ce4",
+     "date": "2026-12-21",
+     "titre": "Apothekers krijgen grotere rol in medicatiezorg bij Vulpia",
+     "source": "Artsenkrant",
+     "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rUW5LOG1fV0ZISUxtaHM0dEdQUzczMnZsV3BYUmJnMjd0Z2g1ZFVDT01uaERTZGppZTBQdUJwVW5ScnhMSURuRlZNcFAzb0dpSlF1cmJOTFRTdHJjTVV0RGc3Yw?oc=5",
+     "langue": "nl",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "50f66ffeab5b",
+     "date": "2026-12-21",
+     "titre": "Maisons de repos : Vulpia confie davantage de responsabilités aux pharmaciens de Multipharma",
+     "source": "Artsenkrant",
+     "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1X1hPX1Y3aUpFTkY3ZGwxa05fdUVGLXdhQ2g1VzIwWW16Ymt4ckNmNjhxcHd3R0pJYmZfZjl5bzcwVDUtZ19xem9MUzdPclE2Si1ndXk0TXRnQVlfSDM2X3lIUjNHaWY3R3B1WA?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    }
+   ],
    "alerte": null
   },
   {
@@ -649,11 +670,31 @@
    "veille_actualites": true,
    "actualites": [
     {
+     "id": "effecdfe60b1",
+     "date": "2026-12-21",
+     "titre": "Attendo Plans 50-place Nursing Home in Finland",
+     "source": "www.marketscreener.com",
+     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOHN4RzN4bUxIR0J5c19pbDRNSV9yaW9GNUYyaE1UQ2FyakNzQ0VpQnpXdUp2dkN0ZDN4dXZLZmZuTE9EVXYtRWluUnpRVFlFTkNTSlh5eXlqS1A5SWI1OFR3d3hRcy1jeVlwX0R4QzlWTUZvbE1SWFR5Y1UySnM5NXA3SDFmdnM1OWU5WnBkMVU5YmJtbXBBMkZ5Zm0tdno5?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "4a369da74f42",
      "date": "2026-12-18",
      "titre": "SEB raises price target for Attendo to SEK 150 (137), reiterates hold",
      "source": "www.marketscreener.com",
      "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPRGRfZnRBU3Y4NEFOUFBFTE44aFRBX0tnZkRTX0d2QWpNV2w4bVA3TmlCVXZsclhUMk9VMEViTy1nMHlndzZfN3JqY1JNeGI5cy13cWRUY185ZEVNV2tBMU80eFd6d21FQ3Awdy1NcmZ1cWlURTVnSUxoSmdRV05EVDZGZlp2RXNLWjlKUGJpNEw2MkRjTVUzNHRwZ0RNa0c5OXlydGpoQ3VrMk9RLXYxY0VFUUNpbVAxTE5Kb1JIR0FCVjVQblBmQU9kMVNkOFdKekw0bjN2bVMwTER5Ui1zbVZXd1JTZTBDUUJCbEQ2cDFpRlZPZk5TSWRvaGV5NkJ3V3g4S2xGSGpKOFFZT2ZvcGU3N1JXQlFvZi1OTmRJRzJDS0JzeWdRQVJB?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "25d709b6d620",
+     "date": "2026-12-18",
+     "titre": "Attendo Climate Targets Approved by SBTi; Own Operations and Purchased-Energy Emissions Fell 57% in 2025 vs. 2024 Base Year",
+     "source": "TipRanks",
+     "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVkdhN1hReGl5RklyTzJpLXNfZW5YWXhUNU1MVmJRaGprelVHb0VIbVllYWUzbUVUYlBpRjl2cjFIRmlxR1BwbEJDT09BM3hIbXZCcGx4Ykp5Q2xRc2NuemVqbkphVE5BQVVYTnFtTndndnpaLVF1SFktcWxsMHpfNlA5ZnBpLWhERTNWRFg0RDVka1pjeDhlQUk0YTVOMmVXcVZmVmtObXYzVEhSOTltaTU5X19BSjdEWUo1OGY1SHJtRHkzVVdnT2lWWWd1aDFkNmt6dW1ndGFiejR3YjNzd3pMOVY1TjEtci1CeDRDOGNhX3hWODNMN3NrNjAyMVNfN3c?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []
@@ -704,26 +745,6 @@
      "titre": "Petpooja Payroll Rebrands as Attendo, Marking the Next Phase of Its Workforce Management Journey",
      "source": "ANI News",
      "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNM3pNNjg2ck9mSmpBdkc2SVRDQ01HUUJLSFBoSkRFR2VTYW5nZmptRzhrMEtxNG41aGI1VERwQjhZalRXd0hRNVN5T0JmQkhoakdtbU5iUWEzU1dlZDRQX3YzaDZUUHVEUlZCZlVqRnZnbUZKWVNSdEg4R2VxXzYtM3ZwSFhwS1lfVWlRTkhZTWdVSlZDSjhSLUVVZy1WbE1rX3ZiaHMtR2NxNGk2OUN0RDYybXE4UEZadmhzT2ZqLW8zQlNlUS12UE9wWHhZbnNqMjNhQllZUEZaQ1dUSzBlNHJOaTBGV2Fk0gHoAUFVX3lxTE0zek02ODZyT2ZKakF2RzZJVENDTUdRQktIUGhKREVHZVNhbmdmam1HOGswS3E0bjVoYjVURHBCOFlqVFd3SFE1U3lPQmZCSGhqR21tTmJRYTNTV2VkNFBfdjNoNlRQdURSVkJmVWpGdmdtRkpZU1J0SDhHZXFfNi0zdnBIWHBLWV9VaVFOSFlNZ1VKVkNKOFItRVVnLVZsTWtfdmJocy1HY3E0aTY5Q3RENjJtcThQRlp2aHNPZmotbzNCU2VRLXZQT3BYeFluc2oyM2FCWVlQRlpDV1RLMGU0ck5pMEZXYWQ?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "6205a4bcc7db",
-     "date": "2026-12-08",
-     "titre": "Attendo : Repurchases of shares during week 49, 2026",
-     "source": "www.marketscreener.com",
-     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSi0xOGlwWTZzRjNYbmc4LWVpZkVqc3dqcTM3dXNPN3FWME5EOXdrakZNMDdDN0VId3huSGVHTHRpYmVCTXliVnlqOHFOQldYXzhrNHk1azRQdTk0VF92OHN4Z0pyNWlhSGd5eXZja3hBU21FWWRhRHdYZFdQbzZYUHVPY0VHa2FOTFFVdWJtZlVpQV8tZnFXR3ZiY3hBN1FlN3dKTw?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "25649b9ca60c",
-     "date": "2026-12-08",
-     "titre": "Attendo Repurchases 225,000 Shares in Week 49",
-     "source": "TipRanks",
-     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEFmRXFJVzNvUkFNNUZ2a2pxZV9sVW4tdUN1U0tRSS15MTF0Rk1TOXBOY3VnT0R1R0hiYzAzZVFXSk9GNzBtZTZ6YjJmN0tncnNNdmdOdTVTUHUxQkdIb3Qxd3JvMmNyNUI4eEhfQVY3cmVRVmVYYnQ2RmUwMUo1NGNmdk1wX0JKakxUOEMzNmRXam1jTkVOb2RiZFg?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []
