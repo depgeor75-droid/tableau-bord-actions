@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-22T00:50:18+01:00",
+ "genere_le": "2026-12-22T23:31:09+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -22,28 +22,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 4.62,
-     "date_valeur": "2026-12-18"
+     "valeur": 4.642,
+     "date_valeur": "2026-12-22"
     },
     "periodes": {
      "1m": {
-      "valeur": 3.36,
-      "date_valeur": "2026-11-18",
-      "variation": 37.5,
+      "valeur": 3.264,
+      "date_valeur": "2026-11-20",
+      "variation": 42.22,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 3.622,
-      "date_valeur": "2025-12-18",
-      "variation": 27.55,
+      "valeur": 3.796,
+      "date_valeur": "2025-12-22",
+      "variation": 22.29,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 27.22,
-      "date_valeur": "2021-12-17",
-      "variation": -83.03,
+      "valeur": 27.44,
+      "date_valeur": "2021-12-22",
+      "variation": -83.08,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -55,6 +55,26 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "5752312a2d1a",
+     "date": "2026-12-22",
+     "titre": "GROENDORP Horebeke in de bloemetjes tijdens Korian Awardshow regio West",
+     "source": "Nieuws uit de Vlaamse Ardennen",
+     "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmxwZG1UeXVETklZTVNUX3NtRFNkaTZiQmZFZk9IX0pkU0c2S1FjeWN3enBmME9qZy1QTmxSa3pTVXgzTl9XNHlfbUY2UUFVRWx2NEtIN21CM1hSdzVvREVVeGkzS29aM1E5WC03WFd3TGJkdXpjbFJOTlc0LUQyMzdOSE1MSFNrSEFSbDZnM0pGLVJuR3UwZTBVQ0oxRGJKdlgwM253?oc=5",
+     "langue": "nl",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "34a4ed20d9ca",
+     "date": "2026-12-21",
+     "titre": "Clariane : DeclarationAchatVente",
+     "source": "Zonebourse",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbU4xQTlZZ2JoTDJWdThWbkpUV3lvY1pnWUp2UDA4eHZscXhvS2QzODJ4dl9GUWkySUNRcE9wQ1p5VTBUVTk2SEw3QXpXYUxQNDhWQnVuNU9nNV9IUThHR05JaHhfVkFiQ3ZzaTVOTDVwSU90ejNKeG5XYWo2SWFJOHp6NVFKdTBTMFRIUHpmVGNQX3JJblE?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "1363af631805",
      "date": "2026-12-19",
@@ -114,26 +134,6 @@
      "langue": "de",
      "risque": false,
      "mots_risque": []
-    },
-    {
-     "id": "1a4ef8114735",
-     "date": "2026-12-18",
-     "titre": "Pflegereform beschlossen: Kinderlose zahlen 4,5 Prozent, Rentenzuschuss sinkt um 3 Milliarden – was heißt das für die Clariane Aktie? Wer trägt die Last?",
-     "source": "AktienCheck.de",
-     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDljWHAyc3RxbVUwaDl4U2F0ZEd1QXhzdjFYZ1BZTVRzYVp2Nmtsa1hhLWJRSlN5RDRMeEdOeUhNQm5BdWZmVzgyeHFDekszdEd2NlVNUGVLTFdPX25IdTk5czVaOWZ4bElod0kxa1cxUndrdnYxTDZzZDhrVXNhczRvaFJGMWpwcU12WDVPQm5jZGZJQzM1WVcyd0ptOFlZMENjZDVsdzNFT2FZM0Z3?oc=5",
-     "langue": "de",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "ff5334006385",
-     "date": "2026-12-18",
-     "titre": "Clariane SE PUT 1.6 01/27 (100) (KC1M271.6) - Cours Option | FREX04230691 - Cotation EURONEXT PARIS MONEP",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdHJoV0FTQ3RQSTJ4ZjU0RWJKOVlDUjhreTFhc0RJSzJ0Q1owc0pyQzQ4LTF6bVVVYUoyNXVJMExRNTdoMC05cHgyVDY5T3B4NjRoM0FYRzd1WGJ4STkwZjdfeE1Vbl9TeDhCMWVFNjI0Rjk5SmtCX21ISnVyYk9jaFpTMi1peThuV3dNaUJ0dUV0Q3lKazFCMXJqUUhTV21kVTZOaXFkOTlXcU5SS1c5VUwxNTRmRGJvOWZKUm1OTGRkSVA0?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
     }
    ],
    "alerte": null
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 70.16,
-     "date_valeur": "2026-12-18"
+     "valeur": 70.54,
+     "date_valeur": "2026-12-22"
     },
     "periodes": {
      "1m": {
-      "valeur": 75.44,
-      "date_valeur": "2026-11-18",
-      "variation": -7.0,
+      "valeur": 73.0,
+      "date_valeur": "2026-11-20",
+      "variation": -3.37,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
-      "valeur": 55.34,
-      "date_valeur": "2025-12-18",
-      "variation": 26.78,
+      "valeur": 54.12,
+      "date_valeur": "2025-12-22",
+      "variation": 30.34,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 53.16,
-      "date_valeur": "2021-12-17",
-      "variation": 31.98,
+      "valeur": 52.93,
+      "date_valeur": "2021-12-22",
+      "variation": 33.27,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -236,28 +236,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 11.05,
-     "date_valeur": "2026-12-18"
+     "valeur": 11.55,
+     "date_valeur": "2026-12-22"
     },
     "periodes": {
      "1m": {
-      "valeur": 10.06,
-      "date_valeur": "2026-11-18",
-      "variation": 9.84,
+      "valeur": 9.93,
+      "date_valeur": "2026-11-20",
+      "variation": 16.31,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 12.53,
-      "date_valeur": "2025-12-18",
-      "variation": -11.81,
+      "valeur": 13.93,
+      "date_valeur": "2025-12-22",
+      "variation": -17.09,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "5a": {
-      "valeur": 5533.1821,
-      "date_valeur": "2021-12-17",
-      "variation": -99.8,
+      "valeur": 5611.0962,
+      "date_valeur": "2021-12-22",
+      "variation": -99.79,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -269,6 +269,16 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "4f0dc7cfcbbe",
+     "date": "2026-12-22",
+     "titre": "L'action Emeis bondit de plus de 16 % sur un mois mais reste à plat sur une semaine",
+     "source": "Idéal Investisseur",
+     "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcFoyUmR6ZlpvcGxQREdwSC1XQ0RKaDVBRDUwTkdSMFR4akE4NTZXYThTYnhSZ3hyclhlaHRJN3pTSUhGdF9fTnB4RFdhcXNUZ1JaRmpWc1ltRTlSZFdndk5rdEFqeUk2UzVVazlTMm15VDlEeXdwV3QzTVZvTWsyQW5lMmp6UWIyRWlmTFYxRGxlbFZjM3BtcGRtMWRXTmpIV3BjUG5oUUtTMzlqN1VFOGc5WS1hWmZYaG5LeEFfZFRIXy04ajB6S2tPNTdyWmpi?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "70079848163d",
      "date": "2026-12-18",
@@ -336,16 +346,6 @@
      "source": "Focus en WTV",
      "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44VWE2ek1pRTFMc3dWMFJGMkRxeGFKd0h0dHB3Q2xIZ0JVcXF5cXpNMDFyVmpCY1ZRNld3a0Mya0NFdDEzczM2Z0x5T2NTLWFGczEySUtn?oc=5",
      "langue": "nl",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "bdf4aa0721f2",
-     "date": "2026-12-11",
-     "titre": "EMEIS: Graphique de cours statique | EMEIS | FR001400NLM4",
-     "source": "Zonebourse",
-     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51Y0Q2Um85WWpvVThHU3pQM0Yzd0ZpVzN3UnJQRWN1SU14WkJibFVLb0c3S1FBdExGX3l5NndYektTcjVMV1BjbTlRT1RvZk1zRkhzdktQTUhRQzFxeDdjRDBRYTZZNldCMVRqN2dEeWMzUjAydm04?oc=5",
-     "langue": "fr",
      "risque": false,
      "mots_risque": []
     }
@@ -636,28 +636,28 @@
     "devise": "SEK",
     "bourse": "Nasdaq Stockholm",
     "actuel": {
-     "valeur": 147.3,
-     "date_valeur": "2026-12-18"
+     "valeur": 150.8,
+     "date_valeur": "2026-12-22"
     },
     "periodes": {
      "1m": {
-      "valeur": 132.1,
-      "date_valeur": "2026-11-18",
-      "variation": 11.51,
+      "valeur": 133.1,
+      "date_valeur": "2026-11-20",
+      "variation": 13.3,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 80.0,
-      "date_valeur": "2025-12-18",
-      "variation": 84.12,
+      "valeur": 82.0,
+      "date_valeur": "2025-12-22",
+      "variation": 83.9,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 34.3,
-      "date_valeur": "2021-12-17",
-      "variation": 329.45,
+      "valeur": 36.88,
+      "date_valeur": "2021-12-22",
+      "variation": 308.89,
       "unite_variation": "%",
       "impact": "favorable"
      }

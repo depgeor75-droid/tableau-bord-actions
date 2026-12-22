@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-22T00:50:04+01:00",
+ "genere_le": "2026-12-22T23:30:47+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -14,13 +14,13 @@
  "synthese": {
   "debut": "2026-06-22",
   "fin": "2026-12-22",
-  "total": 156,
+  "total": 157,
   "officiels": 17,
   "compteurs": {
    "resultats": 17,
    "dividende": 4,
    "cessions": 2,
-   "acquisitions": 40,
+   "acquisitions": 41,
    "financement": 15,
    "locataires": 0,
    "cofinimmo": 13,
@@ -53,11 +53,11 @@
    {
     "mois": "2026-08",
     "libelle": "août 26",
-    "total": 7,
+    "total": 8,
     "officiels": 1,
     "par_categorie": {
      "resultats": 1,
-     "acquisitions": 3,
+     "acquisitions": 4,
      "autres": 3
     }
    },
@@ -222,8 +222,8 @@
    "id": "ea0670f0b012",
    "date": "2026-12-08",
    "titre": "Aedifica finalise son projet de centre anticancéreux en Irlande",
-   "source": "Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZU5sWUdSaTR0M3N2WGI2cnpQS1lUX19weFFIVlZNZjRiZ1Z4R19yMnBNN21BTm50OWN1UmwxVDlMUFNnQ0NjRG5NUGxnWGlOQk9RcWFzZlo3anZlZXpqeXpoZjZ3N0tGSlVFS1d0NEpXVUlUNDE5RTN4cnpkbkVCN0tYYWtxZ3lVRVNfQmxuN2JETkRnRi1yc2dkSmJCTHVMYnN3OTR3UWQ2S245WlQ0b3hTUEh1cERuOGhCcU1BUHEzdw?oc=5",
+   "source": "Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVRZY0FiNkJSbTFkQk9qR1Q1QjJ2LWwxVjl3XzB0bENKQXltemdEdC1FT05jSVpXTXBTYUJ5U1NaVFNrXzl1ZC16UDNDeE9OY0hyaDJuRVZtZDdqUzI3RE9RdUhYVHNYZVFPcE9tLXJQc1cyV1JrdzRxSjFBMDZfSndnTUp4SGZCTUNtRU43Rjc2ckt2ZzhIUDhtN0RNclp1QS1NTlJYejhNTjZzZjk2V213ZWM3Z1RmMjlTRnN0U2I?oc=5",
    "langue": "fr",
    "extrait": "",
    "officiel": false,
@@ -556,7 +556,7 @@
   },
   {
    "id": "32622d2eae2e",
-   "date": "2026-11-24",
+   "date": "2026-11-23",
    "titre": "Aedifica, BASF, CMB. Tech, l'indice Ifo... Ce qu'il faut suivre ce mardi 24 novembre",
    "source": "L'Echo",
    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbTRNZldHckNFZ21hQ0U3NGpXbS1rSHZhZEVNeGh4dkQ4ZU9KMjFhSk9tZ1NRU3NLbUV4NUwzeDFMeHNWbURUQnRzTlM5VlhVZFZXVjJqYmd2YUw1VTZMbjhPVV9VX2kzSkVjaEFiM2V1VUYwUXo3SUhiS3YtM0hHZkl5ZXQ5ZGJ3X0V3MW9YUnlDU0ZXc2xweTQtTlkwSy05Mmh4c05lYU5uU3hwTmZWUmZ0NnFFek1pSi13Rk1jcUtERm5sUUlfd1pGdw?oc=5",
@@ -1561,6 +1561,18 @@
    "officiel": false,
    "categorie": "autres",
    "vu_le": "2026-11-28"
+  },
+  {
+   "id": "5bc52737de67",
+   "date": "2026-08-19",
+   "titre": "Aedifica investeert 20 miljoen euro in twee woonzorgcentra in Finland",
+   "source": "dvo.be",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXdSTDZjQUpuM2hPWjV6RDBxajNtLWM5cjJlZ3ZobmY0NHNCVkE4eW0tbmUzQU1WYkE5Vk8tUmdWSDE2a1Y3TkpfaDd1dkNVTHRWZEl3aDFhQy1HZGkzblUwU0VmMDAwLVVvZTBka3N4ZTR2bU1BZHgxbGVFZGlRVnpxVFAzcG9UNUhwNm9xQlZIdEZ5SlRGVFRaS0o?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "acquisitions",
+   "vu_le": "2026-12-22"
   },
   {
    "id": "079545d78aa2",
