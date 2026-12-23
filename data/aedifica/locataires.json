@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-22T23:31:09+01:00",
+ "genere_le": "2026-12-23T23:15:18+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -22,28 +22,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 4.642,
-     "date_valeur": "2026-12-22"
+     "valeur": 4.618,
+     "date_valeur": "2026-12-23"
     },
     "periodes": {
      "1m": {
-      "valeur": 3.264,
-      "date_valeur": "2026-11-20",
-      "variation": 42.22,
+      "valeur": 3.326,
+      "date_valeur": "2026-11-23",
+      "variation": 38.85,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 3.796,
-      "date_valeur": "2025-12-22",
-      "variation": 22.29,
+      "valeur": 3.848,
+      "date_valeur": "2025-12-23",
+      "variation": 20.01,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 27.44,
-      "date_valeur": "2021-12-22",
-      "variation": -83.08,
+      "valeur": 27.4,
+      "date_valeur": "2021-12-23",
+      "variation": -83.15,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -55,6 +55,16 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "98462d35c924",
+     "date": "2026-12-23",
+     "titre": "Directeur woonzorgcentrum Groendorp wint Korian Award: “Erkenning voor engagement en collegialiteit”",
+     "source": "HLN",
+     "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdHNXUElaOG41cmJraXZFUW12VW95dElTcHU0ekgwUjF5aGpmczJ2Ml9hQkhqRU85Z1VabzdSTml5cU5PcEJOTzJHNDl5SWYzOVZFR0dvem9IUkxBblVEYXhSb0liVHZhckM4WUJSa2Zndl9EbVFSUnhmRUg0WnFKa05uTm5jSy1wVWphLVlsOFc2YnlDOExPdmE2T0R1UUlpR0dnSnNublBMRlJocXRNdGh2ZEI4VG9CaGQ4UjJXVlljclJzajdqbWtPelJubHdw?oc=5",
+     "langue": "nl",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "5752312a2d1a",
      "date": "2026-12-22",
@@ -86,6 +96,16 @@
      "mots_risque": []
     },
     {
+     "id": "ef9b6973c1c0",
+     "date": "2026-12-19",
+     "titre": "Clariane SE CALL 3 01/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOODY4ZWU4Qzh5YWNrOEJoZ3A1NTNwZDh2RzQyMjZGNWpBRzVldlRzNTBxNjZxM0dFREVRVXR2Y0ZwSjJaSTJaY2NpdFZiYWFxX3dEZUhLWXJ0cXZXWHNPd25NVXo0T3dNeU5rVUk2RHdkZFp0WW1aSHMyOHl1Z2x4YVdqdi1sbGNtTkNROWE5WXJscVFXZEFPdFpDLUpmYmUzYlJDVjdlbVpFeXBQdG8xNGhVbGJfdURvc1FtTXNyNHhnTFJuai1z?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "c5ff4bebbd4f",
      "date": "2026-12-18",
      "titre": "Clariane : René Holeček franchit en hausse le seuil de 15% du capital",
@@ -112,26 +132,6 @@
      "source": "MarketScreener Nederland",
      "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMTdrOGRuZGVYY0FSTWZib3AxNTMwYk8yaUtlUzJaQmtLc0M5QTlxZU02aDBfcmZiVzRodjNkQldVc1hTZkNUVzI2SmdMZVlCY1gtbk5DQUd6eG1nM05HYVRxVmNNT3E2UEhiMlMzNDlBcjhqcGZpOVdUeUx1RVZwQk9kTktyajBkMHBldHlUZ1gyU3ZPZzBVZVFOZ2tsVklZU3c5V25zRnd6U1hsQzdVOVl3RGJFZHhTamR6dFBJeHdESDJGVmlUSUdxZFBKYXB2bDVHel9xZw?oc=5",
      "langue": "nl",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "972cdec9c5b1",
-     "date": "2026-12-18",
-     "titre": "Marina Vutova übernimmt CFO-Posten bei Korian",
-     "source": "www.haeusliche-pflege.net",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUTRPcjN0NlpzZWNoTjZ6MWlXYnNlZFllWHMzS3hEdUdyWVpEbXB1WEt2OVh5c0lVNDdLZGVwZmQyWUcwLUVUSVAtQ1M2N1BKQVIwMnBiV1Jtc2RMREIzNlloM2ZDNWdsb1RzdWhGeXFzZE53b0Fud1dQd0xURVdFc0lWUEZIOWhM?oc=5",
-     "langue": "de",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "16bf99a66ffe",
-     "date": "2026-12-18",
-     "titre": "Clariane: René Holeček überschreitet die Schwelle von 15 % des Kapitals",
-     "source": "MarketScreener Deutschland",
-     "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNy0tc2thY01RZElTZHJaMXZVYWdFZktBTnc1UVhDQVIyU3JVUEtGbUVXVFBiT0lhTEdZVmZMeUVSN2pSZGxKY0xRNWJLdE1PeFlNdmVhQUtnNUNKUlM1TmJhUDVFQjV4RVFyMERXQTgzbVd5TGdXQy05Z3oycVYtUjllVFJvelpFMFdQSV9jODIydkdsTFdTVTgzeHJodWNybDJjVUlCaUI2czRrUEhxSHJDMlE0OUNrd2xEMW0yM1ZHY2Jvc1Q4WkZianQwcWRlQVVj?oc=5",
-     "langue": "de",
      "risque": false,
      "mots_risque": []
     }
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 70.54,
-     "date_valeur": "2026-12-22"
+     "valeur": 70.72,
+     "date_valeur": "2026-12-23"
     },
     "periodes": {
      "1m": {
-      "valeur": 73.0,
-      "date_valeur": "2026-11-20",
-      "variation": -3.37,
+      "valeur": 72.62,
+      "date_valeur": "2026-11-23",
+      "variation": -2.62,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
-      "valeur": 54.12,
-      "date_valeur": "2025-12-22",
+      "valeur": 54.26,
+      "date_valeur": "2025-12-23",
       "variation": 30.34,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 52.93,
-      "date_valeur": "2021-12-22",
-      "variation": 33.27,
+      "valeur": 53.66,
+      "date_valeur": "2021-12-23",
+      "variation": 31.79,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -236,27 +236,27 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 11.55,
-     "date_valeur": "2026-12-22"
+     "valeur": 11.45,
+     "date_valeur": "2026-12-23"
     },
     "periodes": {
      "1m": {
-      "valeur": 9.93,
-      "date_valeur": "2026-11-20",
-      "variation": 16.31,
+      "valeur": 10.15,
+      "date_valeur": "2026-11-23",
+      "variation": 12.81,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
       "valeur": 13.93,
-      "date_valeur": "2025-12-22",
-      "variation": -17.09,
+      "date_valeur": "2025-12-23",
+      "variation": -17.8,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "5a": {
-      "valeur": 5611.0962,
-      "date_valeur": "2021-12-22",
+      "valeur": 5538.291,
+      "date_valeur": "2021-12-23",
       "variation": -99.79,
       "unite_variation": "%",
       "impact": "defavorable"
@@ -515,6 +515,16 @@
    "veille_actualites": true,
    "actualites": [
     {
+     "id": "551f1c132b8e",
+     "date": "2026-12-23",
+     "titre": "Neujahrsempfang in Eisenberg: AZURIT lädt am 8. Januar ein",
+     "source": "Wochenblatt Reporter",
+     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQV9wXzFpbU9hcE1Db19JX25HbkllMjR0QTFMMk0wdUVNd21aUFllV18xTDFvblo5NjEzN0JMR1MtZWU5MEFFWm1zUVRyOGVpZ18wRFVqM2lDQmtNeGl2Z3Jidlg3eGpnR0VjWVZRVHcxYnFaWlVod25jbWxTQnVRdXRfTG5GR2N4RUhNZU1fSzFqTWkzUWVjNGxLaXYzU3lfc0t1NlBfMmFjQUFvZHBleTFTeEZJX2FjYkVKLTl3?oc=5",
+     "langue": "de",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "9dc0a004cffb",
      "date": "2026-12-05",
      "titre": "Das AZURIT Seniorenzentrum Palais-Balzac lädt zu einem stimmungsvollen Weihnachtsmarkt mit musikalischer Unterhaltung ein.",
@@ -636,28 +646,28 @@
     "devise": "SEK",
     "bourse": "Nasdaq Stockholm",
     "actuel": {
-     "valeur": 150.8,
-     "date_valeur": "2026-12-22"
+     "valeur": 150.3,
+     "date_valeur": "2026-12-23"
     },
     "periodes": {
      "1m": {
-      "valeur": 133.1,
-      "date_valeur": "2026-11-20",
-      "variation": 13.3,
+      "valeur": 133.9,
+      "date_valeur": "2026-11-23",
+      "variation": 12.25,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 82.0,
-      "date_valeur": "2025-12-22",
-      "variation": 83.9,
+      "valeur": 81.9,
+      "date_valeur": "2025-12-23",
+      "variation": 83.52,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 36.88,
-      "date_valeur": "2021-12-22",
-      "variation": 308.89,
+      "valeur": 37.2,
+      "date_valeur": "2021-12-23",
+      "variation": 304.03,
       "unite_variation": "%",
       "impact": "favorable"
      }

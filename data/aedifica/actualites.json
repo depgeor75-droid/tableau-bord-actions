@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-22T23:30:47+01:00",
+ "genere_le": "2026-12-23T23:15:03+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -12,15 +12,15 @@
   "autres": "Autres"
  },
  "synthese": {
-  "debut": "2026-06-22",
-  "fin": "2026-12-22",
-  "total": 157,
+  "debut": "2026-06-23",
+  "fin": "2026-12-23",
+  "total": 158,
   "officiels": 17,
   "compteurs": {
    "resultats": 17,
    "dividende": 4,
    "cessions": 2,
-   "acquisitions": 41,
+   "acquisitions": 42,
    "financement": 15,
    "locataires": 0,
    "cofinimmo": 13,
@@ -103,10 +103,10 @@
    {
     "mois": "2026-12",
     "libelle": "déc. 26",
-    "total": 29,
+    "total": 30,
     "officiels": 3,
     "par_categorie": {
-     "acquisitions": 7,
+     "acquisitions": 8,
      "financement": 2,
      "autres": 20
     }
@@ -122,6 +122,18 @@
  },
  "synthese_ia": null,
  "articles": [
+  {
+   "id": "ded8dcb70941",
+   "date": "2026-12-22",
+   "titre": "Aedifica invests EUR 31 million in three care properties in Germany and Finland",
+   "source": "PropNewsTime",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcXl1TG82MDFNRmEzVG9xX0F2ejVTWjdLcXAxWFQ1cUdmQV9kdzg0NDc3WHVLWE1CVG5lZEZIRXZQcVQ2d1k1YThMS1dObWczWWlaZzhhMC1wQzZERkdiTkVLV3BaZHg3eVYxTzYtMXJnQ2FMcEFKSDQxeEprc25KRkhIaVZsdFlrS01TbHNydGFHTmlkMXcxTWg4UlA2Q0tUZWxBWjZlYXc4WWNXSHRxNFhHOW45cDZ3YlVtMU5LVi1OSkxqRUMzTmZERQ?oc=5",
+   "langue": "en",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "acquisitions",
+   "vu_le": "2026-12-23"
+  },
   {
    "id": "5271ff67bc75",
    "date": "2026-12-20",
@@ -162,8 +174,8 @@
    "id": "3b5d65c6f2e1",
    "date": "2026-12-18",
    "titre": "Update: Aedifica investeert in drie zorglocaties in Duitsland en Finland",
-   "source": "Beursduivel.be",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbXUtS2FrTEZTRE5zZndMMWVlWVJWenZYemdSUWFleTBESmcxelIteDV6QmZvUWt6Q0VfOVdwTnpnMFZ6WTFackRkZzlKZ0hsSkd4emhfdTRXcWxOdDdTOF84OFlSSC1zOV91Z0hqVVVoOUJyZ24yUWhaUVRfYnlmRXZyWmw5MnlkWndxaVRTYVBFcGtkOUs5SHM3TWlBNzBNd0VTQmFrVFpKRFdkWFRwX2NHa3hBZTh5?oc=5",
+   "source": "CashCow.nl",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdnFTRGhXSWl4b2RJaklUZ3BVY0lZbHdUUmJaZ3p6Vmo1dEtSbVhoakFiak1GY1Q5LXM2bVZzeTRhU3ZYeVNDbnAzX29NSUNXY0N0SEpSaWo0aXAyTEc3YnpTekNjOU1JcTdEbXY3NVg4LTRaVDJJNXZLQ2p5SHFMTHU3VjhHUURGSnBWUkxtZW9JZkpzT1E?oc=5",
    "langue": "nl",
    "extrait": "",
    "officiel": false,
@@ -1818,8 +1830,8 @@
    "id": "da5352c340ec",
    "date": "2026-07-01",
    "titre": "Aedifica a finalisé la fusion par absorption de Cofinimmo",
-   "source": "Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUzlFdllTSUZDYVVVelQtTXBhakRRZmNWZm9JVHNydnlqdUQzYVVIOGhWc3UxSDNEUFpSSnhzSEFZb1ltSzV6aDY0NThSZE9LUmh4TG40Z3U1T2VUQnJTTFIzSmFfenlsYVhsOWI4ZlVON0ZZNTFveEkzZTFnZlpCaFpUNmRMeHZuZjhvQWdIZ1c0bml4Yk5TMzlORDhoSGZxUVlGMHF4NlhTRkI5Ujd1WDZLczhvanZQc2JPU1NYYll1OXlCNzRJZmdWeHhYdlFJ0gHWAUFVX3lxTE11OVBvalZZdEVqdUlVbHFET2tMa0dfUHZzR19ZRk8zU3pTYlQ0d0FJUlVIdUJEc3pfQ01mbzI5UHIyU1JHejY3WkJRWnJtYjFCbm9icVRrZHhaNE5lZzdNSnNITDVYM1RVT2paVmp0NFFENm1LZVJCLXBhU0JHT0xKS2FwRlVncGp4YTVIMkdNb1k1TzFEb0g3T25TM2N2emZyM3ZKRGlTSmxpQk9FeVhMX1BQelRQMmxITDlkbnRYNDYtUUhrdzZodG8wb0JVY05DZWZvcEE?oc=5",
+   "source": "Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ1dYeU9iZ1Z0bVQ1Z0g3SU8zRDBreE9qN2Z4M1gyUnhZWUwtRUpxbG5ydERjeHNSTmhuZDVMb1NxUmNObUpBVk9mSG5DQTkxR0RCRnZYdFR1YkNGT2w5M3N3Yy14U3VjZXBITW5vWkNuaW0yLWhmSXI1MnJVNUtZa09RTFFNYkQwWjFrUElFYklXTXBDQUZCdzZCblF5VG1ENzExeG9IenE2RTJUR1RGck02R000aF8xLUE?oc=5",
    "langue": "fr",
    "extrait": "",
    "officiel": false,
@@ -4273,6 +4285,18 @@
    "officiel": false,
    "categorie": "cofinimmo",
    "vu_le": "2026-11-24"
+  },
+  {
+   "id": "d20e19667cc0",
+   "date": "2025-05-09",
+   "titre": "Le conseil d’administration de Cofinimmo rejette l’offre de rachat d’Aedifica",
+   "source": "7sur7.be",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTHBDR1VPd0t2dmFvM2ExVWhOb1MxSEdZcGl0Q1hmRTctOXpsSFNrMThUMklaSHA1ZVdYVmhza3FZUER2TUQtdUZyYU9XcWg0ZnV5SFlWMHhPT1IxMnpOZ19PLXpZWEk4Z3dqRXNjVDdNcy1KY0NTTmJLVlN5a3E5Y09Nc1YtS0hiLUlyUnBWRTZ6MUZpV0RBN21CTmhDTEdwS2NRcWpIQWZuQ25xNjNyd3lrb2xoMlBi?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "cofinimmo",
+   "vu_le": "2026-12-23"
   },
   {
    "id": "608cff732993",
