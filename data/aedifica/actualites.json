@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-23T23:15:03+01:00",
+ "genere_le": "2026-12-24T23:13:52+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -12,9 +12,9 @@
   "autres": "Autres"
  },
  "synthese": {
-  "debut": "2026-06-23",
-  "fin": "2026-12-23",
-  "total": 158,
+  "debut": "2026-06-24",
+  "fin": "2026-12-24",
+  "total": 159,
   "officiels": 17,
   "compteurs": {
    "resultats": 17,
@@ -24,7 +24,7 @@
    "financement": 15,
    "locataires": 0,
    "cofinimmo": 13,
-   "autres": 65
+   "autres": 66
   },
   "par_mois": [
    {
@@ -103,12 +103,12 @@
    {
     "mois": "2026-12",
     "libelle": "déc. 26",
-    "total": 30,
+    "total": 31,
     "officiels": 3,
     "par_categorie": {
      "acquisitions": 8,
      "financement": 2,
-     "autres": 20
+     "autres": 21
     }
    }
   ],
@@ -122,6 +122,18 @@
  },
  "synthese_ia": null,
  "articles": [
+  {
+   "id": "edcaadded4f4",
+   "date": "2026-12-23",
+   "titre": "Aedifica SA (AOO.SG) Seasonal returns chart",
+   "source": "Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FUjhvNUZoU0p4VFYyREduNmJjam9rcmpkTWk0aW5mWlBoV3VoNGN5dlZBMHJOMm16UzlINWVtSlExNFdGMFdqdnlHRnVIeGo4VEpJZjhCOTFQSVFVSDBDN25fdUU?oc=5",
+   "langue": "en",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-24"
+  },
   {
    "id": "ded8dcb70941",
    "date": "2026-12-22",
@@ -174,8 +186,8 @@
    "id": "3b5d65c6f2e1",
    "date": "2026-12-18",
    "titre": "Update: Aedifica investeert in drie zorglocaties in Duitsland en Finland",
-   "source": "CashCow.nl",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdnFTRGhXSWl4b2RJaklUZ3BVY0lZbHdUUmJaZ3p6Vmo1dEtSbVhoakFiak1GY1Q5LXM2bVZzeTRhU3ZYeVNDbnAzX29NSUNXY0N0SEpSaWo0aXAyTEc3YnpTekNjOU1JcTdEbXY3NVg4LTRaVDJJNXZLQ2p5SHFMTHU3VjhHUURGSnBWUkxtZW9JZkpzT1E?oc=5",
+   "source": "De AandeelHouder",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY01hRTE3N3Q2cUhIdlpuZjEwdFk5R0QxWDdoVnNVNW5LMUxOSENLQU1qSlVVSEdjSElaeEU3Y2c0cEQtNzhINm9zY2g3a3Z0akxDRlZoNS14STZxYkxWeUVJdzRMOGN0d0lwb09DZDJybEM3d2FETFVZQXF0cG81T1hUWEVkaUpJZjFTWlphUGhrc1gwalo3b0lJZWxvZ09LZzNqYzJXbVRTUExha2ZBZjJRUDJUM3c1Skg0b3B3?oc=5",
    "langue": "nl",
    "extrait": "",
    "officiel": false,

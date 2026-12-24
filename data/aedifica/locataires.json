@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-23T23:15:18+01:00",
+ "genere_le": "2026-12-24T23:14:05+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -22,28 +22,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 4.618,
-     "date_valeur": "2026-12-23"
+     "valeur": 4.598,
+     "date_valeur": "2026-12-24"
     },
     "periodes": {
      "1m": {
-      "valeur": 3.326,
-      "date_valeur": "2026-11-23",
-      "variation": 38.85,
+      "valeur": 4.5,
+      "date_valeur": "2026-11-24",
+      "variation": 2.18,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 3.848,
-      "date_valeur": "2025-12-23",
-      "variation": 20.01,
+      "valeur": 3.802,
+      "date_valeur": "2025-12-24",
+      "variation": 20.94,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 27.4,
-      "date_valeur": "2021-12-23",
-      "variation": -83.15,
+      "valeur": 27.72,
+      "date_valeur": "2021-12-24",
+      "variation": -83.41,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -106,6 +106,16 @@
      "mots_risque": []
     },
     {
+     "id": "e0bbd7858109",
+     "date": "2026-12-19",
+     "titre": "À Orléans, le marché de Noël de la résidence Korian Le Baron enchante petits et grands",
+     "source": "La République du Centre",
+     "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOVB3dlBOY2dFRHgzUDAzWFA2QnQwbkJpbU5FbjVRSmNpQTltZGZheVFFLWNWVWh6ZDl5bkdrSHZZUXNSTXVGdWtzZnJlOHdvSUtFMDdvMWlJdzR0WTZYLXFiZEw4X1ZkTWFCYUxlNVU4OF9OWmNoWElfLWJBTllqdmg5Ymh0UnlIZFdlMW5Yamc1OXhuTlB5cFNLbGdaanZ0M0lvamx3WmNLd1dtOVdhc0NfMklCZmdHZ0d4OHJfY3ZNU1N4dU00bHVNSFdleTVLa2E2UA?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "c5ff4bebbd4f",
      "date": "2026-12-18",
      "titre": "Clariane : René Holeček franchit en hausse le seuil de 15% du capital",
@@ -122,16 +132,6 @@
      "source": "Bourse Direct",
      "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ3JuaFNaTGRoR2pjQjBKOVczZ1J4cFE5aU5PZnlNSGEtVFR0UnJxTUUzZ0ZraFhpZUR0MFZWcHo2T2hJS1lRa09IeDloenR4THFUQ0JLd0EzbU5SZ01fQU42RFVlVW94dG9TdlBfY0FwUUVOODgwWGg4UlJBSW5Vd18tcVBmV3h1WmE0ME9yUmxmdHMyQ0lYR1Nmc012dmoxOWM0VjRzMU5rcUVNaVpVRXJrdUh0NFZtYms5TXlvME1GRDNI?oc=5",
      "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "76edbd2df035",
-     "date": "2026-12-18",
-     "titre": "Clariane: René Holeček overschrijdt naar boven de drempel van 15% van het kapitaal",
-     "source": "MarketScreener Nederland",
-     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMTdrOGRuZGVYY0FSTWZib3AxNTMwYk8yaUtlUzJaQmtLc0M5QTlxZU02aDBfcmZiVzRodjNkQldVc1hTZkNUVzI2SmdMZVlCY1gtbk5DQUd6eG1nM05HYVRxVmNNT3E2UEhiMlMzNDlBcjhqcGZpOVdUeUx1RVZwQk9kTktyajBkMHBldHlUZ1gyU3ZPZzBVZVFOZ2tsVklZU3c5V25zRnd6U1hsQzdVOVl3RGJFZHhTamR6dFBJeHdESDJGVmlUSUdxZFBKYXB2bDVHel9xZw?oc=5",
-     "langue": "nl",
      "risque": false,
      "mots_risque": []
     }
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 70.72,
-     "date_valeur": "2026-12-23"
+     "valeur": 70.44,
+     "date_valeur": "2026-12-24"
     },
     "periodes": {
      "1m": {
-      "valeur": 72.62,
-      "date_valeur": "2026-11-23",
-      "variation": -2.62,
+      "valeur": 72.68,
+      "date_valeur": "2026-11-24",
+      "variation": -3.08,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
-      "valeur": 54.26,
-      "date_valeur": "2025-12-23",
-      "variation": 30.34,
+      "valeur": 54.38,
+      "date_valeur": "2025-12-24",
+      "variation": 29.53,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 53.66,
-      "date_valeur": "2021-12-23",
-      "variation": 31.79,
+      "valeur": 53.24,
+      "date_valeur": "2021-12-24",
+      "variation": 32.31,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -237,26 +237,26 @@
     "bourse": "Euronext Paris",
     "actuel": {
      "valeur": 11.45,
-     "date_valeur": "2026-12-23"
+     "date_valeur": "2026-12-24"
     },
     "periodes": {
      "1m": {
-      "valeur": 10.15,
-      "date_valeur": "2026-11-23",
-      "variation": 12.81,
+      "valeur": 10.97,
+      "date_valeur": "2026-11-24",
+      "variation": 4.38,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 13.93,
-      "date_valeur": "2025-12-23",
-      "variation": -17.8,
+      "valeur": 13.7,
+      "date_valeur": "2025-12-24",
+      "variation": -16.42,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "5a": {
-      "valeur": 5538.291,
-      "date_valeur": "2021-12-23",
+      "valeur": 5556.1729,
+      "date_valeur": "2021-12-24",
       "variation": -99.79,
       "unite_variation": "%",
       "impact": "defavorable"
