@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-24T23:13:52+01:00",
+ "genere_le": "2026-12-25T23:12:46+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -12,8 +12,8 @@
   "autres": "Autres"
  },
  "synthese": {
-  "debut": "2026-06-24",
-  "fin": "2026-12-24",
+  "debut": "2026-06-25",
+  "fin": "2026-12-25",
   "total": 159,
   "officiels": 17,
   "compteurs": {
@@ -3630,7 +3630,7 @@
    "id": "7c5ad7d9832f",
    "date": "2025-07-11",
    "titre": "Les actionnaires d’Aedifica approuvent la fusion avec Cofinimmo",
-   "source": "Paperjam News",
+   "source": "Paperjam",
    "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM2xYQkdPOVdwVE9GYTJUZTZJU2RZMXNqSW5JeE9JTXB1ZFEyM05HZzNzSE5QZm9aY0ZuNEhTaFIzLXpjTzUwN2VUc1BtWFdfeXA1OW5tM0VjWUJLMXNrMGpDQXRSYnNLV2NMd1RQbW8wMXBIeXROQUhLUnAzNUJNMmpONldVc2JrTG9EeFZGMA?oc=5",
    "langue": "fr",
    "extrait": "",
@@ -3673,6 +3673,18 @@
    "officiel": false,
    "categorie": "cofinimmo",
    "vu_le": "2026-11-21"
+  },
+  {
+   "id": "7e2d9cab514c",
+   "date": "2025-07-11",
+   "titre": "Les actionnaires d’Aedifica approuvent l’OPA sur Cofinimmo",
+   "source": "Trends-Tendances",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOXzcyOUJQX1RyelVLZmsyZUZ1Y0REVENMQzdCOXFwOVBIUzFkVV82dXhxdnU2YXphQmFRTm9keVRoSVhRa25CcmpUQTFpeE50RmhlMnVuMkRXUjdlbnlNODJGSmRYVU00anVhMWpzMEg1MGN5dUloZGVCMk1BcnpJbEs0ekJCYjR6VTZ1YjBLQXZvZmI1THptUQ?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "cofinimmo",
+   "vu_le": "2026-12-25"
   },
   {
    "id": "3686e3d734e0",
@@ -4057,6 +4069,18 @@
    "officiel": false,
    "categorie": "cofinimmo",
    "vu_le": "2026-12-10"
+  },
+  {
+   "id": "2dea25ffdfdc",
+   "date": "2025-06-03",
+   "titre": "Fusion stratégique dans l’immobilier de santé : Aedifica et Cofinimmo créent un leader européen",
+   "source": "Trends-Tendances",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSzdGVjBWWFFEMzI0ajBGc3c2czJObExkV3ZyczN6dnpIQVNjcmgwWTI3eHA2UGJmX3d4eGozYTJQcTU0NV9fQWY3SVZUSHRMUk5uREU5S0pZdXFpNUduOVV5NUt4WWIyWEdHZXNpZXRoU3pRUHZVd0dWTGY4NEJvTWNlQ1hHc0YxcE43RHE0S1pQVXpFVy1xN3FXVlFiZzMxLVBCbUdvNy15anhERzBUeUNBeEt3eXhLVW9DOE1tMlQyQQ?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "cofinimmo",
+   "vu_le": "2026-12-25"
   },
   {
    "id": "eb1b90059805",

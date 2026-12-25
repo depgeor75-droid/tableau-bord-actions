@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-24T23:14:05+01:00",
+ "genere_le": "2026-12-25T23:12:59+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -680,6 +680,26 @@
    "veille_actualites": true,
    "actualites": [
     {
+     "id": "cb672c13a0ff",
+     "date": "2026-12-25",
+     "titre": "Attendo to build new nursing home in Rovaniemi, Finland, with completion expected in 2028",
+     "source": "PropNewsTime",
+     "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWE84S3VwQklhYlJnREVxcGxIM0Eyc2dGb21KS3cwZ24tQTBXMmMtbkQyX2Mwa09QYTVNRlpPbVJFekpLODhxc2JjanpYVlpaWmYxd0ozZ2RpaFVjT2hhUS1MQ3NRMTZNVEEzOHFOaTl2REdmNHlJY25ZeDU1QXd2eHZQRDE4d1dzOGk0UjRuVXRZNVNYNWN4bDBRS3hHY3dJaGpncVpnWWFualJnQ2k3NzJnM1dZbHNSTkh1dXRlSXF5MkFFcFBzMFI1Rm82N1BrYS1DOHB3?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "4576666ac8e4",
+     "date": "2026-12-22",
+     "titre": "Attendo : Repurchases of shares during week 51, 2026",
+     "source": "www.marketscreener.com",
+     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORkxzQzlFcXBKaU1iOEZXSFp1OGJZMWxodDF2OTkxbkZodV9vRjJ1UzdEQXRnMFlnMlhjM3ByQ2JlRVI1blJaS3VEX2E0U2kyZEhaVXhEWkpIZmxLdWRsYUY2Rll6MUFYLWlZUG9URURFOWQ1Njd2N05VT0Z1QkI1U01QZVJtVkdaT2dINkNnM3hfbGxESzEzZTR6VkxXWHdCb0xuLQ?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "effecdfe60b1",
      "date": "2026-12-21",
      "titre": "Attendo Plans 50-place Nursing Home in Finland",
@@ -710,6 +730,16 @@
      "mots_risque": []
     },
     {
+     "id": "1750c9fc6a64",
+     "date": "2026-12-18",
+     "titre": "Attendo's Climate Targets Win SBTi Validation",
+     "source": "www.marketscreener.com",
+     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFY5WTU0SHNTcnUtQkJxbFZDdkt4RkpfaXp4dmp3a0dWUTRrUFdzQ0s5bUNlVWt4ZXZwcWFqUFRKM0NBT3poSl9oSG54UjNSQjBvR0ZMSnkzZU1IV0dlckY2TU5TU2lsd1pzcWxtdHRFV3hwTTJtbktvaGJlak1mbzRPRFZCN1B3cXBmaEZuejk3MVFOMW1qdFVuc2IxazQ?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "5af0fee3a1f3",
      "date": "2026-12-16",
      "titre": "Attendo to Move From Mid Cap to Large Cap on 4 January 2027",
@@ -725,36 +755,6 @@
      "titre": "Attendo : advances to Nasdaq Stockholm's Large Cap segment",
      "source": "www.marketscreener.com",
      "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNcU0wdWIxNmNhSGRqcmZvQkthZkdFVFdNU1JXS1A2UC16V3dvRmZhOW11X2pjejRkUm5DY0J4SEFwd2VHVk1rdFZ1UUJqTHlDczlZSUhWZmY4TE9MbTJfbnBVem5XaXZKV3lrNXVqY3dpbkV3WHBjSDhWbUJaeUpCZXRkTWNLOWFKQ0dRT3BZdmsySkxIWTI0bVRjOE5GOFM3NHB5c2p1QzBYZHBhMTZqWkJmQ0Z5SXFmOUlNZExpejV1b3pORmRoZlhZYlZlTHBLN0lqQ2J2YVVmMnBsU0tiNXFseEk5UWxkNDZMRjUyR2lZa0Z2QldablU1ajJPRFFyeWpoNVE4Z3k1NmFWN19nWDdhQ09RdVgxZGY3Tw?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "e9cb870a648f",
-     "date": "2026-12-15",
-     "titre": "Attendo to open new senior care facility in Finland",
-     "source": "marketscreener.com",
-     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcWxvREY2b3EwV3Z4SmhjZnp2MURjNWFnNF9wcEdHRUVFRUhUUDdQRmFKbkxPTE16VGQyS1Z5QUFzLUdFQ1RKZTRSaTBucTl6OHpoNnlrdXpmQThCNW5NbElRaTdmSDBaT19uNXJacDVJRUZZTWswT0VsbUxJaEg2WjVfbEJ4NkRaTTBlbHBoV0N5V0h6TDNZa3BFVXZfWlpvQTRqd0RzWQ?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "fb59230c4eea",
-     "date": "2026-12-10",
-     "titre": "Share Tips Update: Nvidia, Attendo and Aberdeen New India",
-     "source": "The Armchair Trader",
-     "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zT2pNRTl6dndvTHpOMzF4NkFxQ0FKTnMzSFFFb1BId1ZvN1lhaGlOcmtSOTdrWEtESFYzN19qc2NidGxxQWpuc2VacEw2dEQ5R3hRZFlFZWtoN05XX2IyWGFIajFtUG1jTGJz?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "086f5b73dd88",
-     "date": "2026-12-09",
-     "titre": "Petpooja Payroll Rebrands as Attendo, Marking the Next Phase of Its Workforce Management Journey",
-     "source": "ANI News",
-     "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNM3pNNjg2ck9mSmpBdkc2SVRDQ01HUUJLSFBoSkRFR2VTYW5nZmptRzhrMEtxNG41aGI1VERwQjhZalRXd0hRNVN5T0JmQkhoakdtbU5iUWEzU1dlZDRQX3YzaDZUUHVEUlZCZlVqRnZnbUZKWVNSdEg4R2VxXzYtM3ZwSFhwS1lfVWlRTkhZTWdVSlZDSjhSLUVVZy1WbE1rX3ZiaHMtR2NxNGk2OUN0RDYybXE4UEZadmhzT2ZqLW8zQlNlUS12UE9wWHhZbnNqMjNhQllZUEZaQ1dUSzBlNHJOaTBGV2Fk0gHoAUFVX3lxTE0zek02ODZyT2ZKakF2RzZJVENDTUdRQktIUGhKREVHZVNhbmdmam1HOGswS3E0bjVoYjVURHBCOFlqVFd3SFE1U3lPQmZCSGhqR21tTmJRYTNTV2VkNFBfdjNoNlRQdURSVkJmVWpGdmdtRkpZU1J0SDhHZXFfNi0zdnBIWHBLWV9VaVFOSFlNZ1VKVkNKOFItRVVnLVZsTWtfdmJocy1HY3E0aTY5Q3RENjJtcThQRlp2aHNPZmotbzNCU2VRLXZQT3BYeFluc2oyM2FCWVlQRlpDV1RLMGU0ck5pMEZXYWQ?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []
