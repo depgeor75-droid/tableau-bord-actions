@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-29T02:17:38+01:00",
+ "genere_le": "2026-12-29T23:52:24+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -22,28 +22,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 4.598,
-     "date_valeur": "2026-12-24"
+     "valeur": 4.65,
+     "date_valeur": "2026-12-29"
     },
     "periodes": {
      "1m": {
-      "valeur": 4.5,
-      "date_valeur": "2026-11-24",
-      "variation": 2.18,
+      "valeur": 4.618,
+      "date_valeur": "2026-11-27",
+      "variation": 0.69,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 3.802,
-      "date_valeur": "2025-12-24",
-      "variation": 20.94,
+      "valeur": 3.834,
+      "date_valeur": "2025-12-29",
+      "variation": 21.28,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 27.72,
-      "date_valeur": "2021-12-24",
-      "variation": -83.41,
+      "valeur": 27.7,
+      "date_valeur": "2021-12-29",
+      "variation": -83.21,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 70.44,
-     "date_valeur": "2026-12-24"
+     "valeur": 69.42,
+     "date_valeur": "2026-12-29"
     },
     "periodes": {
      "1m": {
-      "valeur": 72.68,
-      "date_valeur": "2026-11-24",
-      "variation": -3.08,
+      "valeur": 72.06,
+      "date_valeur": "2026-11-27",
+      "variation": -3.66,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
-      "valeur": 54.38,
-      "date_valeur": "2025-12-24",
-      "variation": 29.53,
+      "valeur": 54.88,
+      "date_valeur": "2025-12-29",
+      "variation": 26.49,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 53.24,
-      "date_valeur": "2021-12-24",
-      "variation": 32.31,
+      "valeur": 52.92,
+      "date_valeur": "2021-12-29",
+      "variation": 31.18,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -236,27 +236,27 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 11.45,
-     "date_valeur": "2026-12-24"
+     "valeur": 11.57,
+     "date_valeur": "2026-12-29"
     },
     "periodes": {
      "1m": {
-      "valeur": 10.97,
-      "date_valeur": "2026-11-24",
-      "variation": 4.38,
+      "valeur": 11.43,
+      "date_valeur": "2026-11-27",
+      "variation": 1.22,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 13.7,
-      "date_valeur": "2025-12-24",
-      "variation": -16.42,
+      "valeur": 13.83,
+      "date_valeur": "2025-12-29",
+      "variation": -16.34,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "5a": {
-      "valeur": 5556.1729,
-      "date_valeur": "2021-12-24",
+      "valeur": 5613.6504,
+      "date_valeur": "2021-12-29",
       "variation": -99.79,
       "unite_variation": "%",
       "impact": "defavorable"
@@ -646,28 +646,28 @@
     "devise": "SEK",
     "bourse": "Nasdaq Stockholm",
     "actuel": {
-     "valeur": 150.3,
-     "date_valeur": "2026-12-23"
+     "valeur": 152.1,
+     "date_valeur": "2026-12-29"
     },
     "periodes": {
      "1m": {
-      "valeur": 133.9,
-      "date_valeur": "2026-11-23",
-      "variation": 12.25,
+      "valeur": 134.6,
+      "date_valeur": "2026-11-27",
+      "variation": 13.0,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 81.9,
-      "date_valeur": "2025-12-23",
-      "variation": 83.52,
+      "valeur": 82.1,
+      "date_valeur": "2025-12-29",
+      "variation": 85.26,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 37.2,
-      "date_valeur": "2021-12-23",
-      "variation": 304.03,
+      "valeur": 38.48,
+      "date_valeur": "2021-12-29",
+      "variation": 295.27,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -679,6 +679,26 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "a7eaf2c86e94",
+     "date": "2026-12-29",
+     "titre": "Attendo Repurchases 80,000 Shares in Week 52, 2026; Program Total Reaches 1,460,000",
+     "source": "TipRanks",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRGNJNUU5dFVZSTRFQ0NBZUF4ZzRxei1zNGdkOFl4b3otVk5JeTEzTm8wLXp5MlEzbW90NGtUT3N6c1JYanFyREN5STJsMl9GTWpna0ZGZXkwVk5fTXhqYU1UeFhjVHg0RExWVkhHRXNObTFpTWtLek82V0s2T3d1dllmSEUxSWtoalVpd2Y3ZndZZVRKVVpXQk4zbWJRVUdCaFhTN2FlTExaMWJJc3NEUGNRbW02ZzlfWVhMcTl4WkZURjRfaG92TnVn?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "36d09b8a51c3",
+     "date": "2026-12-28",
+     "titre": "Board member sells just over SEK 0.75m worth of shares in Attendo",
+     "source": "www.marketscreener.com",
+     "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ3c1MUNiZ2t6NDR3U0wwbllsZ3M2LTQ3MDQ3NkQ1RFZ1dWN1bXV3ak5GVUZrdUxHb0RKazhPZy1LQVRJMHBHWUJ0UHlBVzdvdTRnM3F6SEFaQXNnY1E5eThlbEM3dXlYaFNaZjdyNmFjQ0N4R3VVeGtNQWlLSk84VllFZnhkcnBYaGowb2ZsTEJrZk1COU45NUpiZVhVVW1CSmpaU3Q0Y2FxMWNIRFN2elRJXzl2djRMWUE?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "cb672c13a0ff",
      "date": "2026-12-25",
@@ -710,6 +730,16 @@
      "mots_risque": []
     },
     {
+     "id": "0d8ededb1283",
+     "date": "2026-12-21",
+     "titre": "Attendo Announces Construction of New Nursing Home in Rovaniemi, Finland",
+     "source": "www.marketscreener.com",
+     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWjgyMlFOV21GZ2lGaVFzQS1PWHVhRUk5bXhRQ0dobXlpZlhsdzlldFV4RWk3NFhXSGhCYUM1eGtyYk1FUldoSlkybVhKYmxKNHJVQ2dncDBqNlNJSThuLXIyMGhKM3g2Wk5TNUQzRWt6X0llX0MzOWthVjVSQVNITHJiUHVLWkZCVnhjV3V6XzdldnFWaTJybVczMXg4ZUxTR0l3SjBNNHk2VWpDNEM2OUFrMlc4WVdDc1ZBa2p5N01aUQ?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "4a369da74f42",
      "date": "2026-12-18",
      "titre": "SEB raises price target for Attendo to SEK 150 (137), reiterates hold",
@@ -725,36 +755,6 @@
      "titre": "Attendo Climate Targets Approved by SBTi; Own Operations and Purchased-Energy Emissions Fell 57% in 2025 vs. 2024 Base Year",
      "source": "TipRanks",
      "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVkdhN1hReGl5RklyTzJpLXNfZW5YWXhUNU1MVmJRaGprelVHb0VIbVllYWUzbUVUYlBpRjl2cjFIRmlxR1BwbEJDT09BM3hIbXZCcGx4Ykp5Q2xRc2NuemVqbkphVE5BQVVYTnFtTndndnpaLVF1SFktcWxsMHpfNlA5ZnBpLWhERTNWRFg0RDVka1pjeDhlQUk0YTVOMmVXcVZmVmtObXYzVEhSOTltaTU5X19BSjdEWUo1OGY1SHJtRHkzVVdnT2lWWWd1aDFkNmt6dW1ndGFiejR3YjNzd3pMOVY1TjEtci1CeDRDOGNhX3hWODNMN3NrNjAyMVNfN3c?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "1750c9fc6a64",
-     "date": "2026-12-18",
-     "titre": "Attendo's Climate Targets Win SBTi Validation",
-     "source": "www.marketscreener.com",
-     "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFY5WTU0SHNTcnUtQkJxbFZDdkt4RkpfaXp4dmp3a0dWUTRrUFdzQ0s5bUNlVWt4ZXZwcWFqUFRKM0NBT3poSl9oSG54UjNSQjBvR0ZMSnkzZU1IV0dlckY2TU5TU2lsd1pzcWxtdHRFV3hwTTJtbktvaGJlak1mbzRPRFZCN1B3cXBmaEZuejk3MVFOMW1qdFVuc2IxazQ?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "5af0fee3a1f3",
-     "date": "2026-12-16",
-     "titre": "Attendo to Move From Mid Cap to Large Cap on 4 January 2027",
-     "source": "TipRanks",
-     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZjdGek5SaTNwQVU2cHY0R1h3RjVOazNpV3JOM2JCc2xPTXc4ZGpLSkdUa2p4bmpKVVJtbHpLOEloaTIxdml3X0RxRUpHTG4yMjl0ZDdmUXBEZkozUGNtbmpLbndRbkJULWg2ME8zR09MVGl3ZmJCZ042Ni00VFY5WkZHRDBqY3BrN2Y2VW1aZGR2ZS10SGU2TGo5SUFMNkVldUIxTU9rZDBxVnpUT3ZwNA?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "eb3d4b352930",
-     "date": "2026-12-16",
-     "titre": "Attendo : advances to Nasdaq Stockholm's Large Cap segment",
-     "source": "www.marketscreener.com",
-     "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNcU0wdWIxNmNhSGRqcmZvQkthZkdFVFdNU1JXS1A2UC16V3dvRmZhOW11X2pjejRkUm5DY0J4SEFwd2VHVk1rdFZ1UUJqTHlDczlZSUhWZmY4TE9MbTJfbnBVem5XaXZKV3lrNXVqY3dpbkV3WHBjSDhWbUJaeUpCZXRkTWNLOWFKQ0dRT3BZdmsySkxIWTI0bVRjOE5GOFM3NHB5c2p1QzBYZHBhMTZqWkJmQ0Z5SXFmOUlNZExpejV1b3pORmRoZlhZYlZlTHBLN0lqQ2J2YVVmMnBsU0tiNXFseEk5UWxkNDZMRjUyR2lZa0Z2QldablU1ajJPRFFyeWpoNVE4Z3k1NmFWN19nWDdhQ09RdVgxZGY3Tw?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []

@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-29T02:17:26+01:00",
+ "genere_le": "2026-12-29T23:52:11+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -14,7 +14,7 @@
  "synthese": {
   "debut": "2026-06-29",
   "fin": "2026-12-29",
-  "total": 161,
+  "total": 162,
   "officiels": 17,
   "compteurs": {
    "resultats": 17,
@@ -23,7 +23,7 @@
    "acquisitions": 42,
    "financement": 15,
    "locataires": 0,
-   "cofinimmo": 13,
+   "cofinimmo": 14,
    "autres": 68
   },
   "par_mois": [
@@ -42,11 +42,11 @@
    {
     "mois": "2026-07",
     "libelle": "juil. 26",
-    "total": 22,
+    "total": 23,
     "officiels": 3,
     "par_categorie": {
      "acquisitions": 14,
-     "cofinimmo": 4,
+     "cofinimmo": 5,
      "autres": 4
     }
    },
@@ -1446,7 +1446,7 @@
    "id": "ef80f4fabbbd",
    "date": "2026-09-02",
    "titre": "Aedifica ziet huurinkomsten forser stijgen dan analisten verwacht hadden",
-   "source": "Made in",
+   "source": "made-in.be",
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlFpakEya2dTci10OFVxZEdDTk5NQi0zOE5WSEVjZ1J0ZW9ZSW9ycFJCQXF0QzBtQ1pOSkQzS2pQYzZmNUlZZHhSN01SMzRNUDE1ZjhGeGZLanJEVmxqcFhzazhSem5GZTAzN183RDYwbXlVYnJWM2dQamQ2eW1DcUVVSTBFRlNBa21zTzc2SVdJaDNTa2sxWnNqNjgxZml1dkJnT1l2VGRaVU5vTVpYTA?oc=5",
    "langue": "nl",
    "extrait": "",
@@ -1933,6 +1933,18 @@
    "officiel": false,
    "categorie": "cofinimmo",
    "vu_le": "2026-12-16"
+  },
+  {
+   "id": "ee4994063755",
+   "date": "2026-07-01",
+   "titre": "Zorgvastgoedreuzen Aedifica en Cofinimmo voltooien fusie — artikel bevat een betaalmuur",
+   "source": "PropertyNL",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2ZoTlctbi0xYk5iclZZaTZuRnA0SHRudkNKRVBOOElyV0ZMMmtPVlZJR2dvNktMcFFSaTUwbm9ERWF4aFltWGFtb09OM2ttZnVhOUpPMFJfS3ZiSjhuYzU0MzYtai1IVGtteDBhS3N5dEdpSDdDRHdPWWw4Z3Rfdi1oWjZ6OFk?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "cofinimmo",
+   "vu_le": "2026-12-29"
   },
   {
    "id": "6b057e4296a2",
@@ -3402,7 +3414,7 @@
    "id": "d9d4ac620d1b",
    "date": "2025-10-28",
    "titre": "Aedifica zal voor fusie met Cofinimmo 300 miljoen euro zorgvastgoed in België verkopen",
-   "source": "made-in.be",
+   "source": "Made in",
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc3Z3TFhTaU9VdEktYUt6eDRGLUE3SEwyQWdzNzk2Rm5nZkxzUW1KTjVUUVYxYjdJTzdrbFlHVllIa2JIWEhzQ09iRVFFTG01MWxlWmZwa25BWkhIR0c4cllnT3BwN0tza2FsUS15eGhqSjBMaE1wMHRsY0NWci1zOXB4RjhQemZaOHlnRmhjWjdERlgzVjJ5Y3ZlNUtUTUdaS0VNYjhfakFUaWFQREt4bUJIRjQ1ckFQZ05ReFpZb2ZvSFk?oc=5",
    "langue": "nl",
    "extrait": "",
