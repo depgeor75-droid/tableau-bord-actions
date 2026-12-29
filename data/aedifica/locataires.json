@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-25T23:12:59+01:00",
+ "genere_le": "2026-12-29T02:17:38+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -56,6 +56,36 @@
    "veille_actualites": true,
    "actualites": [
     {
+     "id": "6cb5f2bf477a",
+     "date": "2026-12-27",
+     "titre": "Bourg-Saint-Andéol. Les aînés de la résidence Korian La Bastide ont fêté Noël",
+     "source": "Le Dauphiné Libéré",
+     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd3Jud3dmZ01jbHBQM05ZRjhoa3U2eUJsd2xHeC1OcU03ZEYxN3pzekFrZlFkY0g2WDBBb09FUENPcGMzX2E2NHk1VVZOU254TjBYRHVNZlVqQklGM3VyRFVXTlZYUnF5ZHBVYkljanl0N0M5Rmo2VEZDSTRLUGVfd1hULWVGSW41WjVJRzNRRWptZWtXU2pXUWh1Zm95Ni1JalUwRTM5c2hjNk4ySkdYMQ?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "845b22cb3575",
+     "date": "2026-12-26",
+     "titre": "Clariane news",
+     "source": "MLQ.ai",
+     "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBYlEyRVpCSWtIcURIQWdGc2ZfaVVLWWR1ek9FeHhzeGtubzJueWlkdDlFc0VMc2ZZdkNfYkxlRzk4Z0kwRGU4NQ?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "6964ab75ac93",
+     "date": "2026-12-24",
+     "titre": "L'action Clariane bondit de 7,56 % après un désendettement finalisé en avance",
+     "source": "Idéal Investisseur",
+     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRmV1Ry1IUXJ6RlFQdjZCZWt4VFBZaGhkVFdRSno2WmpNY2xHRHBUWERFXzk5d3lUU0g3WmtERFFwUUFDN24xOVY3RGw0TTFDemRHTGw2ZUxxc0M3YmpIMlFCdUF2MXFZUGNkcnQ4Sy00YUc5UEtGdjlpQVl4WVFBaG5Vdk5wRXFPbWg3bS1OemMxVWN4RjljTHRLdFA5YVFSa1NobVZvZkZlaXR3NjBNM255aDJwSW96UldrUjQ3RkhNX0k?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "98462d35c924",
      "date": "2026-12-23",
      "titre": "Directeur woonzorgcentrum Groendorp wint Korian Award: “Erkenning voor engagement en collegialiteit”",
@@ -76,6 +106,16 @@
      "mots_risque": []
     },
     {
+     "id": "879a1d0a1302",
+     "date": "2026-12-22",
+     "titre": "Saint-Étienne. Un marché de Noël réussi à la résidence Korian L’Astrée",
+     "source": "Le Progrès",
+     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObS1wRmp1VUF4N1BRN0IwUEE2Vzl3SFVjWkZNT1lsOVVUZzRoREIwanFMbzdoOWk1cDN3bEowclltSkk5SzdmTlBPdnp4Tmg3SHJ2OVRablpMVk1mXzFOb1AwTEdLUHFKTkVBVVNpVUl6RHVPT21HSUlfbFFZajEtRVhIRzFiZTYyeEhxa29fakhHS0ZCM1FlcmQtOHRVS3I1?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "34a4ed20d9ca",
      "date": "2026-12-21",
      "titre": "Clariane : DeclarationAchatVente",
@@ -92,46 +132,6 @@
      "source": "Care vor9",
      "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZGJWYXMzdDZHNEtSMG4yZ1c4QVZRZFN2MW1nSmpIeUVNN2lMU2JFaVRYQXdaN3d6TXEtX0xwbG9YZFVIZFZJR3RUaGNkYVpGOHVhdFQ5anBTNXVnaEtza1JwNFFkZzctdG5qd29GMHZTTmF5R19xR1pUUXhNLU9OVkFTT0REOUE?oc=5",
      "langue": "de",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "ef9b6973c1c0",
-     "date": "2026-12-19",
-     "titre": "Clariane SE CALL 3 01/27 (100)",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOODY4ZWU4Qzh5YWNrOEJoZ3A1NTNwZDh2RzQyMjZGNWpBRzVldlRzNTBxNjZxM0dFREVRVXR2Y0ZwSjJaSTJaY2NpdFZiYWFxX3dEZUhLWXJ0cXZXWHNPd25NVXo0T3dNeU5rVUk2RHdkZFp0WW1aSHMyOHl1Z2x4YVdqdi1sbGNtTkNROWE5WXJscVFXZEFPdFpDLUpmYmUzYlJDVjdlbVpFeXBQdG8xNGhVbGJfdURvc1FtTXNyNHhnTFJuai1z?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "e0bbd7858109",
-     "date": "2026-12-19",
-     "titre": "À Orléans, le marché de Noël de la résidence Korian Le Baron enchante petits et grands",
-     "source": "La République du Centre",
-     "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOVB3dlBOY2dFRHgzUDAzWFA2QnQwbkJpbU5FbjVRSmNpQTltZGZheVFFLWNWVWh6ZDl5bkdrSHZZUXNSTXVGdWtzZnJlOHdvSUtFMDdvMWlJdzR0WTZYLXFiZEw4X1ZkTWFCYUxlNVU4OF9OWmNoWElfLWJBTllqdmg5Ymh0UnlIZFdlMW5Yamc1OXhuTlB5cFNLbGdaanZ0M0lvamx3WmNLd1dtOVdhc0NfMklCZmdHZ0d4OHJfY3ZNU1N4dU00bHVNSFdleTVLa2E2UA?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "c5ff4bebbd4f",
-     "date": "2026-12-18",
-     "titre": "Clariane : René Holeček franchit en hausse le seuil de 15% du capital",
-     "source": "Zonebourse",
-     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdGxGbFIxTzFyaTZkZjNSWENqZHFnZThQdzZ6YzBWTFZ6Um55aklxQm1SeFU0cENocnJfSmZpdGZJWGEyMVYtUDR4ZC12YnMxM0pidWt2MUpOanN4d002cm5ZQnN2STQtZW9tVlpCckNoYWxZWEl6WXcwME1qVWEwbnZSQVBWTGNEOUEzQzNVYlUtVXY1V2JUT3lveDVoZlNhWGxtNkVROTJoak1zM0RYZWZ0bHBMU1FRdmtUMkxVSjdkaXNiWGo0?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "bc2a677ad56d",
-     "date": "2026-12-18",
-     "titre": "Clariane SE CALL 4.1 12/26 (100) (KC1L264.1) - Cours Option | FREX04006323 - Cotation EURONEXT PARIS MONEP",
-     "source": "Bourse Direct",
-     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ3JuaFNaTGRoR2pjQjBKOVczZ1J4cFE5aU5PZnlNSGEtVFR0UnJxTUUzZ0ZraFhpZUR0MFZWcHo2T2hJS1lRa09IeDloenR4THFUQ0JLd0EzbU5SZ01fQU42RFVlVW94dG9TdlBfY0FwUUVOODgwWGg4UlJBSW5Vd18tcVBmV3h1WmE0ME9yUmxmdHMyQ0lYR1Nmc012dmoxOWM0VjRzMU5rcUVNaVpVRXJrdUh0NFZtYms5TXlvME1GRDNI?oc=5",
-     "langue": "fr",
      "risque": false,
      "mots_risque": []
     }
@@ -270,6 +270,36 @@
    "veille_actualites": true,
    "actualites": [
     {
+     "id": "ef47a8908f63",
+     "date": "2026-12-27",
+     "titre": "Balbigny. La résidence Emeis décroche le label Établissement Gourmand",
+     "source": "Le Progrès",
+     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUVVldXUxUDRjN0FWNjdvSDNxVnlVeFkyU2dGckVza1dJRnFwMC1WaXNpNlBnMWdrTUNUNl9ZdGlOSDlUU3p6OXJIcTdxNzkzU2F5RlNtdmQtZnVtb1dJcmw0Y1VsVGdZd2MtdXZZcTJJSDlwdUx5ekJuT05OVVQ1VjhmcDRuLUVkR2tUMnVtZ05RQTdOYnNRc3lHTGlDcFVmNU53?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "cbafcce14482",
+     "date": "2026-12-24",
+     "titre": "EMEIS: Objectif de Cours et Consensus des Analystes | EMEIS | FR001400NLM4",
+     "source": "Zonebourse",
+     "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43enJLU0wtOUM2OHpwQUJycElwRFBidHNNNlF0c0J2Wl9xSm5PMURUUUIwS1JDVElFNUdRLVh6bEFxUXZSaUNJYjRzY3hBWUtXUy1mcnZrLWhaRFJkS1VtMUNLNk5QRnJqWHJNSDRn?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "bdf4aa0721f2",
+     "date": "2026-12-24",
+     "titre": "EMEIS: Graphique de cours statique | EMEIS | FR001400NLM4",
+     "source": "Zonebourse",
+     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51Y0Q2Um85WWpvVThHU3pQM0Yzd0ZpVzN3UnJQRWN1SU14WkJibFVLb0c3S1FBdExGX3l5NndYektTcjVMV1BjbTlRT1RvZk1zRkhzdktQTUhRQzFxeDdjRDBRYTZZNldCMVRqN2dEeWMzUjAydm04?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "4f0dc7cfcbbe",
      "date": "2026-12-22",
      "titre": "L'action Emeis bondit de plus de 16 % sur un mois mais reste à plat sur une semaine",
@@ -316,36 +346,6 @@
      "source": "TF1 Info",
      "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeV9QNVliUjBhY2NORmlWdl9xOHRSV3dEa3VycmFFQ0hnTkt4N3diNG5qMXhhWFFnS0JfYmQ0dFdkN2VVVmZzYjgxVHFGZmZGQjhjS3RESFJjbDRuUF8tVkV5ME1xOFZqSG1JakxNdnE5Q0xrVW92SHY2bFNIREM0SmRHeFFmU1VWX3g1eHBCT3d0WC1MLW5xVkRncnB3Q3htb28yVm04SQ?oc=5",
      "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "ff850d17a6c4",
-     "date": "2026-12-15",
-     "titre": "Emeis Aktie: Aktienkurs, News & Analyse",
-     "source": "AktienCheck.de",
-     "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2dmNXM3VheGFIa0h4QUZkWE1IWG5HbWlkWGJ0cFo4RGdlM1loNldZWG96RjNlazlNTHRXZnJNVnU4bl9zV3JNWHAzekdHa1lEckV3?oc=5",
-     "langue": "de",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "37005285cee0",
-     "date": "2026-12-14",
-     "titre": "L'action Emeis grimpe de 2,5 % et revient au contact de sa résistance de 11,68 €",
-     "source": "Idéal Investisseur",
-     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdl9ad20xcmEzZkVqcjVPbmdtbVRPQ0NCc3F6ODBKSHdYNkVRbjF4NjZUelRZMnlTOW9NTjJGMnJyY3E2RXBtbUsyZ3lRMnNiX0gxUVRPSDFpNTVtSnVTU1YtU1Z5cUdMNG1ZWXA3MFo2N3VoOXBlXzhmQWNGbnBGdG1WaWFIMVJUQ2lwMHZMMVRPaU9laHQ1N3FhR1JoeTNhVWVrUkE4Wk10SFM5blE1U2JMVlRZVUozTnhaYWZxdFV4ZFJDNFk4?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "a173621f0cdb",
-     "date": "2026-12-13",
-     "titre": "Emeis Prinsenhof",
-     "source": "Focus en WTV",
-     "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44VWE2ek1pRTFMc3dWMFJGMkRxeGFKd0h0dHB3Q2xIZ0JVcXF5cXpNMDFyVmpCY1ZRNld3a0Mya0NFdDEzczM2Z0x5T2NTLWFGczEySUtn?oc=5",
-     "langue": "nl",
      "risque": false,
      "mots_risque": []
     }
@@ -420,6 +420,16 @@
    "veille_actualites": true,
    "actualites": [
     {
+     "id": "e2b8fe4eada2",
+     "date": "2026-12-27",
+     "titre": "Emploi : DomusVi et France Travail s'allient pour le grand âge en PACA",
+     "source": "Presse Agence",
+     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWdJcExrZ1VibVAtMFhRaC1pR0pLVk9HTHg3SDU0aTlRWDBCcnFDUnd0YlR2QndSaWI5ZkU4ZC1PTGFHdURTZEg4R1FoN2NuWTN5UjhGUVk0aEE5WERZakhPVXgzeVFmTVIwOVBVeFJwdldDRVY3RWw2RWFJcGRuQUVqLVpURjJXX1JSUFZyV1lzM1hPcTRkTktHZGdKdndwVzY0eElUamFmODNIMjVz?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "0115c3822846",
      "date": "2026-12-16",
      "titre": "DomusVi cède les murs de trois Ehpad pour 38,8 M€ à une foncière singapourienne",
@@ -470,31 +480,21 @@
      "mots_risque": []
     },
     {
+     "id": "27af1cabd003",
+     "date": "2026-11-09",
+     "titre": "DomusVi Ransomware Attack by Black X | RansomwareRadar",
+     "source": "SOCRadar",
+     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMzNwY0ZpX1BUY2p5VVpZay15dEs4RkxwX2JJNk5XM2xnWEU0Zl92NzZQelk5R3Q1Mlc1ZlpZZUxjdkRnb2ZMU2ZXYk5STGdsdE9Nbng3cDdZRnVFVXdEZGo1Q2FNcmo1QWQ0djZJaUZDWUllSDF0SG9haEpidmtnMmNZYWcxRVYyaHpuSUFCTHM?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "f211e23053b3",
      "date": "2026-11-08",
      "titre": "Recrutement dans le grand âge, France Travail Paca et DomusVi prolongent leur collaboration",
      "source": "La Provence",
      "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQa3RYWUdraGJkVkg3X3BPMFRBWW9KN1hhRlFtNTRHTzNxZU9RRW00VTZSWVBxaTZSTGdSWGxzWmpMX1JwdWhLOXNQdDV6cTh3QjhyaVI4anR3MjZjRHdFTW5Cd2hORmVhWTlRTlc1WXNJUnRSVGZ1dTBXMDM2b1ZLSTRoLTFlUG5KWURibzAxak93SkhtZ2tRYktRNTNVdWpRb3dXNC1zWEdKbEVLeUZabkl1Y3VwLXJ4R05RdHE1eGEzZ3UzQk5VNUpFYmc5NlZJWUR5UFRxODlJSE9FYl9VMHkyeU5Qdw?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "741c882f97f2",
-     "date": "2026-11-06",
-     "titre": "DomusVi et France Travail renouvellent leur partenariat pour recruter autrement dans le secteur du grand âge",
-     "source": "France Travail.org",
-     "lien": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOMmZqZ2Vya3ZWMmlHQTY4MGhwc3lPby00SVNGYmxzZi1GRTRnMTN4a0dhTk5iNExVbTd4aEdTam56M2ZfVnBYSy1IN3o5NzU3ZlJ1NHpoOThwYkFwOFhLVTFXclVwc3UzNlh4VUZNV1FFSGpGY3ptQ2NqTG9YQTk1VWVCX3pLelpSejk3T1FncVhCUGwxMVYzVUhhWVBLcjFUMGlkWkp3VVRUdVl5U01pX203SnlnTlNUVnRpY25ZMnd4b28zeE5OeVpaYzg3QXRTeUdZQVJmMlc5cW5ZeEQ4WjFMa1RwbUpwTy04T0E2ZWx1RGM3aUQwZXdPQlFFdDR2cDc4cXBkSmJGdVFfWUZZTHY1TTBuUmZpWXV5NnRiVVFmajJmRENoc2hzREYxRVFJU2VaZGd1X2hEUjhZZ25zUjJ5S25qek5jTFF3?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "ee44c4fc959f",
-     "date": "2026-11-06",
-     "titre": "Emploi dans le grand âge : DomusVi et France Travail à Marseille",
-     "source": "Presse Agence",
-     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdHVFSl9TSlgtM2tsVDVua2RiVmlybE5uSTFXU0t1ZWVqeGt6NXhmYmR4R3FGS19xMjVlMXM5Y2FTd3hha2Rrc0NMb0FyWURCOHdvQWRPblBReVFmTjhQOXJqQUcyR19jUHQ3bWczYWZSdC11OVAyLW51MzVlMHUwZFdvMHpRX19VcXBxTzI1U0NBdXNSc3R5RWVxcHZWUkJWYW9PZkZnSlpjcERiLWR1eGNMcWtEQmYwRnltUUYxb1RLZw?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []

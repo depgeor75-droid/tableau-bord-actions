@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-25T23:12:46+01:00",
+ "genere_le": "2026-12-29T02:17:26+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -12,9 +12,9 @@
   "autres": "Autres"
  },
  "synthese": {
-  "debut": "2026-06-25",
-  "fin": "2026-12-25",
-  "total": 159,
+  "debut": "2026-06-29",
+  "fin": "2026-12-29",
+  "total": 161,
   "officiels": 17,
   "compteurs": {
    "resultats": 17,
@@ -24,7 +24,7 @@
    "financement": 15,
    "locataires": 0,
    "cofinimmo": 13,
-   "autres": 66
+   "autres": 68
   },
   "par_mois": [
    {
@@ -103,12 +103,12 @@
    {
     "mois": "2026-12",
     "libelle": "déc. 26",
-    "total": 31,
+    "total": 33,
     "officiels": 3,
     "par_categorie": {
      "acquisitions": 8,
      "financement": 2,
-     "autres": 21
+     "autres": 23
     }
    }
   ],
@@ -122,6 +122,42 @@
  },
  "synthese_ia": null,
  "articles": [
+  {
+   "id": "078c9722df0b",
+   "date": "2026-12-27",
+   "titre": "Aedifica kiest voor zichtbaarheid in België",
+   "source": "Het Financieele Dagblad",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNlhscjhMNkR0ZFdKYlNPYUtOeGxqN3lrWWs2bE9Ia1kzX3lnMnlHRmdZeTF1QzJ2Zl9pQXhqMGZ1R3lpQXMwQzk1OHREZGpld3hzS01qTVFYX2o4bVY3VEh6cjAzMVdUY29GcUozeFhzajRHR2gzLTlnLWRDZXBLR0wwa0wwdW1SRnlCWA?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-29"
+  },
+  {
+   "id": "e53c11e6a46a",
+   "date": "2026-12-24",
+   "titre": "Aedifica: Graphique de cours statique | AED | BE0003851681",
+   "source": "Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLTjU3NnR2Z3VWOGloaGpxTjNGX0xiTFJ0b1E4eVJwS1kyakVDRDh0Rm84LU5JeXJfNjFmaEZRSkZ4bmRCRWlZekR5dlk4STNnVkVCV2V2OXlpUDNwSF96MHdEMno0aWYwa2h4eURPbGRzNzJ1RVdtLXo4V3I?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-15"
+  },
+  {
+   "id": "9d608dc313ac",
+   "date": "2026-12-24",
+   "titre": "Adviezen van Aedifica | Kopen, houden of verkopen",
+   "source": "Beursduivel.be",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10S19PeUs4R1hsTXlUdDd5VUhLREU4V2Q0LVYtMmUzd3llc3dDRmpmcUo2S3Q1eW1LM2JWc3k1UE56cWlIMzd2WUtkRjZDbzh0RGNXdFdSN0NfWF9GY0xUNGpjUV9NSURpdmNCTzFQUkhaUmJZLXN6VHpZWGQ?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-29"
+  },
   {
    "id": "edcaadded4f4",
    "date": "2026-12-23",
@@ -169,18 +205,6 @@
    "officiel": false,
    "categorie": "acquisitions",
    "vu_le": "2026-12-18"
-  },
-  {
-   "id": "e53c11e6a46a",
-   "date": "2026-12-18",
-   "titre": "Aedifica: Graphique de cours statique | AED | BE0003851681",
-   "source": "Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLTjU3NnR2Z3VWOGloaGpxTjNGX0xiTFJ0b1E4eVJwS1kyakVDRDh0Rm84LU5JeXJfNjFmaEZRSkZ4bmRCRWlZekR5dlk4STNnVkVCV2V2OXlpUDNwSF96MHdEMno0aWYwa2h4eURPbGRzNzJ1RVdtLXo4V3I?oc=5",
-   "langue": "fr",
-   "extrait": "",
-   "officiel": false,
-   "categorie": "autres",
-   "vu_le": "2026-12-15"
   },
   {
    "id": "3b5d65c6f2e1",
@@ -1867,7 +1891,7 @@
    "date": "2026-07-01",
    "titre": "Aedifica NV/SA – Completion of legal merger by absorption",
    "source": "GlobeNewswire",
-   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOdDVYbWRmV25wV1lPeWtGdGJUTjAyT2tvMUdFQ3A3Z3hQSE9IN0xYY0VZOVJSc0J1aFY0MUZ4TV9uVEduSTFoWlR4ZEYtaVRIdEpQVnJJdjRmc1hGbU4yRGlLTjNLamxDSjh3UFZfQndqdVZVYm83ck0zcGRBN2NBci00UXE3a3lRZkszQjN6R2JXX1NxMkNqNzlzd3pLV2Z6cVpqRmVXaWs3dkRFalVodnRRUnlrQ3BsQlRpbkV2SmFka0M3XzZsVzc2YjZjelplci1MNV83bjlzeWxHNV8tSzEyWFdFbWxyVFcydHBWWi1yVXBlOEo1aVA1R0MweXRvOE93TmIyb0NZekpSRUQyUjl4STBITVpMUmpF?oc=5",
+   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMjZRNUk3OXZLR3F4bVBTODI0QkhxZkotQVlva3lJVTJmRzd3ZkRLRTFKZDRUQklYSXIxOHpMQzN1SF9ueExEb2FVeEI2TXE0SWl4TlNRZDZTQkttZ0txUmFMTVJObVVZMXlsanZxTFRXb1RDdU9fbEp0dlNWNUcyekZuOGRIeVcyWS1VNTJjREVXbEVSUGE5OTdsaE5lc2FSNlhwazlCTEUtb0JGOURJeW9hcGFtbzQzMlVZWk9oV09nbGM4aE85Z0prV2h6Q2tPdVJtdWZJTlllcEstWGk2WTBVZm43QVFaVnJ4eGl0TzktZ1RKZEZXXzM5WDM3c3prX3FFNENxYmhPRU9YWjZuUHVnQnRiR0Z0eDM0?oc=5",
    "langue": "en",
    "extrait": "",
    "officiel": false,
@@ -2317,6 +2341,18 @@
    "officiel": false,
    "categorie": "autres",
    "vu_le": "2026-12-02"
+  },
+  {
+   "id": "401ef49ee99f",
+   "date": "2026-04-25",
+   "titre": "Analyst Ratings AEDIFICA – Price targets and consensus",
+   "source": "Idéal Investisseur",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR3BwZjFuRVpXNF85LVRaMnN6QUtDUl9HeXJXRzgzMzVMdnJyZVdnNFgtSWFHZm1UYkUyMEd2NnRUaTRLSlJxM0JTVGtOby1rZmxEZ0FtVmRra2NmbUNwcFRFNkZWdDUzYkZSMVIxUEExSjNkNzB4eXktd3lXNmR0QVliMlFXYWs2?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "financement",
+   "vu_le": "2026-12-29"
   },
   {
    "id": "888561da134f",
@@ -3591,6 +3627,18 @@
    "vu_le": "2026-11-21"
   },
   {
+   "id": "3e78a9378fe7",
+   "date": "2025-07-18",
+   "titre": "Concurrentiewaakhond vertraagt megafusie Aedifica-Cofinimmo",
+   "source": "De Tijd",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd01PcDlwdXQwY3VGQ2gwbl9lQkc0eGw3TXJwWjRvUklTc3dTU3Q4QnFNQnM1ajFEd1ppUll1Tl9NTUFXZXRjUW50VUR4NzlTNFdYaGdKT0lJZ2hNUTV2YW1lWF9JMHo3RnlyeDM4S2FubUdQTmxadkZneUZOcHBsMVJsSG15WmtpWFgxLXpYdnQ5cmFmeS1VSjVwcmozcnVtZWNXaXZrQXQ4TEZ2ZEt3dlVNZw?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "cofinimmo",
+   "vu_le": "2026-12-29"
+  },
+  {
    "id": "a9b20206aeac",
    "date": "2025-07-13",
    "titre": "Aandeelhouders Aedifica stemmen in met fusie met Cofinimmo",
@@ -3829,6 +3877,18 @@
    "officiel": false,
    "categorie": "cofinimmo",
    "vu_le": "2026-11-21"
+  },
+  {
+   "id": "11df17974c68",
+   "date": "2025-06-05",
+   "titre": "Aedifica overtuigt Cofinimmo met hoger bod",
+   "source": "Beursduivel.be",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM0VRYmJSbU5wZVF2dHdwTzNvQzBzbVJsMWdLSWNrWVgzRXhzeU1rQWJqMklKUkVrY3FDVVNIZ3M0YUg5dWFnd2dyb3E5b1hiX3VKRzE5c2hOeVJuRWpSdEtNMmp0d1BWS1JDQXhuNGpHNkthM2xuaWxLMy1WdmlxRGsyT3Qxd0RHN3ZEelRkSm54Y2dSVVlnZE1YcGE1Zw?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "cofinimmo",
+   "vu_le": "2026-12-29"
   },
   {
    "id": "32c7c2c0af2d",
@@ -4669,18 +4729,6 @@
    "officiel": false,
    "categorie": "acquisitions",
    "vu_le": "2026-11-25"
-  },
-  {
-   "id": "b1ba4ee2bd9e",
-   "date": "2024-12-13",
-   "titre": "Best of Year Awards: Aedifica",
-   "source": "Interior Design Magazine",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWExFMzZYQ3JQQ2ZNWV90RkY5ZlNNNTZGd2xFb2VjbHc5NjFrcU9ramFua0V5b3NMX25ZUWdoOXJjbklaR2daQVNKcDR6ZmRJTHBOVDZhMWdpNlVteFBmQTRxWmRmOU5CSVZndmVwRGpwRWFvV25Sdzg1MXhOaG9NSmx0NmNuaE8tTDBSRTNB?oc=5",
-   "langue": "en",
-   "extrait": "",
-   "officiel": false,
-   "categorie": "autres",
-   "vu_le": "2026-11-21"
   }
  ]
 }
