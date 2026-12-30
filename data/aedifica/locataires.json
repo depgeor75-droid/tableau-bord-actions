@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-29T23:52:24+01:00",
+ "genere_le": "2026-12-30T23:59:03+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -22,28 +22,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 4.65,
-     "date_valeur": "2026-12-29"
+     "valeur": 4.66,
+     "date_valeur": "2026-12-30"
     },
     "periodes": {
      "1m": {
-      "valeur": 4.618,
-      "date_valeur": "2026-11-27",
-      "variation": 0.69,
+      "valeur": 4.658,
+      "date_valeur": "2026-11-30",
+      "variation": 0.04,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 3.834,
-      "date_valeur": "2025-12-29",
-      "variation": 21.28,
+      "valeur": 3.894,
+      "date_valeur": "2025-12-30",
+      "variation": 19.67,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
       "valeur": 27.7,
-      "date_valeur": "2021-12-29",
-      "variation": -83.21,
+      "date_valeur": "2021-12-30",
+      "variation": -83.18,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -55,6 +55,56 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "cecf883d03ee",
+     "date": "2026-12-30",
+     "titre": "Clariane SE CALL 1.5 09/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTGVxMllyelByakRZSlNYcXYxUndzWkJ1cDhUaklaVEp4dmtSTmZqV3hESFZEa00yVk5HM2RqVFBGWl9jalEwaXRrY1FTUGVLVFZiaVh3VGpUVWJVb0NmbnpFT1pBNzNRVkJNWGpYWFZVVC1TR0xieGtrQWctVXVwcmxCeUp4ZXBxQy1vaGQzMWlHS2d0UThZNGdDMnVCRW9tWFRZSlNpbzF6SkUyTzdvZjRqbGxwaktteGFYX3RZcHE0V2U5Rkc0MFRR?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "7dedb1cb44bd",
+     "date": "2026-12-30",
+     "titre": "Clariane SE CALL 0.4 09/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRE83RVRIWkpjU3dTbVlQZ0JTVmJYZjY1blZiQ1RHNmpTRlp1ZWV6Y3NIUmdfRW1zallaZ0lTSjdJUEtKQjdWVkJBZzZzaGVXWmZNcHl5Ty0zTDJWMnFfTkluTmx4UHFtTWRDMjlDVjg2RzJJcGQwUjcyNjdkOEVBZG9uYkdnVDlhUTBqcHdLQ1FWU0pIWmpKTlgyRjlScEtjM1RfcXlob0xOWHA2UWVtSEhOMGh6TEthV2d3bWh5aFlwZGRRQ0ctNzB3?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "0715383f3de2",
+     "date": "2026-12-30",
+     "titre": "Half Year 2026 Clariane SE Earnings Call Transcript",
+     "source": "GuruFocus",
+     "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MS1NKTy1hcDRJQ0QwYVZYY2gyN2RpV3g3SDBrRFRTeEVVUW5FOUU0X1E1ajNLOVEtbUNTU2pERlQwV19KS2R4ai1UVURlTEU3TjFsSW05ZXVTM3c0cTRUbnZLMG9VeHJSbEhIYVhJaEM?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "2803e7fd0046",
+     "date": "2026-12-30",
+     "titre": "Q3 2026 Clariane SE Corporate Sales Call Transcript",
+     "source": "GuruFocus",
+     "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JZXFCa2h0UUJzakRoOUVPeE1QUEgwem01MGo5UWZLcDRsbjVFMkRfZURfZjBtNklwYVRzc3hWSDZFUU1jWEg5VkEyVnR3TGRYMmU0S2ZsVmd2aVVKTG40czV1bXh5aTJhWFFoYnczQ18?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "7d2cf4c53166",
+     "date": "2026-12-29",
+     "titre": "Clariane SE CALL 0.4 03/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN2dDTUJ5a0lLSGw2OGhXbjVMNExCd0tMU0MzOUVjZHR1N0ViazV5Q04tbW5JOTBqY3JlTVB6akNreUFIUVVEWTlzSHozZjlwWTVhcGFTaUxCalhXV19rMU1sQUoxeGVBd0RnVE9NNHVGRUxfLVpGR3lFR1NpUzJfdXZtU25kdmV6STFUXzI3V2Mtb1FYNzZkOGxmeFFYVkxIbGxzOVJtSVp4SzhrNUV0ZS1jNGZCemtkN2FEZUwyajZrREdUeExub2xR?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "6cb5f2bf477a",
      "date": "2026-12-27",
@@ -82,56 +132,6 @@
      "source": "Idéal Investisseur",
      "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRmV1Ry1IUXJ6RlFQdjZCZWt4VFBZaGhkVFdRSno2WmpNY2xHRHBUWERFXzk5d3lUU0g3WmtERFFwUUFDN24xOVY3RGw0TTFDemRHTGw2ZUxxc0M3YmpIMlFCdUF2MXFZUGNkcnQ4Sy00YUc5UEtGdjlpQVl4WVFBaG5Vdk5wRXFPbWg3bS1OemMxVWN4RjljTHRLdFA5YVFSa1NobVZvZkZlaXR3NjBNM255aDJwSW96UldrUjQ3RkhNX0k?oc=5",
      "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "98462d35c924",
-     "date": "2026-12-23",
-     "titre": "Directeur woonzorgcentrum Groendorp wint Korian Award: “Erkenning voor engagement en collegialiteit”",
-     "source": "HLN",
-     "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdHNXUElaOG41cmJraXZFUW12VW95dElTcHU0ekgwUjF5aGpmczJ2Ml9hQkhqRU85Z1VabzdSTml5cU5PcEJOTzJHNDl5SWYzOVZFR0dvem9IUkxBblVEYXhSb0liVHZhckM4WUJSa2Zndl9EbVFSUnhmRUg0WnFKa05uTm5jSy1wVWphLVlsOFc2YnlDOExPdmE2T0R1UUlpR0dnSnNublBMRlJocXRNdGh2ZEI4VG9CaGQ4UjJXVlljclJzajdqbWtPelJubHdw?oc=5",
-     "langue": "nl",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "5752312a2d1a",
-     "date": "2026-12-22",
-     "titre": "GROENDORP Horebeke in de bloemetjes tijdens Korian Awardshow regio West",
-     "source": "Nieuws uit de Vlaamse Ardennen",
-     "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmxwZG1UeXVETklZTVNUX3NtRFNkaTZiQmZFZk9IX0pkU0c2S1FjeWN3enBmME9qZy1QTmxSa3pTVXgzTl9XNHlfbUY2UUFVRWx2NEtIN21CM1hSdzVvREVVeGkzS29aM1E5WC03WFd3TGJkdXpjbFJOTlc0LUQyMzdOSE1MSFNrSEFSbDZnM0pGLVJuR3UwZTBVQ0oxRGJKdlgwM253?oc=5",
-     "langue": "nl",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "879a1d0a1302",
-     "date": "2026-12-22",
-     "titre": "Saint-Étienne. Un marché de Noël réussi à la résidence Korian L’Astrée",
-     "source": "Le Progrès",
-     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObS1wRmp1VUF4N1BRN0IwUEE2Vzl3SFVjWkZNT1lsOVVUZzRoREIwanFMbzdoOWk1cDN3bEowclltSkk5SzdmTlBPdnp4Tmg3SHJ2OVRablpMVk1mXzFOb1AwTEdLUHFKTkVBVVNpVUl6RHVPT21HSUlfbFFZajEtRVhIRzFiZTYyeEhxa29fakhHS0ZCM1FlcmQtOHRVS3I1?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "34a4ed20d9ca",
-     "date": "2026-12-21",
-     "titre": "Clariane : DeclarationAchatVente",
-     "source": "Zonebourse",
-     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbU4xQTlZZ2JoTDJWdThWbkpUV3lvY1pnWUp2UDA4eHZscXhvS2QzODJ4dl9GUWkySUNRcE9wQ1p5VTBUVTk2SEw3QXpXYUxQNDhWQnVuNU9nNV9IUThHR05JaHhfVkFiQ3ZzaTVOTDVwSU90ejNKeG5XYWo2SWFJOHp6NVFKdTBTMFRIUHpmVGNQX3JJblE?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "1363af631805",
-     "date": "2026-12-19",
-     "titre": "Korian Deutschland bekommt eine neue Finanzchefin",
-     "source": "Care vor9",
-     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZGJWYXMzdDZHNEtSMG4yZ1c4QVZRZFN2MW1nSmpIeUVNN2lMU2JFaVRYQXdaN3d6TXEtX0xwbG9YZFVIZFZJR3RUaGNkYVpGOHVhdFQ5anBTNXVnaEtza1JwNFFkZzctdG5qd29GMHZTTmF5R19xR1pUUXhNLU9OVkFTT0REOUE?oc=5",
-     "langue": "de",
      "risque": false,
      "mots_risque": []
     }
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 69.42,
-     "date_valeur": "2026-12-29"
+     "valeur": 69.94,
+     "date_valeur": "2026-12-30"
     },
     "periodes": {
      "1m": {
-      "valeur": 72.06,
-      "date_valeur": "2026-11-27",
-      "variation": -3.66,
+      "valeur": 71.32,
+      "date_valeur": "2026-11-30",
+      "variation": -1.93,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
-      "valeur": 54.88,
-      "date_valeur": "2025-12-29",
-      "variation": 26.49,
+      "valeur": 54.92,
+      "date_valeur": "2025-12-30",
+      "variation": 27.35,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 52.92,
-      "date_valeur": "2021-12-29",
-      "variation": 31.18,
+      "valeur": 53.48,
+      "date_valeur": "2021-12-30",
+      "variation": 30.78,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -236,27 +236,27 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 11.57,
-     "date_valeur": "2026-12-29"
+     "valeur": 11.52,
+     "date_valeur": "2026-12-30"
     },
     "periodes": {
      "1m": {
-      "valeur": 11.43,
-      "date_valeur": "2026-11-27",
-      "variation": 1.22,
+      "valeur": 11.34,
+      "date_valeur": "2026-11-30",
+      "variation": 1.59,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 13.83,
-      "date_valeur": "2025-12-29",
-      "variation": -16.34,
+      "valeur": 14.46,
+      "date_valeur": "2025-12-30",
+      "variation": -20.33,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "5a": {
-      "valeur": 5613.6504,
-      "date_valeur": "2021-12-29",
+      "valeur": 5582.9961,
+      "date_valeur": "2021-12-30",
       "variation": -99.79,
       "unite_variation": "%",
       "impact": "defavorable"
@@ -646,28 +646,28 @@
     "devise": "SEK",
     "bourse": "Nasdaq Stockholm",
     "actuel": {
-     "valeur": 152.1,
-     "date_valeur": "2026-12-29"
+     "valeur": 152.0,
+     "date_valeur": "2026-12-30"
     },
     "periodes": {
      "1m": {
-      "valeur": 134.6,
-      "date_valeur": "2026-11-27",
-      "variation": 13.0,
+      "valeur": 136.5,
+      "date_valeur": "2026-11-30",
+      "variation": 11.36,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 82.1,
-      "date_valeur": "2025-12-29",
-      "variation": 85.26,
+      "valeur": 81.9,
+      "date_valeur": "2025-12-30",
+      "variation": 85.59,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 38.48,
-      "date_valeur": "2021-12-29",
-      "variation": 295.27,
+      "valeur": 38.5,
+      "date_valeur": "2021-12-30",
+      "variation": 294.81,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -685,6 +685,16 @@
      "titre": "Attendo Repurchases 80,000 Shares in Week 52, 2026; Program Total Reaches 1,460,000",
      "source": "TipRanks",
      "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRGNJNUU5dFVZSTRFQ0NBZUF4ZzRxei1zNGdkOFl4b3otVk5JeTEzTm8wLXp5MlEzbW90NGtUT3N6c1JYanFyREN5STJsMl9GTWpna0ZGZXkwVk5fTXhqYU1UeFhjVHg0RExWVkhHRXNObTFpTWtLek82V0s2T3d1dllmSEUxSWtoalVpd2Y3ZndZZVRKVVpXQk4zbWJRVUdCaFhTN2FlTExaMWJJc3NEUGNRbW02ZzlfWVhMcTl4WkZURjRfaG92TnVn?oc=5",
+     "langue": "en",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
+     "id": "6f723927e1a2",
+     "date": "2026-12-29",
+     "titre": "Attendo : Repurchases of shares during week 52, 2026",
+     "source": "www.marketscreener.com",
+     "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQVWEtODVCa2RLb2JJek93ZV9QVUpyS29pQmxDV3lyRGZNVGk1RS1kNGtWWjlidk0wV1NBRFJTRzdZdTBpVEpsdGVWT19aWFpJQTBiREF1RFQzR3MzNGNWamY4bWVQZXNCNGpHX29Sd1BvakkzLUItWVlaWjZpRDIzREhVaXNXVm9kbjgycy1kRkRzUzUtZ0R0bk5TcVV1aW1WXzZTdEpKVGFwTGlpM1VmLWlJaGNlR1p4My11MnVEZEhweFNYQVRmRVJBSDVIbjZ1cGtXV2JnMms3Wm9BdGFNSWRtUEUybEgtRG1YdnRzQlZJSTl5Q1laVGVNdnVHQ0hwRHR0ZlJQV185RnF1dHBBejdZTQ?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []
@@ -745,16 +755,6 @@
      "titre": "SEB raises price target for Attendo to SEK 150 (137), reiterates hold",
      "source": "www.marketscreener.com",
      "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPRGRfZnRBU3Y4NEFOUFBFTE44aFRBX0tnZkRTX0d2QWpNV2w4bVA3TmlCVXZsclhUMk9VMEViTy1nMHlndzZfN3JqY1JNeGI5cy13cWRUY185ZEVNV2tBMU80eFd6d21FQ3Awdy1NcmZ1cWlURTVnSUxoSmdRV05EVDZGZlp2RXNLWjlKUGJpNEw2MkRjTVUzNHRwZ0RNa0c5OXlydGpoQ3VrMk9RLXYxY0VFUUNpbVAxTE5Kb1JIR0FCVjVQblBmQU9kMVNkOFdKekw0bjN2bVMwTER5Ui1zbVZXd1JTZTBDUUJCbEQ2cDFpRlZPZk5TSWRvaGV5NkJ3V3g4S2xGSGpKOFFZT2ZvcGU3N1JXQlFvZi1OTmRJRzJDS0JzeWdRQVJB?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "25d709b6d620",
-     "date": "2026-12-18",
-     "titre": "Attendo Climate Targets Approved by SBTi; Own Operations and Purchased-Energy Emissions Fell 57% in 2025 vs. 2024 Base Year",
-     "source": "TipRanks",
-     "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVkdhN1hReGl5RklyTzJpLXNfZW5YWXhUNU1MVmJRaGprelVHb0VIbVllYWUzbUVUYlBpRjl2cjFIRmlxR1BwbEJDT09BM3hIbXZCcGx4Ykp5Q2xRc2NuemVqbkphVE5BQVVYTnFtTndndnpaLVF1SFktcWxsMHpfNlA5ZnBpLWhERTNWRFg0RDVka1pjeDhlQUk0YTVOMmVXcVZmVmtObXYzVEhSOTltaTU5X19BSjdEWUo1OGY1SHJtRHkzVVdnT2lWWWd1aDFkNmt6dW1ndGFiejR3YjNzd3pMOVY1TjEtci1CeDRDOGNhX3hWODNMN3NrNjAyMVNfN3c?oc=5",
      "langue": "en",
      "risque": false,
      "mots_risque": []

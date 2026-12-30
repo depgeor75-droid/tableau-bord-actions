@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-29T23:52:11+01:00",
+ "genere_le": "2026-12-30T23:58:50+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -12,31 +12,30 @@
   "autres": "Autres"
  },
  "synthese": {
-  "debut": "2026-06-29",
-  "fin": "2026-12-29",
-  "total": 162,
-  "officiels": 17,
+  "debut": "2026-06-30",
+  "fin": "2026-12-30",
+  "total": 157,
+  "officiels": 15,
   "compteurs": {
    "resultats": 17,
    "dividende": 4,
    "cessions": 2,
-   "acquisitions": 42,
-   "financement": 15,
+   "acquisitions": 40,
+   "financement": 14,
    "locataires": 0,
    "cofinimmo": 14,
-   "autres": 68
+   "autres": 66
   },
   "par_mois": [
    {
     "mois": "2026-06",
     "libelle": "juin 26",
-    "total": 10,
-    "officiels": 3,
+    "total": 4,
+    "officiels": 1,
     "par_categorie": {
-     "acquisitions": 2,
-     "financement": 2,
+     "financement": 1,
      "cofinimmo": 2,
-     "autres": 4
+     "autres": 1
     }
    },
    {
@@ -103,12 +102,12 @@
    {
     "mois": "2026-12",
     "libelle": "déc. 26",
-    "total": 33,
+    "total": 34,
     "officiels": 3,
     "par_categorie": {
      "acquisitions": 8,
      "financement": 2,
-     "autres": 23
+     "autres": 24
     }
    }
   ],
@@ -122,6 +121,18 @@
  },
  "synthese_ia": null,
  "articles": [
+  {
+   "id": "61e3234a9c8e",
+   "date": "2026-12-30",
+   "titre": "Aedifica SA (AOO.MU) Seasonal returns chart",
+   "source": "Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53QVMtR29HbVRkZGEzU19zMzZBMmdoZU9jMlhYX21aSVRKNVo2SzByUWhha2dLUXAwYm1BcXZiZUVGVVJFVXJUeUhfS2hzZmYyLUpOY3ViWTNTUE9HeG5oNG4zOWo?oc=5",
+   "langue": "en",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "autres",
+   "vu_le": "2026-12-30"
+  },
   {
    "id": "078c9722df0b",
    "date": "2026-12-27",
@@ -3925,6 +3936,18 @@
    "officiel": false,
    "categorie": "acquisitions",
    "vu_le": "2026-11-21"
+  },
+  {
+   "id": "9bd22c063d1b",
+   "date": "2025-06-04",
+   "titre": "Fusion Aedifica-Cofinimmo: nouvel âge d’or pour les maisons de repos ou victoire du profit ?",
+   "source": "Trends-Tendances",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQXlqN1JIRlAtZVFuVmozekYxbHpVa2pzTDBZMEpzb0JhdklpZC1IbHdka2pzOGxnX3VhZE80TTZiU1p6VjFKbVo2OFBNeGdtdVFfUU5faGE0bVJUWkJNc1NMSGNKMFFIOG93bk9iWTVSMkJQWHpKODdRM01hYWxIWl9lanBaQ2xUWUxoV2U4S1Y5dzZBNVNWa3M2VnlBQzFVU2hqU2dVUy14dHdtWkVpN0JTTHNoZjB4ZlE?oc=5",
+   "langue": "fr",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "resultats",
+   "vu_le": "2026-12-30"
   },
   {
    "id": "8b103cffbc4c",
