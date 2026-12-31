@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-30T23:59:03+01:00",
+ "genere_le": "2026-12-31T23:52:49+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -22,28 +22,28 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 4.66,
-     "date_valeur": "2026-12-30"
+     "valeur": 4.666,
+     "date_valeur": "2026-12-31"
     },
     "periodes": {
      "1m": {
       "valeur": 4.658,
       "date_valeur": "2026-11-30",
-      "variation": 0.04,
+      "variation": 0.17,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 3.894,
-      "date_valeur": "2025-12-30",
-      "variation": 19.67,
+      "valeur": 3.934,
+      "date_valeur": "2025-12-31",
+      "variation": 18.61,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 27.7,
-      "date_valeur": "2021-12-30",
-      "variation": -83.18,
+      "valeur": 27.84,
+      "date_valeur": "2021-12-31",
+      "variation": -83.24,
       "unite_variation": "%",
       "impact": "defavorable"
      }
@@ -55,6 +55,16 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "5976f44e17c5",
+     "date": "2026-12-31",
+     "titre": "actualites Clariane SE CALL 2 09/27 (100) (KC1I272) - Option | FREX04006406 - Cotation EURONEXT PARIS MONEP",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQemR0c0I5eFZVdVZhdTZmdVltSzM1SnZnX0hyTXVfZkVsOWpHNk8wZkpyUUliTzVCTldYcVExSkdpaFNWNVJiR1B5RjJGX2lDZGZDc19ZWXpuUjRsbDI5c1hUbzZTQldELXFhM25kR054U1VGUzRDa0ZScTN0S1dnNy1vRk81aWEyckZIWUM5dmJTV2c0UXBfN0FIWmVtWUNwejRQNUhCdUxSajRDWC1pSTFCbE8yaXQ5UEdIOVlQMGRxR2V6TTFz?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "cecf883d03ee",
      "date": "2026-12-30",
@@ -96,6 +106,16 @@
      "mots_risque": []
     },
     {
+     "id": "21f41c92e4e9",
+     "date": "2026-12-30",
+     "titre": "Montbéliard. Rencontre intergénérationnelle à Korian Doubs Rivage",
+     "source": "L'Est Républicain",
+     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0RCYkhlNEZfVmFuZE5lMlI4aXJLM1BybU9aM2JIT0lzbF9pVVJpOVhVRGQxb0hkb0poN3R5MzFLWVBlbXE2dHlBRHRhQmJWQVUwVHBSZ2E4aW5EYTgyU0FGR2ZtSlJBWDRFQjFUWmtTMXFKbHcyYU85ZlAzSnJqRGMzeUU5cHpEbnVISW9SOE9idjZMTHZLNG1qWVJ3T182Z2c?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "7d2cf4c53166",
      "date": "2026-12-29",
      "titre": "Clariane SE CALL 0.4 03/27 (100)",
@@ -111,26 +131,6 @@
      "titre": "Bourg-Saint-Andéol. Les aînés de la résidence Korian La Bastide ont fêté Noël",
      "source": "Le Dauphiné Libéré",
      "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd3Jud3dmZ01jbHBQM05ZRjhoa3U2eUJsd2xHeC1OcU03ZEYxN3pzekFrZlFkY0g2WDBBb09FUENPcGMzX2E2NHk1VVZOU254TjBYRHVNZlVqQklGM3VyRFVXTlZYUnF5ZHBVYkljanl0N0M5Rmo2VEZDSTRLUGVfd1hULWVGSW41WjVJRzNRRWptZWtXU2pXUWh1Zm95Ni1JalUwRTM5c2hjNk4ySkdYMQ?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "845b22cb3575",
-     "date": "2026-12-26",
-     "titre": "Clariane news",
-     "source": "MLQ.ai",
-     "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBYlEyRVpCSWtIcURIQWdGc2ZfaVVLWWR1ek9FeHhzeGtubzJueWlkdDlFc0VMc2ZZdkNfYkxlRzk4Z0kwRGU4NQ?oc=5",
-     "langue": "en",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "6964ab75ac93",
-     "date": "2026-12-24",
-     "titre": "L'action Clariane bondit de 7,56 % après un désendettement finalisé en avance",
-     "source": "Idéal Investisseur",
-     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRmV1Ry1IUXJ6RlFQdjZCZWt4VFBZaGhkVFdRSno2WmpNY2xHRHBUWERFXzk5d3lUU0g3WmtERFFwUUFDN24xOVY3RGw0TTFDemRHTGw2ZUxxc0M3YmpIMlFCdUF2MXFZUGNkcnQ4Sy00YUc5UEtGdjlpQVl4WVFBaG5Vdk5wRXFPbWg3bS1OemMxVWN4RjljTHRLdFA5YVFSa1NobVZvZkZlaXR3NjBNM255aDJwSW96UldrUjQ3RkhNX0k?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
@@ -187,28 +187,28 @@
     "devise": "€",
     "bourse": "Euronext Bruxelles",
     "actuel": {
-     "valeur": 69.94,
-     "date_valeur": "2026-12-30"
+     "valeur": 69.6,
+     "date_valeur": "2026-12-31"
     },
     "periodes": {
      "1m": {
       "valeur": 71.32,
       "date_valeur": "2026-11-30",
-      "variation": -1.93,
+      "variation": -2.41,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "1a": {
-      "valeur": 54.92,
-      "date_valeur": "2025-12-30",
-      "variation": 27.35,
+      "valeur": 54.9,
+      "date_valeur": "2025-12-31",
+      "variation": 26.78,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "5a": {
-      "valeur": 53.48,
-      "date_valeur": "2021-12-30",
-      "variation": 30.78,
+      "valeur": 53.17,
+      "date_valeur": "2021-12-31",
+      "variation": 30.9,
       "unite_variation": "%",
       "impact": "favorable"
      }
@@ -236,27 +236,27 @@
     "devise": "€",
     "bourse": "Euronext Paris",
     "actuel": {
-     "valeur": 11.52,
-     "date_valeur": "2026-12-30"
+     "valeur": 11.61,
+     "date_valeur": "2026-12-31"
     },
     "periodes": {
      "1m": {
       "valeur": 11.34,
       "date_valeur": "2026-11-30",
-      "variation": 1.59,
+      "variation": 2.38,
       "unite_variation": "%",
       "impact": "favorable"
      },
      "1a": {
-      "valeur": 14.46,
-      "date_valeur": "2025-12-30",
-      "variation": -20.33,
+      "valeur": 14.33,
+      "date_valeur": "2025-12-31",
+      "variation": -18.98,
       "unite_variation": "%",
       "impact": "defavorable"
      },
      "5a": {
-      "valeur": 5582.9961,
-      "date_valeur": "2021-12-30",
+      "valeur": 5626.4233,
+      "date_valeur": "2021-12-31",
       "variation": -99.79,
       "unite_variation": "%",
       "impact": "defavorable"

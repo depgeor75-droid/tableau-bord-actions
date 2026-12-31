@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-30T23:58:50+01:00",
+ "genere_le": "2026-12-31T23:52:36+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -13,7 +13,7 @@
  },
  "synthese": {
   "debut": "2026-06-30",
-  "fin": "2026-12-30",
+  "fin": "2026-12-31",
   "total": 157,
   "officiels": 15,
   "compteurs": {
@@ -209,8 +209,8 @@
    "id": "01ac053efebe",
    "date": "2026-12-18",
    "titre": "Aedifica investeert in drie zorglocaties in Duitsland en Finland",
-   "source": "De AandeelHouder",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNS1NUDVmMVVjOHFNdDVPbzA0a1JfMmlFVXFTU1QxMHF2NWtJZ1Vfdi1NRFJhc2tNUElURzRKSW8wdEphZE0ydFMzd0IxMUZINFhJTE9Da3BTWi03ZTRHR2JIbEpwR0VTMjR0Q0tVWThpekVRTmE0VC1JczJXQWV4aHpZRl9DYmh5YjlUZk14TjBMT3I2TDJFTDJpTUcyWTBUcUcxS3FWYmx3UmlfTmpodlc4YkQ?oc=5",
+   "source": "Headliner.nl",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmc3WWdnUHRIWjAwd2hzRHBJTFQxMkJ6UUhOaU93a1pOQ1BOcm84UEpRQTU4eW9rVEEtZXIyMGhnaHhfRzFuTXE5bzYxMTR0blNsakVNeFVWNm12dmd0NXZSc041VU5vZWpTN1doUnEzYlNNc1J3Ynl2c2RsZ0lMYm44SDNhT19NcWVadHBfUngteUJWdV9janZFX1c0Z2ZjZGxwT1NSdmhiZHd1WHIwNExR?oc=5",
    "langue": "nl",
    "extrait": "",
    "officiel": false,
@@ -1877,8 +1877,8 @@
    "id": "da5352c340ec",
    "date": "2026-07-01",
    "titre": "Aedifica a finalisé la fusion par absorption de Cofinimmo",
-   "source": "Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ1dYeU9iZ1Z0bVQ1Z0g3SU8zRDBreE9qN2Z4M1gyUnhZWUwtRUpxbG5ydERjeHNSTmhuZDVMb1NxUmNObUpBVk9mSG5DQTkxR0RCRnZYdFR1YkNGT2w5M3N3Yy14U3VjZXBITW5vWkNuaW0yLWhmSXI1MnJVNUtZa09RTFFNYkQwWjFrUElFYklXTXBDQUZCdzZCblF5VG1ENzExeG9IenE2RTJUR1RGck02R000aF8xLUE?oc=5",
+   "source": "Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUzlFdllTSUZDYVVVelQtTXBhakRRZmNWZm9JVHNydnlqdUQzYVVIOGhWc3UxSDNEUFpSSnhzSEFZb1ltSzV6aDY0NThSZE9LUmh4TG40Z3U1T2VUQnJTTFIzSmFfenlsYVhsOWI4ZlVON0ZZNTFveEkzZTFnZlpCaFpUNmRMeHZuZjhvQWdIZ1c0bml4Yk5TMzlORDhoSGZxUVlGMHF4NlhTRkI5Ujd1WDZLczhvanZQc2JPU1NYYll1OXlCNzRJZmdWeHhYdlFJ0gHWAUFVX3lxTE11OVBvalZZdEVqdUlVbHFET2tMa0dfUHZzR19ZRk8zU3pTYlQ0d0FJUlVIdUJEc3pfQ01mbzI5UHIyU1JHejY3WkJRWnJtYjFCbm9icVRrZHhaNE5lZzdNSnNITDVYM1RVT2paVmp0NFFENm1LZVJCLXBhU0JHT0xKS2FwRlVncGp4YTVIMkdNb1k1TzFEb0g3T25TM2N2emZyM3ZKRGlTSmxpQk9FeVhMX1BQelRQMmxITDlkbnRYNDYtUUhrdzZodG8wb0JVY05DZWZvcEE?oc=5",
    "langue": "fr",
    "extrait": "",
    "officiel": false,
@@ -2633,7 +2633,7 @@
    "id": "db5dda53c635",
    "date": "2026-03-10",
    "titre": "Aedifica verwacht fusie met Cofinimmo in tweede jaarhelft af te ronden",
-   "source": "made-in.be",
+   "source": "Made in",
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQem4xRlI4ZHhWQ05adnFoazF0bERMSkJ5NXRFaEpyOW9zRHBRN1pyc3EySXRkeURzZS04b28yUXJqUEFhZnAzREtLa210Qzc4b19CVDY4aFJHT1JSTXB6VUg3RXB3RWstWnFkZ0FtTFRpQTZmZ1JiYlBWNlkwX2tCT045VFBfZnRQNUZ2R01QanVDWjdXZWhZNlVQLVNiVVY1LXcyZFpIQXlnTTVBYVE?oc=5",
    "langue": "nl",
    "extrait": "",
