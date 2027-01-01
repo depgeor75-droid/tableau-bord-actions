@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-31T23:52:36+01:00",
+ "genere_le": "2027-01-01T23:54:46+01:00",
  "mois_affiches": 6,
  "categories": {
   "resultats": "Résultats",
@@ -12,10 +12,10 @@
   "autres": "Autres"
  },
  "synthese": {
-  "debut": "2026-06-30",
-  "fin": "2026-12-31",
-  "total": 157,
-  "officiels": 15,
+  "debut": "2026-07-01",
+  "fin": "2027-01-01",
+  "total": 154,
+  "officiels": 14,
   "compteurs": {
    "resultats": 17,
    "dividende": 4,
@@ -23,21 +23,10 @@
    "acquisitions": 40,
    "financement": 14,
    "locataires": 0,
-   "cofinimmo": 14,
-   "autres": 66
+   "cofinimmo": 12,
+   "autres": 65
   },
   "par_mois": [
-   {
-    "mois": "2026-06",
-    "libelle": "juin 26",
-    "total": 4,
-    "officiels": 1,
-    "par_categorie": {
-     "financement": 1,
-     "cofinimmo": 2,
-     "autres": 1
-    }
-   },
    {
     "mois": "2026-07",
     "libelle": "juil. 26",
@@ -87,14 +76,14 @@
    {
     "mois": "2026-11",
     "libelle": "nov. 26",
-    "total": 38,
+    "total": 39,
     "officiels": 2,
     "par_categorie": {
      "resultats": 13,
      "dividende": 1,
      "cessions": 2,
      "acquisitions": 1,
-     "financement": 6,
+     "financement": 7,
      "cofinimmo": 2,
      "autres": 13
     }
@@ -109,6 +98,13 @@
      "financement": 2,
      "autres": 24
     }
+   },
+   {
+    "mois": "2027-01",
+    "libelle": "janv. 27",
+    "total": 0,
+    "officiels": 0,
+    "par_categorie": {}
    }
   ],
   "derniers_officiels": [
@@ -209,8 +205,8 @@
    "id": "01ac053efebe",
    "date": "2026-12-18",
    "titre": "Aedifica investeert in drie zorglocaties in Duitsland en Finland",
-   "source": "Headliner.nl",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmc3WWdnUHRIWjAwd2hzRHBJTFQxMkJ6UUhOaU93a1pOQ1BOcm84UEpRQTU4eW9rVEEtZXIyMGhnaHhfRzFuTXE5bzYxMTR0blNsakVNeFVWNm12dmd0NXZSc041VU5vZWpTN1doUnEzYlNNc1J3Ynl2c2RsZ0lMYm44SDNhT19NcWVadHBfUngteUJWdV9janZFX1c0Z2ZjZGxwT1NSdmhiZHd1WHIwNExR?oc=5",
+   "source": "De AandeelHouder",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNS1NUDVmMVVjOHFNdDVPbzA0a1JfMmlFVXFTU1QxMHF2NWtJZ1Vfdi1NRFJhc2tNUElURzRKSW8wdEphZE0ydFMzd0IxMUZINFhJTE9Da3BTWi03ZTRHR2JIbEpwR0VTMjR0Q0tVWThpekVRTmE0VC1JczJXQWV4aHpZRl9DYmh5YjlUZk14TjBMT3I2TDJFTDJpTUcyWTBUcUcxS3FWYmx3UmlfTmpodlc4YkQ?oc=5",
    "langue": "nl",
    "extrait": "",
    "officiel": false,
@@ -221,8 +217,8 @@
    "id": "3b5d65c6f2e1",
    "date": "2026-12-18",
    "titre": "Update: Aedifica investeert in drie zorglocaties in Duitsland en Finland",
-   "source": "De AandeelHouder",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY01hRTE3N3Q2cUhIdlpuZjEwdFk5R0QxWDdoVnNVNW5LMUxOSENLQU1qSlVVSEdjSElaeEU3Y2c0cEQtNzhINm9zY2g3a3Z0akxDRlZoNS14STZxYkxWeUVJdzRMOGN0d0lwb09DZDJybEM3d2FETFVZQXF0cG81T1hUWEVkaUpJZjFTWlphUGhrc1gwalo3b0lJZWxvZ09LZzNqYzJXbVRTUExha2ZBZjJRUDJUM3c1Skg0b3B3?oc=5",
+   "source": "IEX.nl",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHNqblJ6bDJpd0tMSXlJbXlvLVVZSkNDUEJHd1RnT3NoSmZxUURSbExBbHZTc1Q3MWNudVYxS1VWM0dGZU9DNzA1RjhDYXhUY2JJMi1zQVZ6cnpva3ZjdlljcGJjVVhNZGxVVFdtNVJPR3hhREFYZUFpMU1INDQwSFc4NDJ2SERTa25adTA4Z2xGSGljdXpCLWxNSGphMTUxNEFOWXI5bUxjOXdtbnc?oc=5",
    "langue": "nl",
    "extrait": "",
    "officiel": false,
@@ -972,6 +968,18 @@
    "officiel": false,
    "categorie": "financement",
    "vu_le": "2026-11-28"
+  },
+  {
+   "id": "611e222c8a43",
+   "date": "2026-11-11",
+   "titre": "Aedifica successfully issued a €500 million Sustainability Bond maturing in 2033",
+   "source": "ASSETPHYSICS",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdldHb2NPWHlockNfNHFycHhTb2dQc3RUV1pvc2tscEJWTnBFY0dwczlYRG9Rd05KZ2hDUktjVjBhTmthTjF4Unppb3d3d2ZPUjk2Z1BwMlNCLXFqdl9MVWh3eVhRT1JWOTFkTDJMRlgzcFBhNm1ndU1ZenRQZi1PenN0UDhTOTBTUlQ5YllQTjdfV05JMEdISDE2a0Y4SlZvRGcwNm9KVlMwZDA?oc=5",
+   "langue": "en",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "financement",
+   "vu_le": "2027-01-01"
   },
   {
    "id": "a868c1e40631",
@@ -3912,6 +3920,18 @@
    "officiel": false,
    "categorie": "cofinimmo",
    "vu_le": "2026-12-29"
+  },
+  {
+   "id": "623e2fe7ac93",
+   "date": "2025-06-05",
+   "titre": "Annulering Cofinimmo",
+   "source": "Vlaamse Federatie van Beleggers",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWmdHRURzcEJiSVZFbm12bjBMMUlQSGEwSU1tSGR0RHd0NVhXWUZENHVOTkdnTGYyTldEZUloYnp1SEJGdjRsTVd0c1JIdzduNFZMektxcnRHZlVwaEszVlpiV2syWGRzZVJKQ2ZTZXBoSVpqUVBoR1VfZGxRR0N6bGlzdEEwUzFlbTkwODRpb29ybVZhMXVKb2MySHl1Y3doblpZZE5R?oc=5",
+   "langue": "nl",
+   "extrait": "",
+   "officiel": false,
+   "categorie": "cofinimmo",
+   "vu_le": "2027-01-01"
   },
   {
    "id": "32c7c2c0af2d",

@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-31T23:52:49+01:00",
+ "genere_le": "2027-01-01T23:54:58+01:00",
  "date_parts": "2026-06-30",
  "source_parts": {
   "titre": "Rapport financier semestriel 2026, p. 42 à 44 (répartition des loyers contractuels par groupe de locataires)",
@@ -55,6 +55,16 @@
    },
    "veille_actualites": true,
    "actualites": [
+    {
+     "id": "a6315128c756",
+     "date": "2027-01-01",
+     "titre": "Clariane SE PUT 4.6 02/27 (100)",
+     "source": "Bourse Direct",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeXE5MHRZcUplM0VqMlJtWkxUZUhRMjBjZ1NHWU0yVm1WR0JqWE9OeVpDYzBuV3VfcnN3d0FrYnU0TkRNMnB3WFhEQnVoNXBGZE9FZkxEdzZIWkZQUVJNMjRCWXE5eEdwUjNRUmh2T0IyN0xLRGI2cHU4ZjRZbHlNOGR5ck0yZ0dOSkFqbWhYSGszR3dqRTc0aEhKTUtHbnhGenV2OTMwc1Q1NDg3RHh2U1E5eEQ2NHItS1c4Q1JhcVVMd1phVDJKR0VB?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
     {
      "id": "5976f44e17c5",
      "date": "2026-12-31",
@@ -121,16 +131,6 @@
      "titre": "Clariane SE CALL 0.4 03/27 (100)",
      "source": "Bourse Direct",
      "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN2dDTUJ5a0lLSGw2OGhXbjVMNExCd0tMU0MzOUVjZHR1N0ViazV5Q04tbW5JOTBqY3JlTVB6akNreUFIUVVEWTlzSHozZjlwWTVhcGFTaUxCalhXV19rMU1sQUoxeGVBd0RnVE9NNHVGRUxfLVpGR3lFR1NpUzJfdXZtU25kdmV6STFUXzI3V2Mtb1FYNzZkOGxmeFFYVkxIbGxzOVJtSVp4SzhrNUV0ZS1jNGZCemtkN2FEZUwyajZrREdUeExub2xR?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "6cb5f2bf477a",
-     "date": "2026-12-27",
-     "titre": "Bourg-Saint-Andéol. Les aînés de la résidence Korian La Bastide ont fêté Noël",
-     "source": "Le Dauphiné Libéré",
-     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd3Jud3dmZ01jbHBQM05ZRjhoa3U2eUJsd2xHeC1OcU03ZEYxN3pzekFrZlFkY0g2WDBBb09FUENPcGMzX2E2NHk1VVZOU254TjBYRHVNZlVqQklGM3VyRFVXTlZYUnF5ZHBVYkljanl0N0M5Rmo2VEZDSTRLUGVfd1hULWVGSW41WjVJRzNRRWptZWtXU2pXUWh1Zm95Ni1JalUwRTM5c2hjNk4ySkdYMQ?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
@@ -270,6 +270,16 @@
    "veille_actualites": true,
    "actualites": [
     {
+     "id": "a79d5dfb97b5",
+     "date": "2026-12-31",
+     "titre": "Les maisons de repos Orpea vont supprimer des emplois : \"une décision guidée uniquement par la rentabilité\"",
+     "source": "Sudinfo",
+     "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPeXlKZkxkUTB4OFEzOTlLcFk0STNSbks5LUVRR0RTd3VmalRKdVQyQUo5VlZLeWZqa2FCZVVHcVE4WTVmeUVUNnJoNDBBUlRxaGt4dlZNUTlMSnhqdElycEdGYzR0VFBscmJXYVhLMXRBaHcwcmlxVEtXSWJKei1KaWlERDV5LXIxeVYzVzVEOTNWa1ZBQ1A4b0gtdmcyM2ItSUpxMlNfU00wM3dVOUdjUlA0T0M0c08yX2g5d2RfY3FoVS0zUmRSZV9wdGtGTk41Y1RxaGxWLXh3a2dtMi1faFlkU1VHbHMyRlJtWHhyUDZ3MkpDOC12QW9ZUHl3NVNYN3VtX3M0b0o2LUZCWmMydjRlQWdvcFIyaE5xS2FRTQ?oc=5",
+     "langue": "fr",
+     "risque": false,
+     "mots_risque": []
+    },
+    {
      "id": "ef47a8908f63",
      "date": "2026-12-27",
      "titre": "Balbigny. La résidence Emeis décroche le label Établissement Gourmand",
@@ -335,16 +345,6 @@
      "titre": "L'action Emeis cède 3 % et efface son gain du 14/12, à 9,4 % sous trois mois",
      "source": "Idéal Investisseur",
      "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOEVtOXF5cGI4Wkt5SWNjZ2t0Ukx2LUt3cjEyWTFWVmlLWkxaT0FvUHdRWWs1c09GV0ppQlhiUTA5QXZjMWYxNW0zTjJxcDdESFhnMWdzNGU2YndHN2RXOURXNEdwam03cjVBV2NfTGpsc0plT1hYR0c4YU5jM3JqSHpUU2xjb1lEN3dxLU9DWXlKSU9CY2NYMjZyX05ET0hnMnFZdjQ5aGFsY2hkTlU4dzJlZ1ZfS2lFMThQejNTeW8?oc=5",
-     "langue": "fr",
-     "risque": false,
-     "mots_risque": []
-    },
-    {
-     "id": "6b64cb71c055",
-     "date": "2026-12-15",
-     "titre": "Maltraitance dans les Ehpad : le scandale Orpea",
-     "source": "TF1 Info",
-     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeV9QNVliUjBhY2NORmlWdl9xOHRSV3dEa3VycmFFQ0hnTkt4N3diNG5qMXhhWFFnS0JfYmQ0dFdkN2VVVmZzYjgxVHFGZmZGQjhjS3RESFJjbDRuUF8tVkV5ME1xOFZqSG1JakxNdnE5Q0xrVW92SHY2bFNIREM0SmRHeFFmU1VWX3g1eHBCT3d0WC1MLW5xVkRncnB3Q3htb28yVm04SQ?oc=5",
      "langue": "fr",
      "risque": false,
      "mots_risque": []
